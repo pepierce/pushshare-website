@@ -37,36 +37,37 @@
             <article class="legal-copy" data-lang-panel="ko">
                 <p class="eyebrow">Volleon</p>
                 <h1>개인정보 처리방침</h1>
-                <p class="legal-updated">최종 수정일: 2026년 11월 20일</p>
+                <p class="legal-updated">최종 수정일: 2026년 11월 26일</p>
                 <h2>1. 개요</h2>
                 <p>Dosusu가 제공하는 Volleon(이하 “앱”)은 Meta Quest용 VR 포격 게임입니다. 앱은 이메일, 실명, 전화번호, 위치, 연락처를 묻지 않으며, 온라인 대전에 필요한 최소한의 정보만 처리합니다.</p>
                 <h2>2. 처리하는 정보</h2>
                 <h3>2.1 기기 안에만 저장되는 정보</h3>
-                <p>스토리 진행, 싱글 대전 기록, 전차 구성, 보유 아이템, 설정은 헤드셋 안에 저장되며 서버로 보내지 않습니다.</p>
+                <p>스토리 진행, 싱글 대전 기록, 전차 구성, 골드와 골드로 얻은 아이템, 설정은 헤드셋 안에 저장되며 서버로 보내지 않습니다.</p>
                 <h3>2.2 온라인 대전 정보</h3>
-                <p>온라인 대전에 처음 들어가면 무작위 익명 계정 ID가 만들어집니다. 이 ID와 함께 닉네임, 랭크 점수, 승·패·무 횟수, 만든 방의 정보(제목, 방장 닉네임, 맵, 인원, 앱 버전), 대전 결과(참가자와 승자의 익명 ID)가 Supabase에 저장됩니다.</p>
+                <p>앱을 처음 실행하거나 온라인 대전에 처음 들어가면 무작위 익명 계정 ID가 만들어집니다. 이 ID와 함께 닉네임, 랭크 점수, 승·패·무 횟수, 만든 방의 정보(제목, 방장 닉네임, 맵, 인원, 앱 버전), 대전 결과(참가자와 승자의 익명 ID)가 Supabase에 저장됩니다.</p>
                 <h3>2.3 방 안 통신</h3>
                 <p>같은 방의 헤드셋끼리는 Epic Online Services를 통해 통신하며, 이를 위해 익명 기기 ID가 만들어집니다. 기기끼리 직접 연결될 때에는 같은 방 참가자가 서로의 IP 주소를 알 수 있습니다.</p>
-                <h3>2.4 구매 정보</h3>
-                <p>앱 소유 확인과 앱 안 구매는 Meta Horizon Store가 처리합니다. 결제 수단 정보는 앱이 받지 않습니다. 앱은 구매한 상품과 거래 식별자를 지급과 복원에 사용합니다.</p>
+                <h3>2.4 구매와 보석</h3>
+                <p>앱 소유 확인과 앱 안 구매는 Meta Horizon Store가 처리하며, 결제 수단 정보는 앱이 받지 않습니다.</p>
+                <p>보석과 보석으로 산 것을 계정에 보관하기 위해, 앱은 시작할 때 Meta가 확인해 준 Meta 사용자 ID를 익명 계정과 연결해 Supabase에 저장합니다. 이 ID와 함께 보석 잔액과 변동 내역, 보석으로 산 아이템과 전투 강화 단계, 구매 기록(상품, 거래 식별자, 지급 상태, 시각)이 저장됩니다. 같은 Meta 계정이면 앱을 다시 설치하거나 기기를 바꿔도 그대로 남습니다.</p>
                 <h2>3. 이용 목적</h2>
                 <ul>
                     <li>온라인 방 목록 표시와 같은 방 참가자 연결</li>
                     <li>랭크 점수와 전적 계산</li>
-                    <li>구매 확인과 유료 콘텐츠 제공</li>
+                    <li>구매 확인, 유료 콘텐츠 제공, 보석과 유료 아이템의 보관·복원</li>
                     <li>신고 처리와 부정 이용 방지</li>
                 </ul>
                 <p>광고, 분석, 판매에는 쓰지 않습니다. 앱에는 광고 도구와 분석 도구가 없습니다.</p>
                 <h2>4. 외부 서비스</h2>
                 <ul>
-                    <li>Supabase: 익명 계정, 닉네임·전적, 방 목록, 대전 결과</li>
+                    <li>Supabase: 익명 계정, 닉네임·전적, 방 목록, 대전 결과, Meta 사용자 ID와 연결된 보석·유료 아이템·구매 기록</li>
                     <li>Epic Online Services: 방 안 헤드셋 간 통신</li>
-                    <li>Meta Horizon Store: 앱 배포, 소유 확인, 결제</li>
+                    <li>Meta Horizon Store: 앱 배포, 소유 확인, 결제, Meta 사용자 ID 확인</li>
                 </ul>
                 <h2>5. 다른 플레이어에게 보이는 정보</h2>
                 <p>온라인 방 목록과 대전에는 닉네임, 랭크, 방 제목이 다른 플레이어에게 보입니다.</p>
                 <h2>6. 보유 및 삭제</h2>
-                <p>온라인 정보는 계정이 있는 동안 보유합니다. 삭제는 <a href="/volleon-account-deletion.html">계정과 데이터 삭제</a> 안내를 따라 요청할 수 있습니다. 헤드셋 안의 정보는 앱을 지우면 함께 지워집니다.</p>
+                <p>온라인 정보와 보석·구매 기록은 계정이 있는 동안 보유합니다. 삭제는 <a href="/volleon-account-deletion.html">계정과 데이터 삭제</a> 안내를 따라 요청할 수 있습니다. 헤드셋 안의 정보는 앱을 지우면 함께 지워집니다.</p>
                 <h2>7. 국제 이전 및 보안</h2>
                 <p>외부 서비스의 서버는 사용자의 나라 밖에 있을 수 있습니다. 통신에는 HTTPS와 서비스 제공자의 보안 기능을 사용합니다.</p>
                 <h2>8. 아동의 개인정보</h2>
@@ -77,36 +78,37 @@
             <article class="legal-copy hidden" data-lang-panel="en">
                 <p class="eyebrow">Volleon</p>
                 <h1>Privacy Policy</h1>
-                <p class="legal-updated">Last updated: November 20, 2026</p>
+                <p class="legal-updated">Last updated: November 26, 2026</p>
                 <h2>1. Overview</h2>
                 <p>Volleon, provided by Dosusu (the “App”), is a VR artillery game for Meta Quest. The App never asks for your email address, real name, phone number, location or contacts, and processes only what online play needs.</p>
                 <h2>2. Information We Process</h2>
                 <h3>2.1 On your headset only</h3>
-                <p>Story progress, single-play records, tank builds, owned items and settings stay on your headset and are never sent to us.</p>
+                <p>Story progress, single-play records, tank builds, gold and items earned with gold, and settings stay on your headset and are never sent to us.</p>
                 <h3>2.2 Online play</h3>
-                <p>The first time you go online a random anonymous account ID is created. With it, Supabase stores your nickname, rank points, win/loss/draw counts, the rooms you open (title, host nickname, map, player count, app version) and match results (the anonymous IDs of the players and winners).</p>
+                <p>The first time you start the App or go online, a random anonymous account ID is created. With it, Supabase stores your nickname, rank points, win/loss/draw counts, the rooms you open (title, host nickname, map, player count, app version) and match results (the anonymous IDs of the players and winners).</p>
                 <h3>2.3 In-room connections</h3>
                 <p>Headsets in the same room talk through Epic Online Services, which creates an anonymous device ID. When headsets connect directly, players in the same room can see each other's IP address.</p>
-                <h3>2.4 Purchases</h3>
-                <p>Ownership checks and in-app purchases are handled by the Meta Horizon Store. The App never receives payment details; it uses the purchased item and transaction ID to grant and restore it.</p>
+                <h3>2.4 Purchases and gems</h3>
+                <p>Ownership checks and in-app purchases are handled by the Meta Horizon Store, and the App never receives payment details.</p>
+                <p>To keep your gems and what you buy with them on your account, the App links your Meta user ID, as confirmed by Meta when the App starts, to your anonymous account and stores it in Supabase. With it we store your gem balance and its history, the items and combat upgrades bought with gems, and purchase records (item, transaction ID, delivery status, time). They stay with your Meta account if you reinstall the App or change headsets.</p>
                 <h2>3. How We Use It</h2>
                 <ul>
                     <li>Listing online rooms and connecting the players in a room</li>
                     <li>Calculating rank points and match records</li>
-                    <li>Confirming purchases and providing paid content</li>
+                    <li>Confirming purchases, providing paid content, and keeping and restoring gems and paid items</li>
                     <li>Handling reports and preventing abuse</li>
                 </ul>
                 <p>Never for advertising, analytics or sale. The App contains no advertising or analytics SDKs.</p>
                 <h2>4. Services We Use</h2>
                 <ul>
-                    <li>Supabase: anonymous accounts, nicknames and records, room list, match results</li>
+                    <li>Supabase: anonymous accounts, nicknames and records, room list, match results, and the gems, paid items and purchase records linked to your Meta user ID</li>
                     <li>Epic Online Services: communication between headsets in a room</li>
-                    <li>Meta Horizon Store: distribution, ownership checks and payments</li>
+                    <li>Meta Horizon Store: distribution, ownership checks, payments and confirming your Meta user ID</li>
                 </ul>
                 <h2>5. What Other Players See</h2>
                 <p>Online room lists and battles show your nickname, rank and room titles to other players.</p>
                 <h2>6. Retention and Deletion</h2>
-                <p>Online data is kept while your account exists. To delete it, follow <a href="/volleon-account-deletion.html">Account &amp; data deletion</a>. Data on your headset is removed when you uninstall the App.</p>
+                <p>Online data, gems and purchase records are kept while your account exists. To delete it, follow <a href="/volleon-account-deletion.html">Account &amp; data deletion</a>. Data on your headset is removed when you uninstall the App.</p>
                 <h2>7. International Transfers and Security</h2>
                 <p>Our service providers' servers may be outside your country. Connections use HTTPS and the providers' security features.</p>
                 <h2>8. Children</h2>
