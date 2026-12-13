@@ -1,152 +1,136 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="canonical" href="https://www.dosusu.com/centurydiary.html">
-    <meta name="description" content="CenturyDiary - 오늘의 기록을 남기고, 해마다 같은 날의 기억을 다시 만나는 감성 다이어리">
-    <meta property="og:title" content="CenturyDiary">
-    <meta property="og:description" content="짧은 일기, 100년의 오늘, 감성 캔버스, 공유와 AI 기능을 담은 다이어리 앱">
-    <meta property="og:type" content="website">
-    <title>CenturyDiary - 오늘을 남기고 다시 만나는 다이어리</title>
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-    <link rel="icon" type="image/png" href="favicon.png">
-    <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>100년 다이어리 앱 | 해마다 같은 날의 일기를 읽는 CenturyDiary</title>
+<meta name="description" content="10년 다이어리처럼 매년 같은 날에 쓴 일기를 모아 읽어 보세요. 하루 한 줄과 사진으로 시작하고, 기기를 바꿀 때 ZIP으로 옮겨 평생 다이어리를 이어 가세요.">
+<meta name="theme-color" content="#fffcf6">
+<link rel="canonical" href="https://www.dosusu.com/centurydiary.html">
+<link rel="alternate" hreflang="ko" href="https://www.dosusu.com/centurydiary.html">
+<link rel="alternate" hreflang="en" href="https://www.dosusu.com/centurydiary-web/en.html">
+<link rel="alternate" hreflang="ja" href="https://www.dosusu.com/centurydiary-web/ja.html">
+<link rel="alternate" hreflang="zh-CN" href="https://www.dosusu.com/centurydiary-web/zh-cn.html">
+<link rel="alternate" hreflang="zh-TW" href="https://www.dosusu.com/centurydiary-web/zh-tw.html">
+<link rel="alternate" hreflang="de" href="https://www.dosusu.com/centurydiary-web/de.html">
+<link rel="alternate" hreflang="es" href="https://www.dosusu.com/centurydiary-web/es.html">
+<link rel="alternate" hreflang="fr" href="https://www.dosusu.com/centurydiary-web/fr.html">
+<link rel="alternate" hreflang="pt" href="https://www.dosusu.com/centurydiary-web/pt.html">
+<link rel="alternate" hreflang="id" href="https://www.dosusu.com/centurydiary-web/id.html">
+<link rel="alternate" hreflang="vi" href="https://www.dosusu.com/centurydiary-web/vi.html">
+<link rel="alternate" hreflang="th" href="https://www.dosusu.com/centurydiary-web/th.html">
+<link rel="alternate" hreflang="hi" href="https://www.dosusu.com/centurydiary-web/hi.html">
+<link rel="alternate" hreflang="x-default" href="https://www.dosusu.com/centurydiary-web/en.html">
+<link rel="icon" type="image/png" href="centurydiary-web/icon.png">
+<link rel="apple-touch-icon" href="centurydiary-web/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CenturyDiary">
+<meta property="og:title" content="100년 다이어리 앱 | 해마다 같은 날의 일기를 읽는 CenturyDiary">
+<meta property="og:description" content="10년 다이어리처럼 매년 같은 날에 쓴 일기를 모아 읽어 보세요. 하루 한 줄과 사진으로 시작하고, 기기를 바꿀 때 ZIP으로 옮겨 평생 다이어리를 이어 가세요.">
+<meta property="og:url" content="https://www.dosusu.com/centurydiary.html">
+<meta property="og:image" content="https://www.dosusu.com/centurydiary-web/preview.jpg">
+<meta property="og:image:width" content="640">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="CenturyDiary">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="centurydiary-web/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://www.dosusu.com/centurydiary.html","name":"100년 다이어리 앱 | 해마다 같은 날의 일기를 읽는 CenturyDiary","description":"10년 다이어리처럼 매년 같은 날에 쓴 일기를 모아 읽어 보세요. 하루 한 줄과 사진으로 시작하고, 기기를 바꿀 때 ZIP으로 옮겨 평생 다이어리를 이어 가세요.","inLanguage":"ko","publisher":{"@type":"Organization","name":"Dosusu","url":"https://www.dosusu.com/"},"about":{"@type":"Thing","name":"CenturyDiary","image":"https://www.dosusu.com/centurydiary-web/preview.jpg","sameAs":["https://apps.apple.com/app/id6764597766","https://play.google.com/store/apps/details?id=com.dosusu.CenturyDiary"]}}</script>
+<script>
+  // Preserve product links shared with the previous site's explicit language parameter.
+  const lang = new URLSearchParams(location.search).get('lang');
+  if (["en","ja","zh-CN","zh-TW","de","es","fr","pt","id","vi","th","hi"].includes(lang)) location.replace('centurydiary-web/' + lang.toLowerCase() + '.html' + location.hash);
+</script>
 </head>
-<body class="century-page" data-i18n-page="century">
-    <header class="studio-header translucent-header">
-        <div class="container studio-nav">
-            <a href="/" class="studio-logo">Dosusu</a>
-            <nav class="studio-links" aria-label="CenturyDiary navigation">
-                <a href="/" data-i18n="nav.home">Home</a>
-                <a href="#features" data-i18n="nav.features">Features</a>
-                <a href="#ai">AI</a>
-                <a href="mailto:jj@dosusu.com" data-i18n="nav.contact">Contact</a>
-                <select id="site-language-selector" class="site-language-selector" aria-label="Language"></select>
-            </nav>
+<body>
+<header class="wrap">
+  <a href="centurydiary.html" class="brand"><img src="centurydiary-web/icon.png" alt="" width="42" height="42">CenturyDiary</a>
+  <nav>
+    <a class="features" href="#features">오늘을 남기는 두 가지 방법</a>
+    <details>
+      <summary><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>한국어</summary>
+      <div><a lang="ko" hreflang="ko" href="centurydiary.html" aria-current="page">한국어</a>
+<a lang="en" hreflang="en" href="centurydiary-web/en.html">English</a>
+<a lang="ja" hreflang="ja" href="centurydiary-web/ja.html">日本語</a>
+<a lang="zh-CN" hreflang="zh-CN" href="centurydiary-web/zh-cn.html">简体中文</a>
+<a lang="zh-TW" hreflang="zh-TW" href="centurydiary-web/zh-tw.html">繁體中文</a>
+<a lang="de" hreflang="de" href="centurydiary-web/de.html">Deutsch</a>
+<a lang="es" hreflang="es" href="centurydiary-web/es.html">Español</a>
+<a lang="fr" hreflang="fr" href="centurydiary-web/fr.html">Français</a>
+<a lang="pt" hreflang="pt" href="centurydiary-web/pt.html">Português</a>
+<a lang="id" hreflang="id" href="centurydiary-web/id.html">Bahasa Indonesia</a>
+<a lang="vi" hreflang="vi" href="centurydiary-web/vi.html">Tiếng Việt</a>
+<a lang="th" hreflang="th" href="centurydiary-web/th.html">ไทย</a>
+<a lang="hi" hreflang="hi" href="centurydiary-web/hi.html">हिन्दी</a></div>
+    </details>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="intro">
+        <p class="eyebrow">한 줄씩 채워 가는 100년 다이어리</p>
+        <h1>작년 오늘, <em>나는 어땠을까?</em></h1>
+        <p class="lead">‘100년의 오늘’에서 날짜를 골라 보세요. 10년 다이어리를 펼치듯 해마다 그날 쓴 일기와 사진을 한자리에서 볼 수 있어요. 로그인 없이 오늘 한 줄부터 시작해 보세요.</p>
+        <div class="stores">
+      <a href="https://apps.apple.com/app/id6764597766" lang="en"><span>iOS</span> App Store</a>
+      <a href="https://play.google.com/store/apps/details?id=com.dosusu.CenturyDiary" lang="en"><span>Android</span> Google Play</a>
+    </div>
+      </div>
+      <div class="journal">
+        <figure class="sheet">
+          <p class="date"><span>05</span> / <span>01</span></p>
+          <div class="entry"><time datetime="2025-05-01">2025</time><p>처음 출근하는 길. 괜히 한 정거장 먼저 내렸다.</p></div>
+          <div class="entry"><time datetime="2026-05-01">2026</time><p>새로 온 동료와 점심을 먹고 그 길을 같이 걸었다.</p></div>
+          <figcaption>일기 예시</figcaption>
+        </figure>
+        <div class="print"><img src="centurydiary-web/cherry-walk.webp" width="440" height="330" alt=""></div>
+      </div>
+    </div>
+  </section>
+  <section class="wrap features-section" id="features">
+    <h2>오늘을 남기는 두 가지 방법</h2>
+    <p class="release-note"><strong>1.1 미리보기</strong> 아래 화면은 출시 예정 버전입니다. 새 속지와 이모지, 테마, 앱 아이콘은 1.1 업데이트 후 만나실 수 있어요.</p>
+    <div class="columns">
+      <article>
+        <div class="scene stack" aria-hidden="true">
+          <img src="centurydiary-web/summer-shore.webp" loading="lazy" width="620" height="465" alt="">
+          <img src="centurydiary-web/morning-coffee.webp" loading="lazy" width="620" height="465" alt="">
+          <img src="centurydiary-web/window-book.webp" loading="lazy" width="620" height="465" alt="">
         </div>
-    </header>
-
-    <main>
-        <section class="century-hero">
-            <div class="container century-hero-grid">
-                <div class="century-copy">
-                    <div class="app-title-row">
-                        <img src="centurydiary-icon.png" alt="CenturyDiary icon">
-                        <div>
-                            <p class="eyebrow" data-i18n="hero.eyebrow">Emotional diary app</p>
-                            <h1>CenturyDiary</h1>
-                        </div>
-                    </div>
-                    <p class="century-lead" data-i18n="hero.lead">
-                        오늘 적은 한 줄이, 몇 년 뒤 다시 꺼내 보는 기억이 되도록.
-                        CenturyDiary는 짧은 일기와 월별 커버플로우, 해마다 같은 날을 모아보는
-                        100년의 오늘, 자유로운 감성 다이어리와 공유 기능을 함께 담았습니다.
-                    </p>
-                    <div class="feature-badges" aria-label="CenturyDiary highlights">
-                        <span data-i18n="hero.badgeDaily">Daily diary</span>
-                        <span data-i18n="hero.badgeTimeline">100-year timeline</span>
-                        <span data-i18n="hero.badgeCanvas">Canvas diary</span>
-                        <span data-i18n="hero.badgeSocial">Social sharing</span>
-                    </div>
-                </div>
-
-                <div class="phone-showcase" aria-label="CenturyDiary preview">
-                    <div class="phone-frame main-phone">
-                        <div class="phone-screen coverflow-screen">
-                            <div class="screen-topline"></div>
-                            <p class="screen-label" data-i18n="mockup.month">May 2026</p>
-                            <div class="coverflow-stack">
-                                <div class="cover-card cover-card-left">1999<br><span>5.1</span></div>
-                                <div class="cover-card cover-card-center"><span data-i18n="mockup.today">Today</span><br><span>5.1</span></div>
-                                <div class="cover-card cover-card-right">2026<br><span>5.1</span></div>
-                            </div>
-                            <div class="diary-line"></div>
-                            <div class="diary-line short"></div>
-                        </div>
-                    </div>
-                    <div class="phone-frame side-phone">
-                        <div class="phone-screen canvas-screen">
-                            <img src="centurydiary-bg-2.jpg" alt="">
-                            <div class="floating-note note-one" data-i18n="mockup.noteOne">오늘의 마음</div>
-                            <div class="floating-note note-two" data-i18n="mockup.noteTwo">photo + text</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="features" class="century-section">
-            <div class="container">
-                <div class="section-heading">
-                    <p class="eyebrow" data-i18n="features.eyebrow">Core experience</p>
-                    <h2 data-i18n="features.title">가볍게 남기고, 오래 돌아보는 기록</h2>
-                </div>
-
-                <div class="feature-detail-grid">
-                    <article class="feature-detail-card">
-                        <span class="detail-number">01</span>
-                        <h3 data-i18n="features.daily.title">매일 남기는 짧은 일기</h3>
-                        <p data-i18n="features.daily.body">오늘의 기분과 한두 문장을 부담 없이 적고, 필요할 때 사진을 곁들여 하루를 남깁니다.</p>
-                    </article>
-                    <article class="feature-detail-card">
-                        <span class="detail-number">02</span>
-                        <h3 data-i18n="features.coverflow.title">월 단위 커버플로우</h3>
-                        <p data-i18n="features.coverflow.body">한 달 동안 쌓인 기록을 카드처럼 넘겨보며, 지나간 날들의 분위기를 한눈에 느낄 수 있습니다.</p>
-                    </article>
-                    <article class="feature-detail-card">
-                        <span class="detail-number">03</span>
-                        <h3 data-i18n="features.onThisDay.title">100년의 오늘</h3>
-                        <p data-i18n="features.onThisDay.body">1999년 5월 1일, 2000년 5월 1일, 2026년 5월 1일처럼 해마다 같은 날짜의 일기를 한곳에서 이어 봅니다.</p>
-                    </article>
-                    <article class="feature-detail-card">
-                        <span class="detail-number">04</span>
-                        <h3 data-i18n="features.canvas.title">자유로운 감성 다이어리</h3>
-                        <p data-i18n="features.canvas.body">이미지와 텍스트를 원하는 위치에 놓고, 크기와 각도를 조절하며 나만의 페이지를 꾸밉니다.</p>
-                    </article>
-                    <article class="feature-detail-card">
-                        <span class="detail-number">05</span>
-                        <h3 data-i18n="features.social.title">소셜 공유</h3>
-                        <p data-i18n="features.social.body">혼자 간직해도 좋고, 나누고 싶은 기록은 사람들과 공유하며 서로의 하루에 조용히 공감할 수 있습니다.</p>
-                    </article>
-                    <article id="ai" class="feature-detail-card ai-card">
-                        <span class="detail-number">AI</span>
-                        <h3 data-i18n="features.ai.title">필요할 때 더하는 AI 기능</h3>
-                        <p data-i18n="features.ai.body">AI 댓글, 의미 기반 검색, 공유된 일기의 자동 번역을 유료 기능으로 제공합니다. 그 외의 기본 기록 기능은 무료로 사용할 수 있습니다.</p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section class="century-visual-band">
-            <div class="container visual-band-grid">
-                <div>
-                    <p class="eyebrow" data-i18n="visual.eyebrow">Designed for memory</p>
-                    <h2 data-i18n="visual.title">기억의 온도가 남도록 기록하세요.</h2>
-                    <p data-i18n="visual.body">
-                        CenturyDiary는 보라와 핑크를 중심으로 한 부드러운 색감, 파스텔 종이 같은 배경,
-                        가벼운 카드 UI로 쓰는 부담은 낮추고 다시 펼쳐보는 즐거움은 살렸습니다.
-                    </p>
-                </div>
-                <img src="centurydiary-bg-1.jpg" alt="CenturyDiary mood preview">
-            </div>
-        </section>
-    </main>
-
-    <footer class="studio-footer">
-        <div class="container footer-grid">
-            <p id="footer-copyright" data-i18n="footer.copyright">&copy; 2026 Dosusu. All rights reserved.</p>
-            <p>
-                <a href="/" data-i18n="footer.home">Dosusu Home</a> ·
-                <a href="/centurydiary-privacy-policy.html" data-i18n="footer.privacy">Privacy Policy</a> ·
-                <a href="/centurydiary-terms-of-service.html" data-i18n="footer.terms">Terms</a> ·
-                <a href="mailto:jj@dosusu.com">jj@dosusu.com</a>
-            </p>
+        <h3>짧은 일기와 월별 카드</h3>
+        <p>오늘의 질문을 보고 떠오르는 장면을 한 줄로 남겨 보세요. 사진과 기분을 곁들여도 좋아요. 이달의 카드를 한 장씩 넘기다 마음에 드는 날을 누르면 일기 전체를 읽을 수 있어요.</p>
+      </article>
+      <article>
+        <div class="scene collage" aria-hidden="true">
+          <img src="centurydiary-web/summer-shore.webp" loading="lazy" width="620" height="465" alt="">
+          <p>05&nbsp; / &nbsp;01</p>
         </div>
-    </footer>
-
-    <script src="js/site-i18n.js"></script>
+        <h3>사진과 글로 꾸미는 감성 일기</h3>
+        <p>여섯 가지 분위기의 속지 중 하나를 골라 사진과 글을 놓아 보세요. 이미지 이모지는 여섯 가지 주제별로 20개 이상씩 준비했어요. 글상자의 크기와 색을 바꾸고 앱 테마까지 취향에 맞게 고를 수 있어요. 다시 보고 싶은 감성 일기는 글이나 이모지로 찾아보세요.</p>
+      </article>
+    </div>
+  </section>
+  <div class="wrap gallery"><figure><a href="centurydiary-web/01-timeline-ko.webp"><img loading="lazy" width="720" height="1564" src="centurydiary-web/01-timeline-ko.webp" alt="100년의 오늘 · iPhone · 한국어"></a><figcaption>100년의 오늘</figcaption></figure>
+<figure><a href="centurydiary-web/02-home-ko.webp"><img loading="lazy" width="720" height="1564" src="centurydiary-web/02-home-ko.webp" alt="이달의 일기 · iPhone · 한국어"></a><figcaption>이달의 일기</figcaption></figure>
+<figure><a href="centurydiary-web/03-canvas-ko.webp"><img loading="lazy" width="720" height="1564" src="centurydiary-web/03-canvas-ko.webp" alt="감성 일기 · iPhone · 한국어"></a><figcaption>감성 일기</figcaption></figure>
+<figure><a href="centurydiary-web/04-vault-ko.webp"><img loading="lazy" width="720" height="1564" src="centurydiary-web/04-vault-ko.webp" alt="기억보관함 · iPhone · 한국어"></a><figcaption>기억보관함</figcaption></figure></div>
+  <section class="backup">
+    <div class="wrap">
+      <h2>평생 다이어리로 간직하려면</h2>
+      <p>로그인 없이 오프라인에서 쓰고 읽을 수 있어요. 일기와 사진은 기기에 저장되며 앱에서 자동으로 백업하지 않아요. 기기를 바꾸거나 앱을 삭제하기 전에 설정에서 데이터를 ZIP 파일로 내보내 앱 밖에 따로 보관해 주세요. 설정에서 해당 파일을 다시 가져올 수 있어요.</p>
+      <div role="group" aria-label="시작하기"><div class="stores">
+      <a href="https://apps.apple.com/app/id6764597766" lang="en"><span>iOS</span> App Store</a>
+      <a href="https://play.google.com/store/apps/details?id=com.dosusu.CenturyDiary" lang="en"><span>Android</span> Google Play</a>
+    </div></div>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a href="https://www.dosusu.com/">© Dosusu</a>
+  <a href="https://www.dosusu.com/centurydiary-privacy-policy.html">개인정보 처리방침</a>
+  <a href="https://www.dosusu.com/centurydiary-terms-of-service.html">이용약관</a>
+  <a href="https://www.dosusu.com/centurydiary-account-deletion.html">계정 삭제 안내</a>
+  <a href="mailto:jj@dosusu.com">jj@dosusu.com</a>
+</footer>
 </body>
 </html>
