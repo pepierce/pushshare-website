@@ -1,122 +1,81 @@
-<!DOCTYPE html>
-<html lang="ja">
+<!doctype html>
+<html lang="ja" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="仕事用Androidやサブ端末の通知をiPhoneへ転送して一か所で確認する方法を説明します。">
-    <meta property="og:title" content="Android通知をiPhoneで受け取る方法 | PushShare">
-    <meta property="og:description" content="仕事用Androidやサブ端末の通知をiPhoneへ転送して一か所で確認する方法を説明します。">
-    <meta property="og:type" content="article">
-    <meta property="og:url" content="https://www.dosusu.com/ja/pushshare/android-notifications-on-iphone.html">
-    <meta property="og:image" content="https://www.dosusu.com/pushshare-icon.png">
-    <link rel="canonical" href="https://www.dosusu.com/ja/pushshare/android-notifications-on-iphone.html">
-    <link rel="alternate" hreflang="ko" href="https://www.dosusu.com/ko/pushshare/android-notifications-on-iphone.html">
-    <link rel="alternate" hreflang="en" href="https://www.dosusu.com/en/pushshare/android-notifications-on-iphone.html">
-    <link rel="alternate" hreflang="ja" href="https://www.dosusu.com/ja/pushshare/android-notifications-on-iphone.html">
-    <link rel="alternate" hreflang="zh-CN" href="https://www.dosusu.com/zh-cn/pushshare/android-notifications-on-iphone.html">
-    <link rel="alternate" hreflang="zh-TW" href="https://www.dosusu.com/zh-tw/pushshare/android-notifications-on-iphone.html">
-    <link rel="alternate" hreflang="ru" href="https://www.dosusu.com/ru/pushshare/android-notifications-on-iphone.html">
-    <link rel="alternate" hreflang="tr" href="https://www.dosusu.com/tr/pushshare/android-notifications-on-iphone.html">
-    <link rel="alternate" hreflang="es" href="https://www.dosusu.com/es/pushshare/android-notifications-on-iphone.html">
-    <link rel="alternate" hreflang="x-default" href="https://www.dosusu.com/en/pushshare/android-notifications-on-iphone.html">
-    <title>Android通知をiPhoneで受け取る方法 | PushShare</title>
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="icon" type="image/png" href="/favicon.png">
-    <link rel="stylesheet" href="/styles.css">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Android通知をiPhoneで受け取る方法", "description": "仕事用Androidやサブ端末の通知をiPhoneへ転送して一か所で確認する方法を説明します。", "mainEntityOfPage": "https://www.dosusu.com/ja/pushshare/android-notifications-on-iphone.html", "publisher": {"@type": "Organization", "name": "Dosusu", "url": "https://www.dosusu.com"}}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Android通知をiPhoneで受け取る方法 | PushShare</title>
+<meta name="robots" content="max-image-preview:large">
+<meta name="description" content="両方のスマホにPushShareを入れ、同じアカウントでログインします。Android側で通知を転送するアプリと受信先のiPhoneを選びます。iPhoneからAndroidへの転送はできません。">
+<link rel="canonical" href="https://www.dosusu.com/ja/pushshare/android-notifications-on-iphone.html">
+<link rel="alternate" hreflang="ko" href="https://www.dosusu.com/ko/pushshare/android-notifications-on-iphone.html">
+<link rel="alternate" hreflang="en" href="https://www.dosusu.com/en/pushshare/android-notifications-on-iphone.html">
+<link rel="alternate" hreflang="ja" href="https://www.dosusu.com/ja/pushshare/android-notifications-on-iphone.html">
+<link rel="alternate" hreflang="zh-CN" href="https://www.dosusu.com/zh-cn/pushshare/android-notifications-on-iphone.html">
+<link rel="alternate" hreflang="zh-TW" href="https://www.dosusu.com/zh-tw/pushshare/android-notifications-on-iphone.html">
+<link rel="alternate" hreflang="es" href="https://www.dosusu.com/es/pushshare/android-notifications-on-iphone.html">
+<link rel="alternate" hreflang="ru" href="https://www.dosusu.com/ru/pushshare/android-notifications-on-iphone.html">
+<link rel="alternate" hreflang="tr" href="https://www.dosusu.com/tr/pushshare/android-notifications-on-iphone.html">
+<link rel="alternate" hreflang="x-default" href="https://www.dosusu.com/en/pushshare/android-notifications-on-iphone.html">
+<meta property="og:site_name" content="Dosusu">
+<meta property="og:title" content="Android通知をiPhoneで受け取る方法 | PushShare">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.dosusu.com/ja/pushshare/android-notifications-on-iphone.html">
+<meta property="og:description" content="両方のスマホにPushShareを入れ、同じアカウントでログインします。Android側で通知を転送するアプリと受信先のiPhoneを選びます。iPhoneからAndroidへの転送はできません。">
+<meta property="og:image" content="https://www.dosusu.com/media/pushshare.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/media/pushshare-icon.webp">
+<script src="/studio/language.js" data-locales="ko en ja zh-CN zh-TW es fr de pt it ru tr vi id ms pl nl th hi ar fa bn ur"></script>
+<link rel="stylesheet" href="/studio/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","url":"https://www.dosusu.com/ja/pushshare/android-notifications-on-iphone.html","name":"Android通知をiPhoneで受け取る方法","description":"両方のスマホにPushShareを入れ、同じアカウントでログインします。Android側で通知を転送するアプリと受信先のiPhoneを選びます。iPhoneからAndroidへの転送はできません。","inLanguage":"ja","image":"https://www.dosusu.com/media/pushshare.webp","publisher":{"@type":"Organization","@id":"https://www.dosusu.com/#studio","name":"Dosusu","url":"https://www.dosusu.com/","logo":"https://www.dosusu.com/media/studio.svg"},"isPartOf":{"@type":"WebSite","@id":"https://www.dosusu.com/#website","name":"Dosusu","url":"https://www.dosusu.com/"},"@type":"TechArticle","headline":"Android通知をiPhoneで受け取る方法","author":{"@id":"https://www.dosusu.com/#studio"},"about":{"@type":"MobileApplication","name":"PushShare","url":"https://www.dosusu.com/ja/pushshare.html"}}</script>
+<script defer src="/studio/site.js"></script>
 </head>
-<body class="seo-page">
-    <header class="seo-header">
-        <div class="container studio-nav">
-            <a href="/" class="studio-logo">Dosusu</a>
-            <nav class="studio-links" aria-label="PushShare navigation">
-                <a href="/pushshare.html">PushShare</a>
-                <a href="#guide">ガイド</a>
-                <a href="#download">ダウンロード</a>
-            </nav>
-        </div>
-    </header>
+<body class="pushshare guide">
+<header class="top" id="top"><div class="wrap bar">
+    <a class="logo" data-home href="/ja/" dir="ltr"><img src="/media/studio.svg" width="40" height="40" alt="">dosusu</a>
+    <nav><a data-home href="/ja/#apps">アプリとゲーム</a><a href="#how-it-works">使い方</a><a href="#contact">お問い合わせ</a></nav><details class="languages"><summary><svg class="ico globe" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="12" cy="12" r="9.6"/><ellipse cx="12" cy="12" rx="4.2" ry="9.6"/><path d="M2 12h20"/></svg><span>日本語</span><svg class="ico down" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m6 9 6 6 6-6"/></svg></summary><div><a lang="ko" dir="auto" hreflang="ko" href="/ko/pushshare/android-notifications-on-iphone.html">한국어</a><a lang="en" dir="auto" hreflang="en" href="/en/pushshare/android-notifications-on-iphone.html">English</a><a lang="ja" dir="auto" hreflang="ja" href="/ja/pushshare/android-notifications-on-iphone.html" aria-current="page">日本語</a><a lang="zh-CN" dir="auto" hreflang="zh-CN" href="/zh-cn/pushshare/android-notifications-on-iphone.html">简体中文</a><a lang="zh-TW" dir="auto" hreflang="zh-TW" href="/zh-tw/pushshare/android-notifications-on-iphone.html">繁體中文</a><a lang="es" dir="auto" hreflang="es" href="/es/pushshare/android-notifications-on-iphone.html">Español</a><a lang="ru" dir="auto" hreflang="ru" href="/ru/pushshare/android-notifications-on-iphone.html">Русский</a><a lang="tr" dir="auto" hreflang="tr" href="/tr/pushshare/android-notifications-on-iphone.html">Türkçe</a></div></details>
+    </div></header>
+<main><div class="wrap"><section class="product">
+    <div class="summary"><a class="crumb"  href="/ja/pushshare.html"><img width="38" height="38" alt="" src="/media/pushshare-icon.webp">PushShare</a>
+    <h1>Android通知をiPhoneで受け取る方法</h1><p>両方のスマホにPushShareを入れ、同じアカウントでログインします。Android側で通知を転送するアプリと受信先のiPhoneを選びます。iPhoneからAndroidへの転送はできません。</p><div class="actions" id="download"><a class="store" href="https://play.google.com/store/apps/details?id=com.dosusu.pushshare" dir="ltr"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path fill="#42d68a" d="M3 1 16 9l-4 4Z"/><path fill="#43b7ff" d="M3 1 13 12 3 23Z"/><path fill="#fc595f" d="M3 23 13 12l3 3Z"/><path fill="#ffd13a" d="m16 9 5 3-5 3-3-3Z"/></svg>Google Play</a><a class="store" href="https://apps.apple.com/app/id6748575432" dir="ltr"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M17 1c0 2.9-2.1 5.1-4.8 5.1C12.1 3.6 14.3 1.2 17 1ZM20.9 8.3a5.2 5.2 0 0 0-2.6 4.4c0 2.1 1.3 3.9 3.2 4.6-1 2.4-2.9 5.9-5.1 5.9-1.4 0-2.2-.9-4-.9s-2.7.9-4 .9C5.9 23.2 2.5 17 2.5 12.8c0-4 2.5-6.5 5.7-6.5 1.5 0 3.2 1 4.1 1 1.1 0 2.9-1.2 4.7-1.2a5.2 5.2 0 0 1 3.9 2.2Z"/></svg>App Store</a>
+    <details class="qr"><summary><svg class="ico qr" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h4v4M14 21h2M21 14h.1"/></svg> QR</summary><div><a href="https://play.google.com/store/apps/details?id=com.dosusu.pushshare"><img alt="QR" src="/media/pushshare-android.svg" width="126" height="126">Android</a><a href="https://apps.apple.com/app/id6748575432"><img alt="QR" src="/media/pushshare-ios.svg" width="126" height="126">iPhone</a></div></details></div>
+    <a class="jump" href="#how-it-works"><svg class="ico book" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M2 5q5-2 10 1 5-3 10-1v14q-5-2-10 1-5-3-10-1ZM12 6v14"/></svg>使い方 <svg class="ico down" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m6 9 6 6 6-6"/></svg></a></div>
+    <div class="phones" dir="ltr" aria-hidden="true">
+      <svg viewBox="0 0 600 350" fill="none" stroke="#174e48" stroke-linecap="round">
+        <path d="M141 200C106 219 25 170 38 115C58 37 151 56 288 118C348 146 334 212 276 184C229 161 289 98 364 79" stroke-width="2.8" stroke-dasharray="4 8"/>
+        <path d="M502 95l17 -12m-20 -4 7 -17m-1 49 22 2" stroke-width="4"/>
+      </svg>
+      <span class="handset android"><img src="/media/ps-ja-home.webp" alt="" fetchpriority="high"></span>
+      <span class="handset ios"><img src="/media/ps-ja-ios.webp" alt="" fetchpriority="high"></span>
+      <svg viewBox="0 0 600 350" fill="none">
+        <g transform="translate(-8 -10) rotate(-10 383 73)" stroke="#1d2d27" stroke-width="3.2" stroke-linejoin="round">
+        <path d="M345 66 432 47 384 119 375 85Z" fill="#ff6841"/>
+        <path d="M375 85 432 47 364 76 345 66Z" fill="#fffdf1"/>
+        <path d="m375 85 9 34 -18 -27Z" fill="#cb391a"/>
+        </g>
+      </svg></div></section>
+    <div class="manual"><section class="chunk" id="how-it-works"><h2 id="guide">準備するもの</h2>
+    <ol class="steps"><li><h3>Android → iPhone</h3><p>両方の端末にPushShareを入れ、同じアカウントでログインします。送信はAndroidから。iPhoneは受信専用です。</p></li><li><h3>通知アクセス権限 / 通知権限</h3><p>Androidで通知へのアクセスを許可し、受信側でPushShareの通知をオンにします。</p></li><li><h3>ターゲットアプリ → 選択   /   デバイス → 管理</h3><p>転送元のアプリを1つ選び、別途、端末一覧で受信するスマホにチェックを入れます。最初はフィルターを空にしてください。</p></li><li><h3>メッセージ → 表示</h3><p>選んだアプリで新しい通知を受けてみましょう。届かない場合は両端末の通信状況、Androidのバッテリー制限、契約状況または無料送信の残り回数を確認してください。</p></li></ol></section>
+    <aside class="highlight"><h2>フィルター</h2>
+    <p>カンマ（,）で区切られたフィルターフレーズを入力してください。
+これらのフレーズを含むプッシュのみが転送されます。</p><p>「会議」をフィルターにして、同じアプリで「会議が始まります」と「お昼休み」の通知を試します。最初の通知だけ届くか確認しましょう。</p>
+    </aside>
+    <div class="shots" style="--cols:4"><figure><a href="/media/ps-ja-home.webp"><img src="/media/ps-ja-home.webp" loading="lazy" alt="Android · PushShare"></a><figcaption>Android · PushShare</figcaption></figure><figure><a href="/media/ps-ja-apps.webp"><img src="/media/ps-ja-apps.webp" loading="lazy" alt="ターゲットアプリを選択"></a><figcaption>ターゲットアプリを選択</figcaption></figure><figure><a href="/media/ps-ja-devices.webp"><img src="/media/ps-ja-devices.webp" loading="lazy" alt="マイデバイス管理"></a><figcaption>マイデバイス管理</figcaption></figure><figure><a href="/media/ps-ja-ios.webp"><img src="/media/ps-ja-ios.webp" loading="lazy" alt="iPhone · PushShare"></a><figcaption>iPhone · PushShare</figcaption></figure></div>
+    <section class="chunk" id="use-cases">
 
-    <main>
-        <section class="seo-hero">
-            <div class="container seo-hero-grid">
-                <div class="seo-copy">
-                    <p class="seo-breadcrumb"><a href="/">Dosusu</a> / <a href="/pushshare.html">PushShare</a></p>
-                    <p class="eyebrow">PushShare guide</p>
-                    <h1>Android通知をiPhoneで受け取る方法</h1>
-                    <p class="seo-lead">仕事用Androidやサブ端末を使っていると、大切な通知が別の端末に残りがちです。PushShareは選択したAndroid通知をiPhoneへ転送します。</p>
-                    <div class="studio-actions">
-                        <a href="/pushshare.html" class="studio-button primary-button">PushShare製品ページを見る</a>
-                        <a href="/ja/pushshare/android-notifications-on-apple-watch.html" class="studio-button secondary-button">Apple WatchでAndroid通知を受け取る方法</a>
-                    </div>
-                </div>
-                <aside class="seo-summary" aria-label="要約">
-                    <h2>要約</h2>
-                    <ul><li>仕事用Androidやサブ端末を使っていると、大切な通知が別の端末に残りがちです。PushShareは選択したAndroid通知をiPhoneへ転送します。</li><li>Android端末からiPhoneへ通知を転送します。すべてではなく、必要なアプリやキーワードだけを選べます。</li><li>PushShareでは転送するアプリを選択でき、最近の転送メッセージをアプリ内で確認できます。</li></ul>
-                    <div class="seo-language-nav" aria-label="他の言語で読む">
-                        <span>他の言語で読む</span>
-                        <a href="/ko/pushshare/android-notifications-on-iphone.html" hreflang="ko">한국어</a>
-                            <a href="/en/pushshare/android-notifications-on-iphone.html" hreflang="en">English</a>
-                            <a href="/ja/pushshare/android-notifications-on-iphone.html" hreflang="ja" aria-current="page">日本語</a>
-                            <a href="/zh-cn/pushshare/android-notifications-on-iphone.html" hreflang="zh-CN">简体中文</a>
-                            <a href="/zh-tw/pushshare/android-notifications-on-iphone.html" hreflang="zh-TW">繁體中文</a>
-                            <a href="/ru/pushshare/android-notifications-on-iphone.html" hreflang="ru">Русский</a>
-                            <a href="/tr/pushshare/android-notifications-on-iphone.html" hreflang="tr">Türkçe</a>
-                            <a href="/es/pushshare/android-notifications-on-iphone.html" hreflang="es">Español</a>
-                    </div>
-                </aside>
-            </div>
-        </section>
-
-        <section id="guide" class="seo-section">
-            <div class="container seo-layout">
-                <div class="seo-main">
-                    <article class="seo-card">
-                        <h2>仕組み</h2>
-                        <p>Android端末からiPhoneへ通知を転送します。すべてではなく、必要なアプリやキーワードだけを選べます。</p>
-                    </article>
-                    <article class="seo-card">
-                        <h2>準備するもの</h2>
-                        <p>PushShareをインストールしたAndroid送信端末と、iPhoneまたはAndroid受信端末が必要です。2台の端末は同じアカウントで接続します。</p>
-                    </article>
-                    <article class="seo-card">
-                        <h2>設定手順</h2>
-                        <ol><li>AndroidとiPhoneにPushShareをインストール</li><li>同じアカウントでログイン</li><li>転送するアプリを選択</li><li>通知設定を確認</li><li>テスト通知で動作確認</li></ol>
-                    </article>
-                    <article class="seo-card">
-                        <h2>向いている使い方</h2>
-                        <p>仕事用端末、サブ端末、家族端末の重要な通知をメイン端末で確認したい場合に適しています。</p>
-                    </article>
-                    <article class="seo-card">
-                        <h2>プライバシーとメッセージ履歴</h2>
-                        <p>転送メッセージは端末ごとに最新100件まで保持され、ログアウト、端末削除、アカウント削除時には関連するサーバー保存メッセージも削除されます。</p>
-                    </article>
-                </div>
-                <aside class="seo-aside">
-                    <h2>クイックスタート</h2>
-                    <ul><li>AndroidとiPhoneにPushShareをインストール</li><li>同じアカウントでログイン</li><li>転送するアプリを選択</li><li>通知設定を確認</li><li>テスト通知で動作確認</li></ul>
-                    <h2 style="margin-top: 1.4rem;">関連ガイド</h2>
-                    <p><a href="/ja/pushshare/android-notifications-on-apple-watch.html">Apple WatchでAndroid通知を受け取る方法</a></p>
-                    <div id="download" class="studio-actions">
-                        <a href="https://play.google.com/store/apps/details?id=com.dosusu.pushshare" class="studio-button primary-button" target="_blank" rel="noopener noreferrer">Android版をダウンロード</a>
-                        <a href="https://apps.apple.com/app/id6748575432" class="studio-button secondary-button" target="_blank" rel="noopener noreferrer">iOS版をダウンロード</a>
-                    </div>
-                </aside>
-            </div>
-        </section>
-    </main>
-
-    <footer class="studio-footer">
-        <div class="container footer-grid">
-            <p>&copy; 2026 Dosusu. All rights reserved.</p>
-            <p>
-                <a href="/pushshare.html">PushShare</a> ·
-                <a href="/privacy-policy.html">プライバシーポリシー</a> ·
-                <a href="/terms.html">利用規約</a>
-            </p>
-        </div>
-    </footer>
+    <h2 class="chunk">お困りですか？</h2>
+    <details class="answer"><summary>端末がグレーで選べないときは？<svg class="ico down" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m6 9 6 6 6-6"/></svg></summary><p>プッシュ通知の登録が完了していないため、この端末は選択できません。</p></details><details class="answer"><summary>無料でどのくらい試せますか？<svg class="ico down" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m6 9 6 6 6-6"/></svg></summary><p>登録後3日間は無料で利用できます。無料期間後も合計50件の通知転送を無料で利用でき、広告視聴で追加の無料送信回数を受け取ることもできます。 ※ 安定したサービス提供のため、プッシュ送信は1日（UTC基準）1,000回に制限されています。</p></details><details class="answer"><summary>プライバシーとメッセージ履歴<svg class="ico down" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m6 9 6 6 6-6"/></svg></summary><p>転送メッセージは端末ごとに最新100件まで保持され、ログアウト、端末削除、アカウント削除時には関連するサーバー保存メッセージも削除されます。</p></details>
+    </section><section class="guide-links" id="guides"><h2>PushShare <span>/</span> 使い方</h2><a href="/ja/pushshare.html#how-it-works"><svg class="ico book" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M2 5q5-2 10 1 5-3 10-1v14q-5-2-10 1-5-3-10-1ZM12 6v14"/></svg><span>Androidの通知を別のスマホに転送するには</span><svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a href="/ja/pushshare/android-notifications-on-apple-watch.html"><svg class="ico book" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M2 5q5-2 10 1 5-3 10-1v14q-5-2-10 1-5-3-10-1ZM12 6v14"/></svg><span lang="ja">Apple WatchでAndroid通知を受け取る方法</span><svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></section></div></div>
+    <dialog class="viewer" aria-labelledby="shot-name">
+      <div class="viewer-bar"><span id="shot-name" aria-live="polite"><bdi dir="ltr"></bdi> <span></span></span>
+        <button type="button" aria-label="閉じる" autofocus>×</button></div>
+      <div class="viewer-body">
+        <button type="button" data-step="-1" aria-label="前の画像"><svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+        <img alt="">
+        <button type="button" data-step="1" aria-label="次の画像"><svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+      </div>
+    </dialog></main>
+<footer id="contact"><div class="wrap"><div class="foot"><a class="logo" data-home href="/ja/" dir="ltr"><img src="/media/studio.svg" width="40" height="40" alt="">dosusu</a>
+    <a dir="ltr" href="mailto:jj@dosusu.com">jj@dosusu.com <svg class="ico next" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m6 18 12-12M6 6h12v12"/></svg></a></div>
+    <div class="foot links"><span dir="ltr">© Dosusu</span><div><a href="/pushshare-reset-password.html?lang=ja">パスワードを再設定</a><a href="/privacy-policy.html?lang=ja">プライバシーポリシー</a><a href="/terms.html?lang=ja">利用規約</a></div></div></div></footer>
 </body>
 </html>

@@ -1,122 +1,81 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
+<!doctype html>
+<html lang="zh-CN" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="说明如何将工作 Android 或备用机通知转发到 iPhone，并在 Apple Watch 上查看。">
-    <meta property="og:title" content="如何在 Apple Watch 接收 Android 通知 | PushShare">
-    <meta property="og:description" content="说明如何将工作 Android 或备用机通知转发到 iPhone，并在 Apple Watch 上查看。">
-    <meta property="og:type" content="article">
-    <meta property="og:url" content="https://www.dosusu.com/zh-cn/pushshare/android-notifications-on-apple-watch.html">
-    <meta property="og:image" content="https://www.dosusu.com/pushshare-icon.png">
-    <link rel="canonical" href="https://www.dosusu.com/zh-cn/pushshare/android-notifications-on-apple-watch.html">
-    <link rel="alternate" hreflang="ko" href="https://www.dosusu.com/ko/pushshare/android-notifications-on-apple-watch.html">
-    <link rel="alternate" hreflang="en" href="https://www.dosusu.com/en/pushshare/android-notifications-on-apple-watch.html">
-    <link rel="alternate" hreflang="ja" href="https://www.dosusu.com/ja/pushshare/android-notifications-on-apple-watch.html">
-    <link rel="alternate" hreflang="zh-CN" href="https://www.dosusu.com/zh-cn/pushshare/android-notifications-on-apple-watch.html">
-    <link rel="alternate" hreflang="zh-TW" href="https://www.dosusu.com/zh-tw/pushshare/android-notifications-on-apple-watch.html">
-    <link rel="alternate" hreflang="ru" href="https://www.dosusu.com/ru/pushshare/android-notifications-on-apple-watch.html">
-    <link rel="alternate" hreflang="tr" href="https://www.dosusu.com/tr/pushshare/android-notifications-on-apple-watch.html">
-    <link rel="alternate" hreflang="es" href="https://www.dosusu.com/es/pushshare/android-notifications-on-apple-watch.html">
-    <link rel="alternate" hreflang="x-default" href="https://www.dosusu.com/en/pushshare/android-notifications-on-apple-watch.html">
-    <title>如何在 Apple Watch 接收 Android 通知 | PushShare</title>
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="icon" type="image/png" href="/favicon.png">
-    <link rel="stylesheet" href="/styles.css">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "如何在 Apple Watch 接收 Android 通知", "description": "说明如何将工作 Android 或备用机通知转发到 iPhone，并在 Apple Watch 上查看。", "mainEntityOfPage": "https://www.dosusu.com/zh-cn/pushshare/android-notifications-on-apple-watch.html", "publisher": {"@type": "Organization", "name": "Dosusu", "url": "https://www.dosusu.com"}}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>如何通过 iPhone 在 Apple Watch 上接收安卓通知 | PushShare</title>
+<meta name="robots" content="max-image-preview:large">
+<meta name="description" content="PushShare 先将安卓通知转发到与 Apple Watch 配对的 iPhone。手表能否显示通知取决于通知镜像设置和设备的锁定状态。不能跳过 iPhone 直接与安卓手机配对。">
+<link rel="canonical" href="https://www.dosusu.com/zh-cn/pushshare/android-notifications-on-apple-watch.html">
+<link rel="alternate" hreflang="ko" href="https://www.dosusu.com/ko/pushshare/android-notifications-on-apple-watch.html">
+<link rel="alternate" hreflang="en" href="https://www.dosusu.com/en/pushshare/android-notifications-on-apple-watch.html">
+<link rel="alternate" hreflang="ja" href="https://www.dosusu.com/ja/pushshare/android-notifications-on-apple-watch.html">
+<link rel="alternate" hreflang="zh-CN" href="https://www.dosusu.com/zh-cn/pushshare/android-notifications-on-apple-watch.html">
+<link rel="alternate" hreflang="zh-TW" href="https://www.dosusu.com/zh-tw/pushshare/android-notifications-on-apple-watch.html">
+<link rel="alternate" hreflang="es" href="https://www.dosusu.com/es/pushshare/android-notifications-on-apple-watch.html">
+<link rel="alternate" hreflang="ru" href="https://www.dosusu.com/ru/pushshare/android-notifications-on-apple-watch.html">
+<link rel="alternate" hreflang="tr" href="https://www.dosusu.com/tr/pushshare/android-notifications-on-apple-watch.html">
+<link rel="alternate" hreflang="x-default" href="https://www.dosusu.com/en/pushshare/android-notifications-on-apple-watch.html">
+<meta property="og:site_name" content="Dosusu">
+<meta property="og:title" content="如何通过 iPhone 在 Apple Watch 上接收安卓通知 | PushShare">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.dosusu.com/zh-cn/pushshare/android-notifications-on-apple-watch.html">
+<meta property="og:description" content="PushShare 先将安卓通知转发到与 Apple Watch 配对的 iPhone。手表能否显示通知取决于通知镜像设置和设备的锁定状态。不能跳过 iPhone 直接与安卓手机配对。">
+<meta property="og:image" content="https://www.dosusu.com/media/pushshare.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/media/pushshare-icon.webp">
+<script src="/studio/language.js" data-locales="ko en ja zh-CN zh-TW es fr de pt it ru tr vi id ms pl nl th hi ar fa bn ur"></script>
+<link rel="stylesheet" href="/studio/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","url":"https://www.dosusu.com/zh-cn/pushshare/android-notifications-on-apple-watch.html","name":"如何通过 iPhone 在 Apple Watch 上接收安卓通知","description":"PushShare 先将安卓通知转发到与 Apple Watch 配对的 iPhone。手表能否显示通知取决于通知镜像设置和设备的锁定状态。不能跳过 iPhone 直接与安卓手机配对。","inLanguage":"zh-CN","image":"https://www.dosusu.com/media/pushshare.webp","publisher":{"@type":"Organization","@id":"https://www.dosusu.com/#studio","name":"Dosusu","url":"https://www.dosusu.com/","logo":"https://www.dosusu.com/media/studio.svg"},"isPartOf":{"@type":"WebSite","@id":"https://www.dosusu.com/#website","name":"Dosusu","url":"https://www.dosusu.com/"},"@type":"TechArticle","headline":"如何通过 iPhone 在 Apple Watch 上接收安卓通知","author":{"@id":"https://www.dosusu.com/#studio"},"citation":"https://support.apple.com/en-us/108369","about":{"@type":"MobileApplication","name":"PushShare","url":"https://www.dosusu.com/zh-cn/pushshare.html"}}</script>
+<script defer src="/studio/site.js"></script>
 </head>
-<body class="seo-page">
-    <header class="seo-header">
-        <div class="container studio-nav">
-            <a href="/" class="studio-logo">Dosusu</a>
-            <nav class="studio-links" aria-label="PushShare navigation">
-                <a href="/pushshare.html">PushShare</a>
-                <a href="#guide">指南</a>
-                <a href="#download">下载</a>
-            </nav>
-        </div>
-    </header>
+<body class="pushshare guide">
+<header class="top" id="top"><div class="wrap bar">
+    <a class="logo" data-home href="/zh-cn/" dir="ltr"><img src="/media/studio.svg" width="40" height="40" alt="">dosusu</a>
+    <nav><a data-home href="/zh-cn/#apps">应用与游戏</a><a href="#how-it-works">使用指南</a><a href="#contact">联系</a></nav><details class="languages"><summary><svg class="ico globe" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="12" cy="12" r="9.6"/><ellipse cx="12" cy="12" rx="4.2" ry="9.6"/><path d="M2 12h20"/></svg><span>简体中文</span><svg class="ico down" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m6 9 6 6 6-6"/></svg></summary><div><a lang="ko" dir="auto" hreflang="ko" href="/ko/pushshare/android-notifications-on-apple-watch.html">한국어</a><a lang="en" dir="auto" hreflang="en" href="/en/pushshare/android-notifications-on-apple-watch.html">English</a><a lang="ja" dir="auto" hreflang="ja" href="/ja/pushshare/android-notifications-on-apple-watch.html">日本語</a><a lang="zh-CN" dir="auto" hreflang="zh-CN" href="/zh-cn/pushshare/android-notifications-on-apple-watch.html" aria-current="page">简体中文</a><a lang="zh-TW" dir="auto" hreflang="zh-TW" href="/zh-tw/pushshare/android-notifications-on-apple-watch.html">繁體中文</a><a lang="es" dir="auto" hreflang="es" href="/es/pushshare/android-notifications-on-apple-watch.html">Español</a><a lang="ru" dir="auto" hreflang="ru" href="/ru/pushshare/android-notifications-on-apple-watch.html">Русский</a><a lang="tr" dir="auto" hreflang="tr" href="/tr/pushshare/android-notifications-on-apple-watch.html">Türkçe</a></div></details>
+    </div></header>
+<main><div class="wrap"><section class="product">
+    <div class="summary"><a class="crumb"  href="/zh-cn/pushshare.html"><img width="38" height="38" alt="" src="/media/pushshare-icon.webp">PushShare</a>
+    <h1>如何通过 iPhone 在 Apple Watch 上接收安卓通知</h1><p>PushShare 先将安卓通知转发到与 Apple Watch 配对的 iPhone。手表能否显示通知取决于通知镜像设置和设备的锁定状态。不能跳过 iPhone 直接与安卓手机配对。</p><div class="actions" id="download"><a class="store" href="https://play.google.com/store/apps/details?id=com.dosusu.pushshare" dir="ltr"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path fill="#42d68a" d="M3 1 16 9l-4 4Z"/><path fill="#43b7ff" d="M3 1 13 12 3 23Z"/><path fill="#fc595f" d="M3 23 13 12l3 3Z"/><path fill="#ffd13a" d="m16 9 5 3-5 3-3-3Z"/></svg>Google Play</a><a class="store" href="https://apps.apple.com/app/id6748575432" dir="ltr"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M17 1c0 2.9-2.1 5.1-4.8 5.1C12.1 3.6 14.3 1.2 17 1ZM20.9 8.3a5.2 5.2 0 0 0-2.6 4.4c0 2.1 1.3 3.9 3.2 4.6-1 2.4-2.9 5.9-5.1 5.9-1.4 0-2.2-.9-4-.9s-2.7.9-4 .9C5.9 23.2 2.5 17 2.5 12.8c0-4 2.5-6.5 5.7-6.5 1.5 0 3.2 1 4.1 1 1.1 0 2.9-1.2 4.7-1.2a5.2 5.2 0 0 1 3.9 2.2Z"/></svg>App Store</a>
+    <details class="qr"><summary><svg class="ico qr" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h4v4M14 21h2M21 14h.1"/></svg> QR</summary><div><a href="https://play.google.com/store/apps/details?id=com.dosusu.pushshare"><img alt="QR" src="/media/pushshare-android.svg" width="126" height="126">Android</a><a href="https://apps.apple.com/app/id6748575432"><img alt="QR" src="/media/pushshare-ios.svg" width="126" height="126">iPhone</a></div></details></div>
+    <a class="jump" href="#how-it-works"><svg class="ico book" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M2 5q5-2 10 1 5-3 10-1v14q-5-2-10 1-5-3-10-1ZM12 6v14"/></svg>使用指南 <svg class="ico down" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m6 9 6 6 6-6"/></svg></a></div>
+    <div class="phones" dir="ltr" aria-hidden="true">
+      <svg viewBox="0 0 600 350" fill="none" stroke="#174e48" stroke-linecap="round">
+        <path d="M141 200C106 219 25 170 38 115C58 37 151 56 288 118C348 146 334 212 276 184C229 161 289 98 364 79" stroke-width="2.8" stroke-dasharray="4 8"/>
+        <path d="M502 95l17 -12m-20 -4 7 -17m-1 49 22 2" stroke-width="4"/>
+      </svg>
+      <span class="handset android"><img src="/media/ps-zh-CN-home.webp" alt="" fetchpriority="high"></span>
+      <span class="handset ios"><img src="/media/ps-zh-CN-ios.webp" alt="" fetchpriority="high"></span>
+      <svg viewBox="0 0 600 350" fill="none">
+        <g transform="translate(-8 -10) rotate(-10 383 73)" stroke="#1d2d27" stroke-width="3.2" stroke-linejoin="round">
+        <path d="M345 66 432 47 384 119 375 85Z" fill="#ff6841"/>
+        <path d="M375 85 432 47 364 76 345 66Z" fill="#fffdf1"/>
+        <path d="m375 85 9 34 -18 -27Z" fill="#cb391a"/>
+        </g>
+      </svg></div></section>
+    <div class="manual"><section class="chunk" id="how-it-works"><h2 id="guide">需要准备什么</h2>
+    <ol class="steps"><li><h3>Android → iPhone → Apple Watch</h3><p>两部手机都安装 PushShare 并登录同一账号。安卓手机负责发送，iPhone 只能接收。</p></li><li><h3>通知访问权限 / 通知权限</h3><p>在安卓手机上允许读取通知，在接收端开启 PushShare 通知。</p></li><li><h3>目标应用 → 选择   /   设备 → 管理</h3><p>先选一个要转发通知的应用，再到设备列表里勾选接收手机。第一次测试请留空过滤条件。</p></li><li><h3>消息 → 查看</h3><p>让所选应用收到一条新通知。如果没有转发，请检查两部手机的网络、安卓省电限制、订阅或剩余免费次数。</p></li></ol></section>
+    <aside class="highlight"><h2>工作方式</h2>
+    <p>这不是直接配对，而是通知转发。请确认 iPhone 通知设置和 Apple Watch 状态。</p><p>先确认配对的 iPhone 能收到通知。iPhone 解锁时，通知通常显示在手机上。戴好手表并解锁，锁定 iPhone 后用新通知再试一次。也请检查 Watch 应用的通知镜像设置。</p>
+    <a href="https://support.apple.com/en-us/108369">Apple Support ↗</a></aside>
+    <div class="shots" style="--cols:4"><figure><a href="/media/ps-zh-CN-home.webp"><img src="/media/ps-zh-CN-home.webp" loading="lazy" alt="Android · PushShare"></a><figcaption>Android · PushShare</figcaption></figure><figure><a href="/media/ps-zh-CN-apps.webp"><img src="/media/ps-zh-CN-apps.webp" loading="lazy" alt="选择目标应用"></a><figcaption>选择目标应用</figcaption></figure><figure><a href="/media/ps-zh-CN-devices.webp"><img src="/media/ps-zh-CN-devices.webp" loading="lazy" alt="我的设备管理"></a><figcaption>我的设备管理</figcaption></figure><figure><a href="/media/ps-zh-CN-ios.webp"><img src="/media/ps-zh-CN-ios.webp" loading="lazy" alt="iPhone · PushShare"></a><figcaption>iPhone · PushShare</figcaption></figure></div>
+    <section class="chunk" id="use-cases">
 
-    <main>
-        <section class="seo-hero">
-            <div class="container seo-hero-grid">
-                <div class="seo-copy">
-                    <p class="seo-breadcrumb"><a href="/">Dosusu</a> / <a href="/pushshare.html">PushShare</a></p>
-                    <p class="eyebrow">PushShare guide</p>
-                    <h1>如何在 Apple Watch 接收 Android 通知</h1>
-                    <p class="seo-lead">Apple Watch 并不是为直接连接 Android 手机而设计的。但如果你已经同时使用 iPhone 和 Apple Watch，可以先把 Android 通知转发到 iPhone，再根据通知规则在手表上查看。</p>
-                    <div class="studio-actions">
-                        <a href="/pushshare.html" class="studio-button primary-button">查看 PushShare 产品页</a>
-                        <a href="/zh-cn/pushshare/android-notifications-on-iphone.html" class="studio-button secondary-button">如何在 iPhone 接收 Android 通知</a>
-                    </div>
-                </div>
-                <aside class="seo-summary" aria-label="摘要">
-                    <h2>摘要</h2>
-                    <ul><li>Apple Watch 并不是为直接连接 Android 手机而设计的。但如果你已经同时使用 iPhone 和 Apple Watch，可以先把 Android 通知转发到 iPhone，再根据通知规则在手表上查看。</li><li>这不是直接配对，而是通知转发。请确认 iPhone 通知设置和 Apple Watch 状态。</li><li>PushShare 允许选择要转发的应用，并可在应用内查看最近转发的消息。</li></ul>
-                    <div class="seo-language-nav" aria-label="选择其他语言">
-                        <span>选择其他语言</span>
-                        <a href="/ko/pushshare/android-notifications-on-apple-watch.html" hreflang="ko">한국어</a>
-                            <a href="/en/pushshare/android-notifications-on-apple-watch.html" hreflang="en">English</a>
-                            <a href="/ja/pushshare/android-notifications-on-apple-watch.html" hreflang="ja">日本語</a>
-                            <a href="/zh-cn/pushshare/android-notifications-on-apple-watch.html" hreflang="zh-CN" aria-current="page">简体中文</a>
-                            <a href="/zh-tw/pushshare/android-notifications-on-apple-watch.html" hreflang="zh-TW">繁體中文</a>
-                            <a href="/ru/pushshare/android-notifications-on-apple-watch.html" hreflang="ru">Русский</a>
-                            <a href="/tr/pushshare/android-notifications-on-apple-watch.html" hreflang="tr">Türkçe</a>
-                            <a href="/es/pushshare/android-notifications-on-apple-watch.html" hreflang="es">Español</a>
-                    </div>
-                </aside>
-            </div>
-        </section>
-
-        <section id="guide" class="seo-section">
-            <div class="container seo-layout">
-                <div class="seo-main">
-                    <article class="seo-card">
-                        <h2>工作方式</h2>
-                        <p>这不是直接配对，而是通知转发。请确认 iPhone 通知设置和 Apple Watch 状态。</p>
-                    </article>
-                    <article class="seo-card">
-                        <h2>需要准备什么</h2>
-                        <p>需要安装 PushShare 的 Android 发送设备，以及 iPhone 或 Android 接收设备。两台设备需要使用同一账号。</p>
-                    </article>
-                    <article class="seo-card">
-                        <h2>设置步骤</h2>
-                        <ol><li>在 Android 和 iPhone 安装 PushShare</li><li>使用同一账号登录</li><li>选择要转发的应用</li><li>检查通知设置</li><li>发送测试通知</li></ol>
-                    </article>
-                    <article class="seo-card">
-                        <h2>适合的使用场景</h2>
-                        <p>适合想在主力设备查看工作机、备用机或家人设备重要通知的情况。</p>
-                    </article>
-                    <article class="seo-card">
-                        <h2>隐私与消息记录</h2>
-                        <p>每台设备最多保留最近 100 条转发消息；退出登录、删除设备或删除账号时，相关服务器消息也会删除。</p>
-                    </article>
-                </div>
-                <aside class="seo-aside">
-                    <h2>快速开始</h2>
-                    <ul><li>在 Android 和 iPhone 安装 PushShare</li><li>使用同一账号登录</li><li>选择要转发的应用</li><li>检查通知设置</li><li>发送测试通知</li></ul>
-                    <h2 style="margin-top: 1.4rem;">相关指南</h2>
-                    <p><a href="/zh-cn/pushshare/android-notifications-on-iphone.html">如何在 iPhone 接收 Android 通知</a></p>
-                    <div id="download" class="studio-actions">
-                        <a href="https://play.google.com/store/apps/details?id=com.dosusu.pushshare" class="studio-button primary-button" target="_blank" rel="noopener noreferrer">下载 Android 版</a>
-                        <a href="https://apps.apple.com/app/id6748575432" class="studio-button secondary-button" target="_blank" rel="noopener noreferrer">下载 iOS 版</a>
-                    </div>
-                </aside>
-            </div>
-        </section>
-    </main>
-
-    <footer class="studio-footer">
-        <div class="container footer-grid">
-            <p>&copy; 2026 Dosusu. All rights reserved.</p>
-            <p>
-                <a href="/pushshare.html">PushShare</a> ·
-                <a href="/privacy-policy.html">隐私政策</a> ·
-                <a href="/terms.html">使用条款</a>
-            </p>
-        </div>
-    </footer>
+    <h2 class="chunk">还需要帮助？</h2>
+    <details class="answer"><summary>设备显示为灰色？<svg class="ico down" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m6 9 6 6 6-6"/></svg></summary><p>此设备的推送通知注册尚未完成，因此无法选择。</p></details><details class="answer"><summary>选择目标应用 / 过滤器<svg class="ico down" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m6 9 6 6 6-6"/></svg></summary><p>输入用逗号 (,) 分隔的过滤短语。
+只有包含这些短语的推送才会被转发。</p></details><details class="answer"><summary>可以免费试用多少？<svg class="ico down" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m6 9 6 6 6-6"/></svg></summary><p>注册后可免费使用3天。免费期结束后，仍可免费转发共50条通知，也可以通过观看广告获得额外免费转发次数。 ※ 为确保服务稳定，推送发送限制为每天（UTC时间）1,000次。</p></details><details class="answer"><summary>隐私与消息记录<svg class="ico down" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m6 9 6 6 6-6"/></svg></summary><p>每台设备最多保留最近 100 条转发消息；退出登录、删除设备或删除账号时，相关服务器消息也会删除。</p></details>
+    </section><section class="guide-links" id="guides"><h2>PushShare <span>/</span> 使用指南</h2><a href="/zh-cn/pushshare.html#how-it-works"><svg class="ico book" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M2 5q5-2 10 1 5-3 10-1v14q-5-2-10 1-5-3-10-1ZM12 6v14"/></svg><span>如何把安卓通知转发到另一部手机</span><svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a href="/zh-cn/pushshare/android-notifications-on-iphone.html"><svg class="ico book" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M2 5q5-2 10 1 5-3 10-1v14q-5-2-10 1-5-3-10-1ZM12 6v14"/></svg><span lang="zh-CN">如何把安卓通知转发到 iPhone</span><svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></section></div></div>
+    <dialog class="viewer" aria-labelledby="shot-name">
+      <div class="viewer-bar"><span id="shot-name" aria-live="polite"><bdi dir="ltr"></bdi> <span></span></span>
+        <button type="button" aria-label="关闭" autofocus>×</button></div>
+      <div class="viewer-body">
+        <button type="button" data-step="-1" aria-label="上一张"><svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+        <img alt="">
+        <button type="button" data-step="1" aria-label="下一张"><svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+      </div>
+    </dialog></main>
+<footer id="contact"><div class="wrap"><div class="foot"><a class="logo" data-home href="/zh-cn/" dir="ltr"><img src="/media/studio.svg" width="40" height="40" alt="">dosusu</a>
+    <a dir="ltr" href="mailto:jj@dosusu.com">jj@dosusu.com <svg class="ico next" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m6 18 12-12M6 6h12v12"/></svg></a></div>
+    <div class="foot links"><span dir="ltr">© Dosusu</span><div><a href="/pushshare-reset-password.html?lang=zh-CN">重置密码</a><a href="/privacy-policy.html?lang=zh-CN">隐私政策</a><a href="/terms.html?lang=zh-CN">使用条款</a></div></div></div></footer>
 </body>
 </html>

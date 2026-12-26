@@ -1,0 +1,519 @@
+{
+  "ko": {
+    "locale": "ko",
+    "sentence": "작은 실천이 미래를 바꿀 수 있습니다.",
+    "file": "/samples/voiceleaf-sample-ko-kr.epub",
+    "guide": "만들기 안내",
+    "subtitle": "내 문장으로 만드는 듣기 학습책",
+    "lead": "문장을 붙여넣거나 TXT 파일을 올리고, 공부하고 싶은 언어를 선택해 주세요. 번역문과 자연스러운 음성을 더해 iPhone과 iPad의 Apple Books용 EPUB으로 만들어드려요.",
+    "open": "내 학습책 만들기",
+    "download": "샘플 EPUB 받기",
+    "estimate": "결제 전에 예상 금액과 파일 용량을 한 번에 확인할 수 있어요.",
+    "play": "영어 문장 재생",
+    "preview": "EPUB 샘플 미리보기",
+    "steps": [
+      [
+        "공부할 문장을 넣어주세요",
+        "학습책 이름과 원문 언어를 고른 뒤, 문장을 붙여넣거나 TXT 파일을 올리면 돼요."
+      ],
+      [
+        "이렇게 문장을 나눠봤어요",
+        "원문 언어와 문장 구분이 맞는지 확인해 주세요. 이 기준으로 번역과 음성이 만들어집니다."
+      ],
+      [
+        "번역문도 함께 넣을까요?",
+        "EPUB 안에서 원문 옆에 번역문을 함께 보고 싶다면 켜두세요."
+      ],
+      [
+        "실제로 들을 음성을 골라주세요",
+        "일반 속도는 듣기 연습에, 천천히 음성은 따라 읽기와 쉐도잉에 좋아요."
+      ],
+      [
+        "금액, 용량, 이용 안내를 확인해 주세요",
+        "결제 전에 예상 금액과 파일 용량을 한 번에 확인할 수 있어요."
+      ],
+      [
+        "결제 후 EPUB을 만들어요",
+        "서버에서 결제 금액을 확인한 뒤, 선택한 설정 그대로 제작을 시작합니다."
+      ],
+      [
+        "학습책이 준비됐어요",
+        "보안 링크가 만료되기 전에 내려받고 Apple Books에서 열어주세요."
+      ]
+    ],
+    "compatibility": "Android, Google Play Books, 기타 EPUB 리더의 오디오 재생은 보장하지 않습니다.",
+    "rightsTitle": "자료 권한",
+    "rightsOwn": "본인이 권리를 보유했거나 변환 허가를 받은 자료만 업로드해야 합니다.",
+    "downloadWarning": "이 파일은 생성 후 24시간 동안 다운로드할 수 있습니다. 만료 전에 반드시 내려받아 주세요."
+  },
+  "en": {
+    "locale": "en",
+    "sentence": "Small steps can change tomorrow.",
+    "file": "/samples/voiceleaf-sample-en-us.epub",
+    "guide": "Guide",
+    "subtitle": "A listening study book from your own text",
+    "lead": "Paste text or upload a TXT file, then choose the language you want to study. VoiceLeaf adds translation and natural audio, then prepares an EPUB for Apple Books on iPhone and iPad.",
+    "open": "Create my study book",
+    "download": "Download sample EPUB",
+    "estimate": "You can review the estimated price and file size together before payment.",
+    "play": "Play English sentence",
+    "preview": "EPUB sample preview",
+    "steps": [
+      [
+        "Add the sentences you want to study",
+        "Choose a title and the source language, then paste text or upload a TXT file."
+      ],
+      [
+        "Check how your text was split",
+        "Make sure the source language and sentence breaks look right before choosing translation and audio."
+      ],
+      [
+        "Would you like a translation?",
+        "Keep this on if you want translated sentences shown next to the original in the EPUB."
+      ],
+      [
+        "Add the audio your learner will actually use",
+        "Normal audio is good for listening practice. Slow audio helps with shadowing and repeat reading."
+      ],
+      [
+        "Review the price, file size, and usage notices",
+        "You can review the estimated price and file size together before payment."
+      ],
+      [
+        "Complete payment and wait for your EPUB",
+        "Generation starts only after the server verifies the confirmed payment amount."
+      ],
+      [
+        "Your study book is ready",
+        "Download it before the secure link expires, then open it in Apple Books."
+      ]
+    ],
+    "compatibility": "Audio playback is not guaranteed on Android, Google Play Books, or other EPUB readers.",
+    "rightsTitle": "Content rights",
+    "rightsOwn": "Upload only material you own or have permission to convert.",
+    "downloadWarning": "This file is available for 24 hours after creation. Download it before the link expires."
+  },
+  "ja": {
+    "locale": "ja",
+    "sentence": "小さな一歩が未来を変えます。",
+    "file": "/samples/voiceleaf-sample-ja-jp.epub",
+    "guide": "作成ガイド",
+    "subtitle": "自分の文章で作るリスニング学習ブック",
+    "lead": "文章を貼り付けるかTXTファイルをアップロードして、学習したい言語を選びます。 翻訳と自然な音声を加え、iPhone/iPadのApple Books向けEPUBとして作成します。",
+    "open": "学習ブックを作る",
+    "download": "サンプルEPUBをダウンロード",
+    "estimate": "支払い前に、見積り金額とファイルサイズをまとめて確認できます。",
+    "play": "英語音声を再生",
+    "preview": "EPUBサンプルプレビュー",
+    "steps": [
+      [
+        "学習したい文章を入れてください",
+        "本のタイトルと入力言語を選び、文章を貼り付けるかTXTファイルをアップロードしてください。"
+      ],
+      [
+        "このように文章を分けました",
+        "入力言語と文章の区切りが正しいか確認してください。この単位で翻訳と音声を作成します。"
+      ],
+      [
+        "翻訳文も入れますか？",
+        "EPUBで原文の横に翻訳文も表示したい場合はオンにしてください。"
+      ],
+      [
+        "実際に使う音声を選びましょう",
+        "通常速度はリスニング練習に、ゆっくり音声は音読やシャドーイングに向いています。"
+      ],
+      [
+        "金額、容量、利用上の案内を確認してください",
+        "支払い前に、見積り金額とファイルサイズをまとめて確認できます。"
+      ],
+      [
+        "支払い後にEPUBを作成します",
+        "サーバーで支払い金額を確認した後、選択した設定どおりに作成を始めます。"
+      ],
+      [
+        "学習ブックの準備ができました",
+        "安全なリンクが期限切れになる前にダウンロードし、Apple Booksで開いてください。"
+      ]
+    ],
+    "compatibility": "Android、Google Play Books、その他のEPUBリーダーでの音声再生は保証しません。",
+    "rightsTitle": "コンテンツの権利",
+    "rightsOwn": "所有している、または変換許可を得た資料のみアップロードしてください。",
+    "downloadWarning": "このファイルは生成後24時間ダウンロードできます。期限切れ前に必ずダウンロードしてください。"
+  },
+  "de": {
+    "locale": "de",
+    "sentence": "Kleine Schritte können die Zukunft verändern.",
+    "file": "/samples/voiceleaf-sample-de-de.epub",
+    "guide": "Anleitung",
+    "subtitle": "Ein Hör-Lernbuch aus deinem eigenen Text",
+    "lead": "Füge Text ein oder lade eine TXT-Datei hoch und wähle die Sprache, die du lernen möchtest. VoiceLeaf ergänzt Übersetzung und natürliche Stimme und erstellt ein EPUB für Apple Books auf iPhone und iPad.",
+    "open": "Lernbuch erstellen",
+    "download": "Beispiel-EPUB laden",
+    "estimate": "Vor der Zahlung siehst du den geschätzten Preis und die Dateigröße zusammen.",
+    "play": "Englischen Satz abspielen",
+    "preview": "EPUB-Beispielvorschau",
+    "steps": [
+      [
+        "Füge die Sätze ein, die du lernen möchtest",
+        "Wähle Titel und Ausgangssprache, füge Text ein oder lade eine TXT-Datei hoch."
+      ],
+      [
+        "Prüfe, wie dein Text aufgeteilt wurde",
+        "Kontrolliere Ausgangssprache und Satztrennung, bevor du Übersetzung und Audio auswählst."
+      ],
+      [
+        "Soll eine Übersetzung dazu?",
+        "Aktiviere dies, wenn im EPUB die Übersetzung neben dem Original stehen soll."
+      ],
+      [
+        "Wähle das Audio, das wirklich genutzt wird",
+        "Normales Audio eignet sich fürs Hörtraining. Langsames Audio hilft beim Nachsprechen und Shadowing."
+      ],
+      [
+        "Prüfe Preis, Dateigröße und Hinweise",
+        "Vor der Zahlung siehst du den geschätzten Preis und die Dateigröße zusammen."
+      ],
+      [
+        "Bezahle und warte auf dein EPUB",
+        "Die Erstellung startet erst, nachdem der Server den bestätigten Zahlungsbetrag geprüft hat."
+      ],
+      [
+        "Dein Lernbuch ist bereit",
+        "Lade es vor Ablauf des sicheren Links herunter und öffne es in Apple Books."
+      ]
+    ],
+    "compatibility": "Audiowiedergabe auf Android, Google Play Books oder anderen EPUB-Readern wird nicht garantiert.",
+    "rightsTitle": "Inhaltsrechte",
+    "rightsOwn": "Lade nur Material hoch, das dir gehört oder das du konvertieren darfst.",
+    "downloadWarning": "Diese Datei ist nach der Erstellung 24 Stunden lang verfügbar. Lade sie vor Ablauf des Links herunter."
+  },
+  "fr": {
+    "locale": "fr",
+    "sentence": "De petits pas peuvent changer l'avenir.",
+    "file": "/samples/voiceleaf-sample-fr-fr.epub",
+    "guide": "Guide",
+    "subtitle": "Un livre d'écoute à partir de vos propres textes",
+    "lead": "Collez du texte ou importez un fichier TXT, puis choisissez la langue à étudier. VoiceLeaf ajoute la traduction et une voix naturelle, puis prépare un EPUB pour Apple Books sur iPhone et iPad.",
+    "open": "Créer mon livre",
+    "download": "Télécharger l’EPUB d’exemple",
+    "estimate": "Avant le paiement, vous voyez ensemble le prix estimé et la taille du fichier.",
+    "play": "Lire la phrase en anglais",
+    "preview": "Aperçu d'exemple EPUB",
+    "steps": [
+      [
+        "Ajoutez les phrases à étudier",
+        "Choisissez un titre et la langue source, puis collez le texte ou importez un fichier TXT."
+      ],
+      [
+        "Vérifiez le découpage du texte",
+        "Assurez-vous que la langue source et les séparations de phrases sont correctes avant de choisir traduction et audio."
+      ],
+      [
+        "Souhaitez-vous ajouter une traduction ?",
+        "Gardez cette option activée si vous voulez afficher la traduction à côté de l'original dans l'EPUB."
+      ],
+      [
+        "Ajoutez l'audio qui servira vraiment",
+        "L'audio normal convient à l'écoute. L'audio lent aide à répéter et à pratiquer le shadowing."
+      ],
+      [
+        "Vérifiez le prix, la taille et les conditions",
+        "Avant le paiement, vous voyez ensemble le prix estimé et la taille du fichier."
+      ],
+      [
+        "Payez, puis attendez votre EPUB",
+        "La génération commence seulement après vérification du montant confirmé par le serveur."
+      ],
+      [
+        "Votre livre d'étude est prêt",
+        "Téléchargez-le avant l'expiration du lien sécurisé, puis ouvrez-le dans Apple Books."
+      ]
+    ],
+    "compatibility": "La lecture audio n’est pas garantie sur Android, Google Play Books ou d’autres lecteurs EPUB.",
+    "rightsTitle": "Droits du contenu",
+    "rightsOwn": "Importez uniquement du contenu que vous possédez ou avez le droit de convertir.",
+    "downloadWarning": "Ce fichier reste disponible pendant 24 heures après sa création. Téléchargez-le avant l’expiration du lien."
+  },
+  "es": {
+    "locale": "es",
+    "sentence": "Pequeños pasos pueden cambiar el futuro.",
+    "file": "/samples/voiceleaf-sample-es-es.epub",
+    "guide": "Guía",
+    "subtitle": "Un libro de escucha con tu propio texto",
+    "lead": "Pega texto o sube un archivo TXT y elige el idioma que quieres estudiar. VoiceLeaf añade traducción y una voz natural, y prepara un EPUB para Apple Books en iPhone y iPad.",
+    "open": "Crear mi libro",
+    "download": "Descargar EPUB de ejemplo",
+    "estimate": "Antes de pagar verás juntos el precio estimado y el tamaño del archivo.",
+    "play": "Reproducir frase en inglés",
+    "preview": "Vista previa de EPUB de ejemplo",
+    "steps": [
+      [
+        "Añade las frases que quieres estudiar",
+        "Elige un título y el idioma original, luego pega texto o sube un archivo TXT."
+      ],
+      [
+        "Comprueba cómo se dividió el texto",
+        "Confirma que el idioma original y los cortes de frase estén bien antes de elegir traducción y audio."
+      ],
+      [
+        "¿Quieres añadir traducción?",
+        "Actívala si quieres que el EPUB muestre la traducción junto al original."
+      ],
+      [
+        "Añade el audio que vas a usar de verdad",
+        "El audio normal sirve para escuchar. El audio lento ayuda a repetir y hacer shadowing."
+      ],
+      [
+        "Revisa precio, tamaño y avisos de uso",
+        "Antes de pagar verás juntos el precio estimado y el tamaño del archivo."
+      ],
+      [
+        "Paga y espera tu EPUB",
+        "La generación empieza solo después de que el servidor verifique el importe confirmado."
+      ],
+      [
+        "Tu libro de estudio está listo",
+        "Descárgalo antes de que expire el enlace seguro y ábrelo en Apple Books."
+      ]
+    ],
+    "compatibility": "No se garantiza la reproducción de audio en Android, Google Play Books u otros lectores EPUB.",
+    "rightsTitle": "Derechos del contenido",
+    "rightsOwn": "Sube solo material propio o con permiso para convertirlo.",
+    "downloadWarning": "Este archivo estará disponible durante 24 horas tras su creación. Descárgalo antes de que venza el enlace."
+  },
+  "zh-CN": {
+    "locale": "zh-Hans",
+    "sentence": "微小的行动可以改变未来。",
+    "file": "/samples/voiceleaf-sample-zh-cn.epub",
+    "guide": "制作指南",
+    "subtitle": "用自己的文字制作听读学习书",
+    "lead": "粘贴文本或上传 TXT 文件，然后选择想学习的语言。 VoiceLeaf 会加入翻译和自然语音，并生成适合 iPhone/iPad Apple Books 的 EPUB。",
+    "open": "制作我的学习书",
+    "download": "下载示例 EPUB",
+    "estimate": "付款前可以同时查看预估价格和文件大小。",
+    "play": "播放英语句子",
+    "preview": "EPUB 示例预览",
+    "steps": [
+      [
+        "添加想学习的句子",
+        "选择书名和原文语言，然后粘贴文本或上传 TXT 文件。"
+      ],
+      [
+        "确认文本的切分方式",
+        "在选择翻译和音频前，请确认原文语言和句子分割是否正确。"
+      ],
+      [
+        "需要加入翻译吗？",
+        "如果希望 EPUB 在原文旁显示译文，请保持开启。"
+      ],
+      [
+        "选择真正会使用的音频",
+        "正常速度适合听力练习，慢速音频适合跟读和 shadowing。"
+      ],
+      [
+        "确认价格、文件大小和使用说明",
+        "付款前可以同时查看预估价格和文件大小。"
+      ],
+      [
+        "付款后开始制作 EPUB",
+        "服务器确认付款金额后，才会按所选设置开始制作。"
+      ],
+      [
+        "学习书已准备好",
+        "请在安全链接过期前下载，然后用 Apple Books 打开。"
+      ]
+    ],
+    "compatibility": "不保证 Android、Google Play Books 或其他 EPUB 阅读器的音频播放。",
+    "rightsTitle": "内容权利",
+    "rightsOwn": "请仅上传你拥有或获准转换的资料。",
+    "downloadWarning": "此文件生成后可下载24小时。请务必在链接过期前下载。"
+  },
+  "zh-TW": {
+    "locale": "zh-Hant",
+    "sentence": "微小的行動可以改變未來。",
+    "file": "/samples/voiceleaf-sample-zh-tw.epub",
+    "guide": "製作指南",
+    "subtitle": "用自己的文字製作聽讀學習書",
+    "lead": "貼上文字或上傳 TXT 檔，然後選擇想學習的語言。 VoiceLeaf 會加入翻譯與自然語音，並生成適合 iPhone/iPad Apple Books 的 EPUB。",
+    "open": "製作我的學習書",
+    "download": "下載範例 EPUB",
+    "estimate": "付款前可以同時查看預估價格與檔案大小。",
+    "play": "播放英文句子",
+    "preview": "EPUB 範例預覽",
+    "steps": [
+      [
+        "加入想學習的句子",
+        "選擇書名和原文語言，然後貼上文字或上傳 TXT 檔。"
+      ],
+      [
+        "確認文字的切分方式",
+        "在選擇翻譯與音訊前，請確認原文語言和句子分割是否正確。"
+      ],
+      [
+        "需要加入翻譯嗎？",
+        "如果希望 EPUB 在原文旁顯示譯文，請保持開啟。"
+      ],
+      [
+        "選擇真正會使用的音訊",
+        "正常速度適合聽力練習，慢速音訊適合跟讀和 shadowing。"
+      ],
+      [
+        "確認價格、檔案大小與使用說明",
+        "付款前可以同時查看預估價格與檔案大小。"
+      ],
+      [
+        "付款後開始製作 EPUB",
+        "伺服器確認付款金額後，才會依所選設定開始製作。"
+      ],
+      [
+        "學習書已準備好",
+        "請在安全連結過期前下載，然後用 Apple Books 開啟。"
+      ]
+    ],
+    "compatibility": "不保證 Android、Google Play Books 或其他 EPUB 閱讀器的音訊播放。",
+    "rightsTitle": "內容權利",
+    "rightsOwn": "請僅上傳你擁有或獲准轉換的資料。",
+    "downloadWarning": "此檔案生成後可下載24小時。請務必在連結到期前下載。"
+  },
+  "pt": {
+    "locale": "pt",
+    "sentence": "Pequenos passos podem mudar o amanhã.",
+    "file": "/samples/voiceleaf-sample-pt-br.epub",
+    "guide": "Guia",
+    "subtitle": "Um livro de escuta com seu próprio texto",
+    "lead": "Cole o texto ou envie um arquivo TXT e escolha o idioma que deseja estudar. O VoiceLeaf adiciona tradução e voz natural, e prepara um EPUB para Apple Books no iPhone e iPad.",
+    "open": "Criar meu livro",
+    "download": "Baixar EPUB de exemplo",
+    "estimate": "Antes do pagamento, você vê juntos o preço estimado e o tamanho do arquivo.",
+    "play": "Ouvir frase em inglês",
+    "preview": "Prévia de EPUB de exemplo",
+    "steps": [
+      [
+        "Adicione as frases que deseja estudar",
+        "Escolha um título e o idioma original, depois cole o texto ou envie um TXT."
+      ],
+      [
+        "Confira como o texto foi dividido",
+        "Confirme o idioma original e a divisão das frases antes de escolher tradução e áudio."
+      ],
+      [
+        "Deseja adicionar tradução?",
+        "Mantenha ativado se quiser mostrar a tradução ao lado do original no EPUB."
+      ],
+      [
+        "Adicione o áudio que você realmente vai usar",
+        "Áudio normal ajuda na escuta. Áudio lento ajuda na repetição e no shadowing."
+      ],
+      [
+        "Revise preço, tamanho e avisos de uso",
+        "Antes do pagamento, você vê juntos o preço estimado e o tamanho do arquivo."
+      ],
+      [
+        "Pague e aguarde seu EPUB",
+        "A criação começa somente depois que o servidor verifica o valor confirmado do pagamento."
+      ],
+      [
+        "Seu livro de estudo está pronto",
+        "Baixe antes que o link seguro expire e abra no Apple Books."
+      ]
+    ],
+    "compatibility": "A reprodução de áudio não é garantida em Android, Google Play Books ou outros leitores EPUB.",
+    "rightsTitle": "Direitos do conteúdo",
+    "rightsOwn": "Envie apenas material seu ou que você tenha permissão para converter.",
+    "downloadWarning": "Este arquivo fica disponível por 24 horas após a criação. Baixe-o antes que o link expire."
+  },
+  "it": {
+    "locale": "it",
+    "sentence": "Piccoli passi possono cambiare il futuro.",
+    "file": "/samples/voiceleaf-sample-it-it.epub",
+    "guide": "Guida",
+    "subtitle": "Un libro di ascolto dal tuo testo",
+    "lead": "Incolla il testo o carica un file TXT, poi scegli la lingua da studiare. VoiceLeaf aggiunge traduzione e voce naturale, quindi prepara un EPUB per Apple Books su iPhone e iPad.",
+    "open": "Crea il mio libro",
+    "download": "Scarica l’EPUB di esempio",
+    "estimate": "Prima del pagamento vedrai insieme prezzo stimato e dimensione del file.",
+    "play": "Riproduci la frase in inglese",
+    "preview": "Anteprima EPUB di esempio",
+    "steps": [
+      [
+        "Aggiungi le frasi da studiare",
+        "Scegli titolo e lingua di partenza, poi incolla il testo o carica un file TXT."
+      ],
+      [
+        "Controlla come è stato diviso il testo",
+        "Verifica lingua di partenza e divisione delle frasi prima di scegliere traduzione e audio."
+      ],
+      [
+        "Vuoi aggiungere una traduzione?",
+        "Mantieni attivo se vuoi mostrare la traduzione accanto all'originale nell'EPUB."
+      ],
+      [
+        "Aggiungi l'audio che userai davvero",
+        "L'audio normale serve per l'ascolto. L'audio lento aiuta a ripetere e fare shadowing."
+      ],
+      [
+        "Controlla prezzo, dimensione e avvisi d'uso",
+        "Prima del pagamento vedrai insieme prezzo stimato e dimensione del file."
+      ],
+      [
+        "Paga e attendi il tuo EPUB",
+        "La generazione parte solo dopo la verifica dell'importo confermato sul server."
+      ],
+      [
+        "Il tuo libro di studio è pronto",
+        "Scaricalo prima che il link sicuro scada, poi aprilo in Apple Books."
+      ]
+    ],
+    "compatibility": "La riproduzione audio non è garantita su Android, Google Play Books o altri lettori EPUB.",
+    "rightsTitle": "Diritti sui contenuti",
+    "rightsOwn": "Carica solo materiale tuo o che hai il permesso di convertire.",
+    "downloadWarning": "Questo file resta disponibile per 24 ore dalla creazione. Scaricalo prima della scadenza del link."
+  },
+  "id": {
+    "locale": "id",
+    "sentence": "Langkah kecil dapat mengubah masa depan.",
+    "file": "/samples/voiceleaf-sample-id-id.epub",
+    "guide": "Panduan",
+    "subtitle": "Buku belajar dengan audio dari teks Anda",
+    "lead": "Tempel teks atau unggah file TXT, lalu pilih bahasa yang ingin dipelajari. VoiceLeaf menambahkan terjemahan dan suara alami, lalu menyiapkan EPUB untuk Apple Books di iPhone dan iPad.",
+    "open": "Buat buku belajar",
+    "download": "Unduh EPUB contoh",
+    "estimate": "Sebelum membayar, Anda dapat melihat estimasi harga dan ukuran file sekaligus.",
+    "play": "Putar kalimat bahasa Inggris",
+    "preview": "Pratinjau contoh EPUB",
+    "steps": [
+      [
+        "Masukkan kalimat yang ingin dipelajari",
+        "Pilih judul dan bahasa sumber, lalu tempel teks atau unggah file TXT."
+      ],
+      [
+        "Periksa bagaimana teks dipisahkan",
+        "Pastikan bahasa sumber dan pemisahan kalimat sudah benar sebelum memilih terjemahan dan audio."
+      ],
+      [
+        "Ingin menambahkan terjemahan?",
+        "Biarkan aktif jika ingin menampilkan terjemahan di samping teks asli dalam EPUB."
+      ],
+      [
+        "Tambahkan audio yang benar-benar akan dipakai",
+        "Audio normal cocok untuk latihan mendengar. Audio lambat membantu mengulang dan shadowing."
+      ],
+      [
+        "Tinjau harga, ukuran file, dan catatan penggunaan",
+        "Sebelum membayar, Anda dapat melihat estimasi harga dan ukuran file sekaligus."
+      ],
+      [
+        "Bayar lalu tunggu EPUB Anda",
+        "Pembuatan dimulai hanya setelah server memverifikasi jumlah pembayaran yang dikonfirmasi."
+      ],
+      [
+        "Buku belajar Anda siap",
+        "Unduh sebelum tautan aman berakhir, lalu buka di Apple Books."
+      ]
+    ],
+    "compatibility": "Pemutaran audio tidak dijamin di Android, Google Play Books, atau pembaca EPUB lain.",
+    "rightsTitle": "Hak konten",
+    "rightsOwn": "Unggah hanya materi yang Anda miliki atau diizinkan untuk dikonversi.",
+    "downloadWarning": "File ini tersedia selama 24 jam setelah dibuat. Unduh sebelum tautan berakhir."
+  }
+}

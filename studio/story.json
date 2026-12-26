@@ -1,0 +1,44 @@
+{
+  "ko": {
+    "heading": "두 딸과 함께 키운 알로퐁",
+    "story": "알로퐁의 첫 아이디어는 다마고치에서 얻었어요. 작은 친구를 돌보며 어떤 모습으로 자랄지 기다리는 설렘을 두 딸과 나누고 싶었죠. 어떤 방을 꾸미고 싶은지, 서로 놀러 가면 뭘 하고 싶은지 물어봤어요. 아이들이 새로 떠올린 놀이를 들려줄 때마다 알로퐁에 하나씩 담아 보고 있어요.",
+    "home": "펫 돌보기",
+    "room": "방 꾸미기",
+    "visit": "친구 놀이"
+  },
+  "en": {
+    "heading": "Raising Alopong with my daughters",
+    "story": "What inspired me about Tamagotchi was the anticipation of seeing how a little pet would grow. I wanted to give each of my two daughters a friend to care for. I ask them how they’d decorate a room and what they’d play on a visit. Each time they come up with a new game, I try to make room for it in Alopong.",
+    "home": "Pet care",
+    "room": "Room decor",
+    "visit": "Playdates"
+  },
+  "ja": {
+    "heading": "娘たちと育てるアロポン",
+    "story": "たまごっちのように、小さな命を育てながら次はどんな姿になるのか楽しみに待つこと。そこからヒントを得て、二人の娘に一匹ずつ小さな友だちを贈ろうと思ったんです。どんなお部屋にしたい？ 遊びに行ったら何をする？ 娘たちが思いついた遊びを、一つずつアロポンに取り入れています。",
+    "home": "お世話",
+    "room": "お部屋づくり",
+    "visit": "友だちと遊ぶ"
+  },
+  "zh-CN": {
+    "heading": "和两个女儿一起养大 Alopong",
+    "story": "照顾拓麻歌子（Tamagotchi）时，最让人期待的是它会长成什么样。这份期待给了我灵感，我想送两个女儿一人一个小伙伴。我问她们想怎么布置房间，去对方家里想玩什么。每次她们想出新玩法，我都会试着把它做进 Alopong 里。",
+    "home": "照顾宠物",
+    "room": "装饰房间",
+    "visit": "和朋友玩"
+  },
+  "zh-TW": {
+    "heading": "和兩個女兒一起養大的 Alopong",
+    "story": "照顧塔麻可吉（Tamagotchi）時，最讓人期待的就是牠會長成什麼模樣。這份期待給了我靈感，讓我想送兩個女兒一人一個小夥伴。我問她們想怎麼布置房間，到對方家裡想玩什麼。每當她們想到新玩法，我就試著把它加進 Alopong。",
+    "home": "照顧寵物",
+    "room": "布置房間",
+    "visit": "和朋友玩"
+  },
+  "es": {
+    "heading": "Alopong crece con mis hijas",
+    "story": "De Tamagotchi me inspiró la ilusión de cuidar a una mascota sin saber cómo sería al crecer. Quise crear un compañero para cada una de mis dos hijas. Les pregunto cómo decorarían su cuarto y a qué jugarían al visitarse. Cada vez que se les ocurre un juego nuevo, intento darle un sitio en Alopong.",
+    "home": "Cuidados",
+    "room": "Decoración",
+    "visit": "Visitas"
+  }
+}

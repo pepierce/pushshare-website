@@ -1,0 +1,891 @@
+{
+  "en": {
+    "native": "English",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "remove": "Delete Account",
+    "reset": "Reset your password",
+    "download": "Download",
+    "device": "My Device Management",
+    "apps": "Select Target App",
+    "filter": "Filter",
+    "filterTip": "Enter filter phrases separated by commas (,).\nOnly pushes containing these phrases will be forwarded.",
+    "inbox": "Received Messages",
+    "access": "Notification Access Permission",
+    "notifications": "Notification Permission",
+    "recover": "Push notification information is incomplete. Reopen PushShare on that device and sign in again if it remains disabled.",
+    "settings": "Settings",
+    "battery": "Disable Battery Optimization",
+    "history": "Check send history",
+    "help": "Still need help?",
+    "devicePath": "Devices → Manage",
+    "appsPath": "Target App → Select",
+    "inboxPath": "Messages → View",
+    "free": "Free Push Count",
+    "allowance": "3 days of free usage after sign-up · 50 free push notifications in total even after the free period ends · ⚠ To ensure stable service, push sending is limited to 1,000 per day (based on UTC).",
+    "pricing": [
+      "How much can I try for free?",
+      "After signing up, you can use PushShare free for 3 days. After that free period, you still get 50 forwarded notifications for free, and you can earn extra free sends by watching ads. ⚠ To ensure stable service, push sending is limited to 1,000 per day (based on UTC)."
+    ],
+    "cases": [
+      [
+        "When carrying a work phone is inconvenient",
+        "Check important alerts from an Android work phone on your personal iPhone or main Android device."
+      ],
+      [
+        "When you miss alerts on your second phone",
+        "Collect game, finance, delivery, and calendar alerts from a secondary phone in one place."
+      ],
+      [
+        "When you want Android alerts on Apple Watch",
+        "Forward selected alerts to your paired iPhone. If your watch is unlocked and your iPhone is locked, you can see them on your wrist."
+      ]
+    ],
+    "trust": [
+      "Forward and manage only what you need",
+      "Forwarded messages are kept to the latest 100 per device. Log out, device deletion, and account deletion also remove related server-stored messages."
+    ],
+    "viewer": [
+      "Previous image",
+      "Next image",
+      "Close"
+    ]
+  },
+  "ko": {
+    "native": "한국어",
+    "contact": "문의",
+    "privacy": "개인정보처리방침",
+    "terms": "이용약관",
+    "remove": "계정 삭제",
+    "reset": "비밀번호 재설정",
+    "download": "다운로드",
+    "device": "내 기기 관리",
+    "apps": "대상 앱 선택",
+    "filter": "필터",
+    "filterTip": "쉼표(,)로 구분된 필터링 문구를 입력하시면,\n해당 문구가 포함된 푸시만 전달됩니다.",
+    "inbox": "받은 메시지",
+    "access": "알림 접근 권한",
+    "notifications": "알림 권한",
+    "recover": "푸시 등록 정보가 불완전합니다. 해당 기기에서 PushShare를 다시 실행하고, 계속 비활성 상태라면 다시 로그인해 주세요.",
+    "settings": "설정",
+    "battery": "배터리 최적화 비활성화",
+    "history": "발송 이력 확인",
+    "help": "도움이 더 필요한가요?",
+    "devicePath": "등록 장비 관리 → 관리",
+    "appsPath": "대상 앱 → 선택",
+    "inboxPath": "메시지함 → 보기",
+    "free": "무료 발송 건수",
+    "allowance": "가입 후 3일간 무료 이용 · 무료 기간 종료 후에도 총 50건 무료 제공 · ※ 안정적인 서비스를 위해 푸시 발송은 하루(UTC 기준) 1,000회로 제한됩니다.",
+    "pricing": [
+      "무료로 얼마나 써볼 수 있나요?",
+      "처음 가입하면 3일 동안 무료로 사용해볼 수 있고, 무료 기간 이후에도 총 50건의 알림 전달을 무료로 이용할 수 있습니다. 광고 시청으로 추가 무료 건수를 받을 수도 있습니다. ※ 안정적인 서비스를 위해 푸시 발송은 하루(UTC 기준) 1,000회로 제한됩니다."
+    ],
+    "cases": [
+      [
+        "업무폰을 계속 들고 다니기 어려울 때",
+        "책상 위에 둔 업무용 Android 폰의 중요한 알림을 개인 iPhone이나 메인 Android 기기에서 확인할 수 있습니다."
+      ],
+      [
+        "보조폰 알림을 자주 놓칠 때",
+        "게임, 금융, 택배, 일정 알림처럼 보조폰에만 오는 알림을 한곳에서 모아볼 수 있습니다."
+      ],
+      [
+        "Apple Watch에서 Android 알림을 보고 싶을 때",
+        "Android 알림을 iPhone으로 전달하면, iPhone 알림 설정과 Apple Watch 상태에 따라 손목에서도 확인할 수 있습니다."
+      ]
+    ],
+    "trust": [
+      "알림은 필요한 만큼만 전달하고 관리합니다",
+      "전달된 메시지는 기기별 최근 100개까지만 유지되도록 정리됩니다. 로그아웃, 기기 삭제, 계정 삭제 시 서버에 저장된 관련 메시지도 함께 삭제됩니다."
+    ],
+    "viewer": [
+      "이전 화면",
+      "다음 화면",
+      "닫기"
+    ]
+  },
+  "es": {
+    "native": "Español",
+    "contact": "Contacto",
+    "privacy": "Política de privacidad",
+    "terms": "Términos de servicio",
+    "remove": "Eliminar Cuenta",
+    "reset": "Restablecer contraseña",
+    "download": "Descargar",
+    "device": "Gestión de Mis Dispositivos",
+    "apps": "Seleccionar Aplicación Objetivo",
+    "filter": "Filtro",
+    "filterTip": "Ingresa frases de filtro separadas por comas (,).\nSolo se reenviarán los push que contengan estas frases.",
+    "inbox": "Mensajes recibidos",
+    "access": "Permiso de Acceso a Notificaciones",
+    "notifications": "Permiso de Notificación",
+    "recover": "No puedes seleccionar este dispositivo porque el registro de notificaciones push está incompleto.",
+    "settings": "Configuración",
+    "battery": "Deshabilitar Optimización de Batería",
+    "history": "Ver historial de envío",
+    "help": "¿Necesitas más ayuda?",
+    "devicePath": "Dispositivos → Administrar",
+    "appsPath": "Aplicación Objetivo → Seleccionar",
+    "inboxPath": "Mensajes → Ver",
+    "free": "Cantidad de Push Gratis",
+    "allowance": "3 días de uso gratuito después del registro · 50 notificaciones push gratuitas en total incluso después de que termine el período gratuito · ⚠ Para garantizar un servicio estable, el envío de push está limitado a 1,000 por día (basado en UTC).",
+    "pricing": [
+      "¿Cuánto puedo probar gratis?",
+      "Después de registrarte, puedes usar PushShare gratis durante 3 días. Luego tendrás 50 reenvíos de notificaciones gratuitos y podrás obtener reenvíos adicionales viendo anuncios. ⚠ Para garantizar un servicio estable, el envío de push está limitado a 1,000 por día (basado en UTC)."
+    ],
+    "cases": [
+      [
+        "Cuando no quieres llevar siempre el móvil de trabajo",
+        "Consulta alertas importantes de un Android de trabajo en tu iPhone personal o Android principal."
+      ],
+      [
+        "Cuando sueles perder avisos del móvil secundario",
+        "Reúne en un solo lugar avisos de juegos, finanzas, entregas y calendario."
+      ],
+      [
+        "Cuando quieres avisos de Android en Apple Watch",
+        "Reenvía notificaciones de Android al iPhone y, según la configuración, podrás verlas también en el Apple Watch."
+      ]
+    ],
+    "trust": [
+      "Reenvía y administra solo lo necesario",
+      "Los mensajes reenviados se limitan a los 100 más recientes por dispositivo. Cerrar sesión, borrar un dispositivo o eliminar la cuenta también borra los mensajes relacionados del servidor."
+    ],
+    "viewer": [
+      "Imagen anterior",
+      "Imagen siguiente",
+      "Cerrar"
+    ]
+  },
+  "zh-CN": {
+    "native": "简体中文",
+    "contact": "联系",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "remove": "删除账户",
+    "reset": "重置密码",
+    "download": "下载",
+    "device": "我的设备管理",
+    "apps": "选择目标应用",
+    "filter": "过滤器",
+    "filterTip": "输入用逗号 (,) 分隔的过滤短语。\n只有包含这些短语的推送才会被转发。",
+    "inbox": "收到的消息",
+    "access": "通知访问权限",
+    "notifications": "通知权限",
+    "recover": "此设备的推送通知注册尚未完成，因此无法选择。",
+    "settings": "设置",
+    "battery": "禁用电池优化",
+    "history": "查看发送历史",
+    "help": "还需要帮助？",
+    "devicePath": "设备 → 管理",
+    "appsPath": "目标应用 → 选择",
+    "inboxPath": "消息 → 查看",
+    "free": "免费推送次数",
+    "allowance": "注册后3天免费使用 · 免费期结束后仍提供总计50次免费推送通知 · ※ 为确保服务稳定，推送发送限制为每天（UTC时间）1,000次。",
+    "pricing": [
+      "可以免费试用多少？",
+      "注册后可免费使用3天。免费期结束后，仍可免费转发共50条通知，也可以通过观看广告获得额外免费转发次数。 ※ 为确保服务稳定，推送发送限制为每天（UTC时间）1,000次。"
+    ],
+    "cases": [
+      [
+        "不方便一直携带工作手机时",
+        "可在个人 iPhone 或主力 Android 设备上查看放在桌上的工作 Android 手机的重要通知。"
+      ],
+      [
+        "经常错过备用机通知时",
+        "游戏、金融、快递、日程等只出现在备用机上的通知可以集中查看。"
+      ],
+      [
+        "想在 Apple Watch 查看 Android 通知时",
+        "将 Android 通知转发到 iPhone 后，可根据 iPhone 通知设置和 Apple Watch 状态在手表上查看。"
+      ]
+    ],
+    "trust": [
+      "只转发并管理你需要的通知",
+      "每台设备仅保留最近 100 条转发消息。 退出登录、删除设备或删除账号时，相关服务器消息也会被删除。"
+    ],
+    "viewer": [
+      "上一张",
+      "下一张",
+      "关闭"
+    ]
+  },
+  "zh-TW": {
+    "native": "繁體中文",
+    "contact": "聯絡",
+    "privacy": "隱私權政策",
+    "terms": "使用條款",
+    "remove": "刪除帳戶",
+    "reset": "重設密碼",
+    "download": "下載",
+    "device": "我的裝置管理",
+    "apps": "選擇目標應用程式",
+    "filter": "篩選器",
+    "filterTip": "輸入用逗號 (,) 分隔的篩選片語。\n只有包含這些片語的推送才會被轉發。",
+    "inbox": "收到的訊息",
+    "access": "通知存取權限",
+    "notifications": "通知權限",
+    "recover": "此裝置的推播通知註冊尚未完成，因此無法選取。",
+    "settings": "設定",
+    "battery": "停用電池最佳化",
+    "history": "查看發送歷史",
+    "help": "還需要協助？",
+    "devicePath": "裝置 → 管理",
+    "appsPath": "目標應用程式 → 選擇",
+    "inboxPath": "訊息 → 查看",
+    "free": "免費推送次數",
+    "allowance": "註冊後3天免費使用 · 免費期結束後仍提供總計50次免費推播通知 · ※ 為確保服務穩定，推送發送限制為每天（UTC時間）1,000次。",
+    "pricing": [
+      "可以免費試用多少？",
+      "註冊後可免費使用3天。免費期結束後，仍可免費轉發共50則通知，也可以透過觀看廣告取得額外免費轉發次數。 ※ 為確保服務穩定，推送發送限制為每天（UTC時間）1,000次。"
+    ],
+    "cases": [
+      [
+        "不方便一直帶著工作手機時",
+        "可在個人 iPhone 或主要 Android 裝置查看放在桌上的工作 Android 手機重要通知。"
+      ],
+      [
+        "經常錯過備用機通知時",
+        "遊戲、金融、配送、行程等只在備用機出現的通知可以集中查看。"
+      ],
+      [
+        "想在 Apple Watch 查看 Android 通知時",
+        "將 Android 通知轉發到 iPhone 後，可依 iPhone 通知設定與 Apple Watch 狀態在手錶上查看。"
+      ]
+    ],
+    "trust": [
+      "只轉發並管理你需要的通知",
+      "每台裝置僅保留最近 100 則轉發訊息。 登出、刪除裝置或刪除帳號時，相關伺服器訊息也會一併刪除。"
+    ],
+    "viewer": [
+      "上一張",
+      "下一張",
+      "關閉"
+    ]
+  },
+  "ar": {
+    "native": "العربية",
+    "contact": "اتصل",
+    "privacy": "سياسة الخصوصية",
+    "terms": "شروط الخدمة",
+    "remove": "حذف الحساب",
+    "reset": "إعادة تعيين كلمة المرور",
+    "download": "تحميل",
+    "device": "إدارة أجهزتي",
+    "apps": "اختر التطبيق المستهدف",
+    "filter": "مرشح",
+    "filterTip": "أدخل عبارات المرشح مفصولة بفواصل (,).\nسيتم إعادة توجيه الدفعات التي تحتوي على هذه العبارات فقط.",
+    "inbox": "الرسائل المستلمة",
+    "access": "إذن الوصول إلى الإشعارات",
+    "notifications": "إذن الإشعار",
+    "recover": "لا يمكن اختيار هذا الجهاز لأن تسجيل الإشعارات الفورية غير مكتمل.",
+    "settings": "الإعدادات",
+    "battery": "تعطيل تحسين البطارية",
+    "history": "تحقق من سجل الإرسال",
+    "help": "هل تحتاج مساعدة أخرى؟",
+    "devicePath": "الأجهزة → إدارة",
+    "appsPath": "التطبيق المستهدف → اختر",
+    "inboxPath": "الرسائل → عرض",
+    "free": "عدد الدفع المجاني",
+    "allowance": "3 أيام من الاستخدام المجاني بعد التسجيل · إجمالي 50 إشعاراً مجانياً حتى بعد انتهاء الفترة المجانية · ⚠ لضمان خدمة مستقرة، يتم تحديد إرسال الدفع إلى 1,000 في اليوم (بناءً على UTC).",
+    "viewer": [
+      "الصورة السابقة",
+      "الصورة التالية",
+      "إغلاق"
+    ]
+  },
+  "pt": {
+    "native": "Português",
+    "contact": "Contato",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos de Serviço",
+    "remove": "Excluir conta",
+    "reset": "Redefinir senha",
+    "download": "Baixar",
+    "device": "Gerenciamento dos Meus Dispositivos",
+    "apps": "Selecionar Aplicativo Alvo",
+    "filter": "Filtro",
+    "filterTip": "Digite frases de filtro separadas por vírgulas (,).\nApenas pushes contendo essas frases serão encaminhados.",
+    "inbox": "Mensagens recebidas",
+    "access": "Permissão de Acesso a Notificações",
+    "notifications": "Permissão de Notificação",
+    "recover": "Este dispositivo não pode ser selecionado porque o registro de notificações push está incompleto.",
+    "settings": "Configurações",
+    "battery": "Desativar Otimização de Bateria",
+    "history": "Verificar histórico de envio",
+    "help": "Precisa de mais ajuda?",
+    "devicePath": "Dispositivos → Gerenciar",
+    "appsPath": "Aplicativo Alvo → Selecionar",
+    "inboxPath": "Mensagens → Ver",
+    "free": "Contagem de Push Grátis",
+    "allowance": "3 dias de uso gratuito após o cadastro · 50 notificações push gratuitas no total mesmo após o término do período gratuito · ⚠ Para garantir um serviço estável, o envio de push está limitado a 1,000 por dia (baseado em UTC).",
+    "viewer": [
+      "Imagem anterior",
+      "Próxima imagem",
+      "Fechar"
+    ]
+  },
+  "ru": {
+    "native": "Русский",
+    "contact": "Контакты",
+    "privacy": "Политика конфиденциальности",
+    "terms": "Условия использования",
+    "remove": "Удалить аккаунт",
+    "reset": "Сбросить пароль",
+    "download": "Скачать",
+    "device": "Управление моими устройствами",
+    "apps": "Выбрать целевое приложение",
+    "filter": "Фильтр",
+    "filterTip": "Введите фразы фильтра, разделенные запятыми (,).\nБудут пересланы только push, содержащие эти фразы.",
+    "inbox": "Полученные сообщения",
+    "access": "Разрешение на доступ к уведомлениям",
+    "notifications": "Разрешение на уведомления",
+    "recover": "Нельзя выбрать это устройство, так как регистрация push-уведомлений не завершена.",
+    "settings": "Настройки",
+    "battery": "Отключить оптимизацию батареи",
+    "history": "Проверить историю отправки",
+    "help": "Нужна помощь?",
+    "devicePath": "Устройства → Управление",
+    "appsPath": "Целевое приложение → Выбрать",
+    "inboxPath": "Сообщения → Список",
+    "free": "Количество бесплатных Push",
+    "allowance": "3 дня бесплатного использования после регистрации · Всего 50 бесплатных push-уведомлений даже после окончания бесплатного периода · ⚠ Для обеспечения стабильного сервиса отправка push-уведомлений ограничена 1,000 в день (по UTC).",
+    "pricing": [
+      "Сколько можно попробовать бесплатно?",
+      "После регистрации PushShare можно использовать бесплатно в течение 3 дней. После этого вы также получаете 50 бесплатных пересылок уведомлений, а дополнительные бесплатные отправки можно получить за просмотр рекламы. ⚠ Для обеспечения стабильного сервиса отправка push-уведомлений ограничена 1,000 в день (по UTC)."
+    ],
+    "cases": [
+      [
+        "Когда неудобно носить рабочий телефон",
+        "Важные уведомления с рабочего Android на столе можно получать на личном iPhone или основном Android."
+      ],
+      [
+        "Когда вы пропускаете уведомления запасного телефона",
+        "Игры, финансы, доставка и календарь со второго телефона можно собрать в одном месте."
+      ],
+      [
+        "Когда нужны Android-уведомления на Apple Watch",
+        "Передайте Android-уведомления на iPhone, и при подходящих настройках iPhone и Apple Watch они появятся на часах."
+      ]
+    ],
+    "trust": [
+      "Пересылайте и храните только нужное",
+      "Для каждого устройства хранится до 100 последних пересланных сообщений. При выходе, удалении устройства или аккаунта связанные сообщения на сервере также удаляются."
+    ],
+    "viewer": [
+      "Предыдущее изображение",
+      "Следующее изображение",
+      "Закрыть"
+    ]
+  },
+  "de": {
+    "native": "Deutsch",
+    "contact": "Kontakt",
+    "privacy": "Datenschutzrichtlinie",
+    "terms": "Nutzungsbedingungen",
+    "remove": "Konto löschen",
+    "reset": "Passwort zurücksetzen",
+    "download": "Herunterladen",
+    "device": "Meine Geräteverwaltung",
+    "apps": "Ziel-App auswählen",
+    "filter": "Filter",
+    "filterTip": "Geben Sie Filterphrasen ein, getrennt durch Kommas (,).\nNur Push-Benachrichtigungen, die diese Phrasen enthalten, werden weitergeleitet.",
+    "inbox": "Empfangene Nachrichten",
+    "access": "Benachrichtigungszugriffsberechtigung",
+    "notifications": "Benachrichtigungsberechtigung",
+    "recover": "Dieses Gerät kann nicht ausgewählt werden, da die Registrierung für Push-Benachrichtigungen unvollständig ist.",
+    "settings": "Einstellungen",
+    "battery": "Batterieoptimierung deaktivieren",
+    "history": "Sendeverlauf prüfen",
+    "help": "Brauchst du weitere Hilfe?",
+    "devicePath": "Geräte → Verwalten",
+    "appsPath": "Ziel-App → Auswählen",
+    "inboxPath": "Nachrichten → Anzeigen",
+    "free": "Anzahl kostenloser Push",
+    "allowance": "3 Tage kostenlose Nutzung nach der Anmeldung · Insgesamt 50 kostenlose Push-Benachrichtigungen auch nach Ablauf der kostenlosen Zeit · ⚠ Um einen stabilen Service zu gewährleisten, ist das Senden von Push-Benachrichtigungen auf 1,000 pro Tag (basierend auf UTC) begrenzt.",
+    "viewer": [
+      "Vorheriges Bild",
+      "Nächstes Bild",
+      "Schließen"
+    ]
+  },
+  "ja": {
+    "native": "日本語",
+    "contact": "お問い合わせ",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "remove": "アカウント削除",
+    "reset": "パスワードを再設定",
+    "download": "ダウンロード",
+    "device": "マイデバイス管理",
+    "apps": "ターゲットアプリを選択",
+    "filter": "フィルター",
+    "filterTip": "カンマ（,）で区切られたフィルターフレーズを入力してください。\nこれらのフレーズを含むプッシュのみが転送されます。",
+    "inbox": "受信メッセージ",
+    "access": "通知アクセス権限",
+    "notifications": "通知権限",
+    "recover": "プッシュ通知の登録が完了していないため、この端末は選択できません。",
+    "settings": "設定",
+    "battery": "バッテリー最適化を無効化",
+    "history": "送信履歴を確認",
+    "help": "お困りですか？",
+    "devicePath": "デバイス → 管理",
+    "appsPath": "ターゲットアプリ → 選択",
+    "inboxPath": "メッセージ → 表示",
+    "free": "無料プッシュ数",
+    "allowance": "登録後3日間の無料利用 · 無料期間終了後も合計50件の無料プッシュ通知を提供 · ※ 安定したサービス提供のため、プッシュ送信は1日（UTC基準）1,000回に制限されています。",
+    "pricing": [
+      "無料でどのくらい試せますか？",
+      "登録後3日間は無料で利用できます。無料期間後も合計50件の通知転送を無料で利用でき、広告視聴で追加の無料送信回数を受け取ることもできます。 ※ 安定したサービス提供のため、プッシュ送信は1日（UTC基準）1,000回に制限されています。"
+    ],
+    "cases": [
+      [
+        "仕事用スマホを常に持ち歩けないとき",
+        "机に置いた仕事用Androidの重要な通知を、個人のiPhoneやメインAndroid端末で確認できます。"
+      ],
+      [
+        "サブ端末の通知を見逃しがちなとき",
+        "ゲーム、金融、配送、予定など、サブ端末だけに届く通知を1か所で確認できます。"
+      ],
+      [
+        "Apple WatchでAndroid通知を見たいとき",
+        "Android通知をiPhoneへ転送すると、iPhoneの通知設定とApple Watchの状態に応じて手元でも確認できます。"
+      ]
+    ],
+    "trust": [
+      "必要な通知だけを転送し、管理できます",
+      "転送メッセージは端末ごとに最新100件まで保持されます。 ログアウト、端末削除、アカウント削除時には関連するサーバー保存メッセージも削除されます。"
+    ],
+    "viewer": [
+      "前の画像",
+      "次の画像",
+      "閉じる"
+    ]
+  },
+  "it": {
+    "native": "Italiano",
+    "contact": "Contatti",
+    "privacy": "Informativa sulla Privacy",
+    "terms": "Termini di Servizio",
+    "remove": "Elimina account",
+    "reset": "Reimposta password",
+    "download": "Scarica",
+    "device": "Gestione dei miei dispositivi",
+    "apps": "Seleziona app di destinazione",
+    "filter": "Filtro",
+    "filterTip": "Inserisci frasi di filtro separate da virgole (,).\nVerranno inoltrati solo i push contenenti queste frasi.",
+    "inbox": "Messaggi ricevuti",
+    "access": "Permesso di accesso alle notifiche",
+    "notifications": "Permesso notifiche",
+    "recover": "Non puoi selezionare questo dispositivo perché la registrazione delle notifiche push non è completa.",
+    "settings": "Impostazioni",
+    "battery": "Disattiva ottimizzazione batteria",
+    "history": "Controlla cronologia invio",
+    "help": "Serve altro aiuto?",
+    "devicePath": "Dispositivi → Gestisci",
+    "appsPath": "App di destinazione → Seleziona",
+    "inboxPath": "Messaggi → Vedi",
+    "free": "Conteggio push gratuiti",
+    "allowance": "3 giorni di utilizzo gratuito dopo la registrazione · 50 notifiche push gratuite in totale anche dopo la fine del periodo gratuito · ⚠ Per garantire un servizio stabile, l'invio di push è limitato a 1,000 al giorno (basato su UTC).",
+    "viewer": [
+      "Immagine precedente",
+      "Immagine successiva",
+      "Chiudi"
+    ]
+  },
+  "hi": {
+    "native": "हिन्दी",
+    "contact": "संपर्क",
+    "privacy": "गोपनीयता नीति",
+    "terms": "सेवा की शर्तें",
+    "remove": "खाता हटाएं",
+    "reset": "पासवर्ड रीसेट करें",
+    "download": "डाउनलोड",
+    "device": "मेरे डिवाइस प्रबंधन",
+    "apps": "लक्ष्य ऐप चुनें",
+    "filter": "फ़िल्टर",
+    "filterTip": "अल्पविराम (,) से अलग किए गए फ़िल्टर वाक्यांश दर्ज करें।\nकेवल इन वाक्यांशों वाले पुश अग्रेषित किए जाएंगे।",
+    "inbox": "प्राप्त संदेश",
+    "access": "सूचना पहुंच अनुमति",
+    "notifications": "सूचना अनुमति",
+    "recover": "पुश नोटिफ़िकेशन पंजीकरण अधूरा होने के कारण यह डिवाइस नहीं चुना जा सकता।",
+    "settings": "सेटिंग्स",
+    "battery": "बैटरी अनुकूलन अक्षम करें",
+    "history": "भेजने का इतिहास जांचें",
+    "help": "और मदद चाहिए?",
+    "devicePath": "डिवाइस → प्रबंधित करें",
+    "appsPath": "लक्ष्य ऐप → चुनें",
+    "inboxPath": "संदेश → देखें",
+    "free": "मुफ्त पुश संख्या",
+    "allowance": "साइन अप के बाद 3 दिनों का मुफ्त उपयोग · मुफ्त अवधि समाप्त होने के बाद भी कुल 50 मुफ्त पुश सूचनाएं · ⚠ स्थिर सेवा सुनिश्चित करने के लिए, पुश भेजना प्रति दिन 1,000 (UTC के आधार पर) तक सीमित है।",
+    "viewer": [
+      "पिछली तस्वीर",
+      "अगली तस्वीर",
+      "बंद करें"
+    ]
+  },
+  "vi": {
+    "native": "Tiếng Việt",
+    "contact": "Liên hệ",
+    "privacy": "Chính sách Bảo mật",
+    "terms": "Điều khoản Dịch vụ",
+    "remove": "Xóa tài khoản",
+    "reset": "Đặt lại mật khẩu",
+    "download": "Tải xuống",
+    "device": "Quản lý thiết bị của tôi",
+    "apps": "Chọn ứng dụng mục tiêu",
+    "filter": "Bộ lọc",
+    "filterTip": "Nhập các cụm từ bộ lọc được phân tách bằng dấu phẩy (,).\nChỉ các push chứa các cụm từ này mới được chuyển tiếp.",
+    "inbox": "Tin nhắn đã nhận",
+    "access": "Quyền truy cập thông báo",
+    "notifications": "Quyền thông báo",
+    "recover": "Không thể chọn thiết bị này vì việc đăng ký thông báo đẩy chưa hoàn tất.",
+    "settings": "Cài đặt",
+    "battery": "Tắt tối ưu pin",
+    "history": "Kiểm tra lịch sử gửi",
+    "help": "Cần trợ giúp thêm?",
+    "devicePath": "Thiết bị → Quản lý",
+    "appsPath": "Ứng dụng mục tiêu → Chọn",
+    "inboxPath": "Tin nhắn → Xem",
+    "free": "Số lượng push miễn phí",
+    "allowance": "3 ngày sử dụng miễn phí sau khi đăng ký · Tổng cộng 50 thông báo push miễn phí ngay cả sau khi kết thúc thời gian miễn phí · ⚠ Để đảm bảo dịch vụ ổn định, việc gửi push được giới hạn ở 1,000 mỗi ngày (dựa trên UTC).",
+    "viewer": [
+      "Ảnh trước",
+      "Ảnh tiếp theo",
+      "Đóng"
+    ]
+  },
+  "th": {
+    "native": "ไทย",
+    "contact": "ติดต่อ",
+    "privacy": "นโยบายความเป็นส่วนตัว",
+    "terms": "เงื่อนไขการใช้งาน",
+    "remove": "ลบบัญชี",
+    "reset": "รีเซ็ตรหัสผ่าน",
+    "download": "ดาวน์โหลด",
+    "device": "การจัดการอุปกรณ์ของฉัน",
+    "apps": "เลือกแอปเป้าหมาย",
+    "filter": "ตัวกรอง",
+    "filterTip": "ใส่วลีตัวกรองที่คั่นด้วยเครื่องหมายจุลภาค (,)\nเฉพาะพุชที่มีวลีเหล่านี้จะถูกส่งต่อ",
+    "inbox": "ข้อความที่ได้รับ",
+    "access": "สิทธิ์การเข้าถึงการแจ้งเตือน",
+    "notifications": "สิทธิ์การแจ้งเตือน",
+    "recover": "ไม่สามารถเลือกอุปกรณ์นี้ได้ เนื่องจากการลงทะเบียนการแจ้งเตือนแบบพุชยังไม่เสร็จสมบูรณ์",
+    "settings": "การตั้งค่า",
+    "battery": "ปิดการปรับให้เหมาะสมของแบตเตอรี่",
+    "history": "ตรวจสอบประวัติการส่ง",
+    "help": "ต้องการความช่วยเหลือเพิ่ม?",
+    "devicePath": "อุปกรณ์ → จัดการ",
+    "appsPath": "แอปเป้าหมาย → เลือก",
+    "inboxPath": "ข้อความ → ดู",
+    "free": "จำนวนพุชฟรี",
+    "allowance": "ใช้งานฟรี 3 วันหลังจากการลงทะเบียน · การแจ้งเตือนแบบพุชฟรีรวม 50 ครั้ง แม้หลังจากสิ้นสุดระยะเวลาฟรี · ⚠ เพื่อให้แน่ใจว่าบริการมีความเสถียร การส่ง push ถูกจำกัดไว้ที่ 1,000 ครั้งต่อวัน (ตาม UTC)",
+    "viewer": [
+      "ภาพก่อนหน้า",
+      "ภาพถัดไป",
+      "ปิด"
+    ]
+  },
+  "ms": {
+    "native": "Bahasa Melayu",
+    "contact": "Hubungi",
+    "privacy": "Dasar Privasi",
+    "terms": "Terma Perkhidmatan",
+    "remove": "Padam akaun",
+    "reset": "Tetapkan semula kata laluan",
+    "download": "Muat turun",
+    "device": "Pengurusan Peranti Saya",
+    "apps": "Pilih Apl Sasaran",
+    "filter": "Penapis",
+    "filterTip": "Masukkan frasa penapis yang dipisahkan dengan koma (,).\nHanya push yang mengandungi frasa ini akan diteruskan.",
+    "inbox": "Mesej diterima",
+    "access": "Kebenaran Akses Notifikasi",
+    "notifications": "Kebenaran Notifikasi",
+    "recover": "Peranti ini tidak boleh dipilih kerana pendaftaran pemberitahuan push belum lengkap.",
+    "settings": "Tetapan",
+    "battery": "Nyahaktifkan Pengoptimuman Bateri",
+    "history": "Semak sejarah hantar",
+    "help": "Perlukan bantuan lagi?",
+    "devicePath": "Peranti → Urus",
+    "appsPath": "Apl Sasaran → Pilih",
+    "inboxPath": "Mesej → Lihat",
+    "free": "Kiraan Push Percuma",
+    "allowance": "3 hari penggunaan percuma selepas pendaftaran · Jumlah 50 notifikasi push percuma walaupun selepas tempoh percuma tamat · ⚠ Untuk memastikan perkhidmatan yang stabil, penghantaran push adalah terhad kepada 1,000 sehari (berdasarkan UTC).",
+    "viewer": [
+      "Imej sebelumnya",
+      "Imej seterusnya",
+      "Tutup"
+    ]
+  },
+  "fa": {
+    "native": "فارسی",
+    "contact": "تماس",
+    "privacy": "سیاست حریم خصوصی",
+    "terms": "شرایط استفاده",
+    "remove": "حذف حساب",
+    "reset": "بازنشانی گذرواژه",
+    "download": "دانلود",
+    "device": "مدیریت دستگاه‌های من",
+    "apps": "انتخاب برنامه هدف",
+    "filter": "فیلتر",
+    "filterTip": "عبارات فیلتر جدا شده با کاما (,) را وارد کنید.\nفقط پوش‌هایی که حاوی این عبارات هستند ارسال می‌شوند.",
+    "inbox": "پیام‌های دریافتی",
+    "access": "مجوز دسترسی به اعلان",
+    "notifications": "مجوز اعلان",
+    "recover": "به‌دلیل کامل نبودن ثبت اعلان‌های پوش، این دستگاه قابل انتخاب نیست.",
+    "settings": "تنظیمات",
+    "battery": "غیرفعال کردن بهینه‌سازی باتری",
+    "history": "بررسی تاریخچه ارسال",
+    "help": "کمک بیشتری نیاز دارید؟",
+    "devicePath": "دستگاه → مدیریت",
+    "appsPath": "برنامه هدف → انتخاب",
+    "inboxPath": "پیام‌ها → نمایش",
+    "free": "تعداد پوش رایگان",
+    "allowance": "3 روز استفاده رایگان پس از ثبت‌نام · در مجموع 50 اعلان پوش رایگان حتی پس از پایان دوره رایگان · ⚠ برای اطمینان از سرویس پایدار، ارسال push به 1,000 در روز (بر اساس UTC) محدود شده است.",
+    "viewer": [
+      "تصویر قبلی",
+      "تصویر بعدی",
+      "بستن"
+    ]
+  },
+  "tr": {
+    "native": "Türkçe",
+    "contact": "İletişim",
+    "privacy": "Gizlilik Politikası",
+    "terms": "Kullanım Şartları",
+    "remove": "Hesabı sil",
+    "reset": "Şifreyi sıfırla",
+    "download": "İndir",
+    "device": "Cihaz Yönetimim",
+    "apps": "Hedef Uygulama Seç",
+    "filter": "Filtre",
+    "filterTip": "Virgülle (,) ayrılmış filtre ifadelerini girin.\nYalnızca bu ifadeleri içeren push'lar iletilir.",
+    "inbox": "Alınan mesajlar",
+    "access": "Bildirim Erişim İzni",
+    "notifications": "Bildirim İzni",
+    "recover": "Anlık bildirim kaydı tamamlanmadığı için bu cihaz seçilemez.",
+    "settings": "Ayarlar",
+    "battery": "Pil Optimizasyonunu Devre Dışı Bırak",
+    "history": "Gönderim geçmişini kontrol et",
+    "help": "Daha fazla yardıma mı ihtiyacınız var?",
+    "devicePath": "Cihazlar → Yönet",
+    "appsPath": "Hedef Uygulama → Seç",
+    "inboxPath": "Mesajlar → Liste",
+    "free": "Ücretsiz Push Sayısı",
+    "allowance": "Kayıt sonrası 3 gün ücretsiz kullanım · Ücretsiz dönem sona erdikten sonra bile toplam 50 ücretsiz push bildirimi · ⚠ Kararlı bir hizmet sağlamak için push gönderimi günde 1,000 ile sınırlıdır (UTC'ye göre).",
+    "pricing": [
+      "Ücretsiz ne kadar deneyebilirim?",
+      "Kayıttan sonra PushShare'i 3 gün ücretsiz kullanabilirsiniz. Ücretsiz dönemden sonra da toplam 50 bildirim yönlendirmesi ücretsizdir; reklam izleyerek ek ücretsiz gönderim hakkı da alabilirsiniz. ⚠ Kararlı bir hizmet sağlamak için push gönderimi günde 1,000 ile sınırlıdır (UTC'ye göre)."
+    ],
+    "cases": [
+      [
+        "İş telefonunu sürekli taşımak zor olduğunda",
+        "Masadaki iş Android telefonunun önemli bildirimlerini kişisel iPhone veya ana Android cihazınızda görebilirsiniz."
+      ],
+      [
+        "Yedek telefon bildirimlerini kaçırdığınızda",
+        "Oyun, finans, kargo ve takvim bildirimlerini tek yerde toplayabilirsiniz."
+      ],
+      [
+        "Apple Watch’ta Android bildirimleri görmek istediğinizde",
+        "Android bildirimlerini iPhone’a iletin; iPhone bildirim ayarları ve Apple Watch durumuna göre bileğinizde de görünebilir."
+      ]
+    ],
+    "trust": [
+      "Sadece ihtiyacınız olan bildirimleri iletin ve yönetin",
+      "İletilen mesajlar cihaz başına son 100 kayıtla sınırlı tutulur. Çıkış, cihaz silme ve hesap silme işlemleri ilgili sunucu mesajlarını da kaldırır."
+    ],
+    "viewer": [
+      "Önceki görsel",
+      "Sonraki görsel",
+      "Kapat"
+    ]
+  },
+  "pl": {
+    "native": "Polski",
+    "contact": "Kontakt",
+    "privacy": "Polityka Prywatności",
+    "terms": "Warunki Usługi",
+    "remove": "Usuń konto",
+    "reset": "Zresetuj hasło",
+    "download": "Pobierz",
+    "device": "Moje zarządzanie urządzeniami",
+    "apps": "Wybierz aplikację docelową",
+    "filter": "Filtr",
+    "filterTip": "Wprowadź frazy filtru oddzielone przecinkami (,).\nTylko powiadomienia push zawierające te frazy zostaną przekazane.",
+    "inbox": "Odebrane wiadomości",
+    "access": "Uprawnienie dostępu do powiadomień",
+    "notifications": "Uprawnienie do powiadomień",
+    "recover": "Nie można wybrać tego urządzenia, ponieważ rejestracja powiadomień push nie została ukończona.",
+    "settings": "Ustawienia",
+    "battery": "Wyłącz optymalizację baterii",
+    "history": "Sprawdź historię wysyłania",
+    "help": "Potrzebujesz pomocy?",
+    "devicePath": "Urządzenia → Zarządzaj",
+    "appsPath": "Aplikacja docelowa → Wybierz",
+    "inboxPath": "Wiadomości → Pokaż",
+    "free": "Liczba bezpłatnych powiadomień push",
+    "allowance": "3 dni darmowego użytkowania po rejestracji · Łącznie 50 darmowych powiadomień push nawet po zakończeniu okresu bezpłatnego · ⚠ Aby zapewnić stabilną usługę, wysyłanie push jest ograniczone do 1,000 dziennie (na podstawie UTC).",
+    "viewer": [
+      "Poprzednie zdjęcie",
+      "Następne zdjęcie",
+      "Zamknij"
+    ]
+  },
+  "nl": {
+    "native": "Nederlands",
+    "contact": "Contact",
+    "privacy": "Privacybeleid",
+    "terms": "Servicevoorwaarden",
+    "remove": "Account verwijderen",
+    "reset": "Wachtwoord opnieuw instellen",
+    "download": "Downloaden",
+    "device": "Mijn Apparaatbeheer",
+    "apps": "Doelapp Selecteren",
+    "filter": "Filter",
+    "filterTip": "Voer filterzinnen gescheiden door komma's (,) in.\nAlleen pushes die deze zinnen bevatten worden doorgestuurd.",
+    "inbox": "Ontvangen berichten",
+    "access": "Melding Toegangsmachtiging",
+    "notifications": "Melding Machtiging",
+    "recover": "Dit apparaat kan niet worden geselecteerd omdat de registratie voor pushmeldingen niet is voltooid.",
+    "settings": "Instellingen",
+    "battery": "Batterijoptimalisatie Uitschakelen",
+    "history": "Verzendgeschiedenis controleren",
+    "help": "Meer hulp nodig?",
+    "devicePath": "Apparaten → Beheren",
+    "appsPath": "Doelapp → Selecteren",
+    "inboxPath": "Berichten → Bekijk",
+    "free": "Gratis Push Aantal",
+    "allowance": "3 dagen gratis gebruik na aanmelding · In totaal 50 gratis push-meldingen, zelfs na het einde van de gratis periode · ⚠ Om een stabiele service te garanderen, is het verzenden van push beperkt tot 1,000 per dag (gebaseerd op UTC).",
+    "viewer": [
+      "Vorige afbeelding",
+      "Volgende afbeelding",
+      "Sluiten"
+    ]
+  },
+  "id": {
+    "native": "Bahasa Indonesia",
+    "contact": "Kontak",
+    "privacy": "Kebijakan Privasi",
+    "terms": "Ketentuan Layanan",
+    "remove": "Hapus akun",
+    "reset": "Atur ulang kata sandi",
+    "download": "Unduh",
+    "device": "Manajemen Perangkat Saya",
+    "apps": "Pilih Aplikasi Target",
+    "filter": "Filter",
+    "filterTip": "Masukkan frasa filter yang dipisahkan dengan koma (,).\nHanya push yang mengandung frasa ini yang akan diteruskan.",
+    "inbox": "Pesan diterima",
+    "access": "Izin Akses Notifikasi",
+    "notifications": "Izin Notifikasi",
+    "recover": "Perangkat ini tidak dapat dipilih karena pendaftaran notifikasi push belum selesai.",
+    "settings": "Pengaturan",
+    "battery": "Nonaktifkan Optimasi Baterai",
+    "history": "Periksa riwayat kirim",
+    "help": "Perlu bantuan lagi?",
+    "devicePath": "Perangkat → Kelola",
+    "appsPath": "Aplikasi Target → Pilih",
+    "inboxPath": "Pesan → Lihat",
+    "free": "Jumlah Push Gratis",
+    "allowance": "3 hari penggunaan gratis setelah mendaftar · Total 50 notifikasi push gratis bahkan setelah periode gratis berakhir · ⚠ Untuk memastikan layanan yang stabil, pengiriman push dibatasi hingga 1,000 per hari (berdasarkan UTC).",
+    "viewer": [
+      "Gambar sebelumnya",
+      "Gambar berikutnya",
+      "Tutup"
+    ]
+  },
+  "fr": {
+    "native": "Français",
+    "contact": "Contact",
+    "privacy": "Politique de Confidentialité",
+    "terms": "Conditions d'Utilisation",
+    "remove": "Supprimer le compte",
+    "reset": "Réinitialiser le mot de passe",
+    "download": "Télécharger",
+    "device": "Gestion de mes appareils",
+    "apps": "Sélectionner l'application cible",
+    "filter": "Filtre",
+    "filterTip": "Entrez les phrases de filtre séparées par des virgules (,).\nSeuls les push contenant ces phrases seront transférés.",
+    "inbox": "Messages reçus",
+    "access": "Permission d'accès aux notifications",
+    "notifications": "Permission de notification",
+    "recover": "Cet appareil ne peut pas être sélectionné, car l'enregistrement des notifications push est incomplet.",
+    "settings": "Paramètres",
+    "battery": "Désactiver l'optimisation de la batterie",
+    "history": "Vérifier l'historique d'envoi",
+    "help": "Besoin d’aide ?",
+    "devicePath": "Appareils → Gérer",
+    "appsPath": "Application cible → Sélectionner",
+    "inboxPath": "Messages → Voir",
+    "free": "Nombre de push gratuits",
+    "allowance": "3 jours d'utilisation gratuite après l'inscription · 50 notifications push gratuites au total même après la fin de la période gratuite · ⚠ Pour assurer un service stable, l'envoi de push est limité à 1,000 par jour (basé sur UTC).",
+    "viewer": [
+      "Image précédente",
+      "Image suivante",
+      "Fermer"
+    ]
+  },
+  "bn": {
+    "native": "বাংলা",
+    "contact": "যোগাযোগ",
+    "privacy": "গোপনীয়তা নীতি",
+    "terms": "সেবার শর্তাবলী",
+    "remove": "অ্যাকাউন্ট মুছুন",
+    "reset": "পাসওয়ার্ড রিসেট করুন",
+    "download": "ডাউনলোড",
+    "device": "আমার ডিভাইস পরিচালনা",
+    "apps": "টার্গেট অ্যাপ নির্বাচন করুন",
+    "filter": "ফিল্টার",
+    "filterTip": "কমা (,) দিয়ে আলাদা করা ফিল্টার বাক্য লিখুন।\nএই বাক্যগুলো ধারণকারী পুশগুলোই শুধুমাত্র ফরওয়ার্ড করা হবে।",
+    "inbox": "প্রাপ্ত বার্তা",
+    "access": "বিজ্ঞপ্তি অ্যাক্সেস অনুমতি",
+    "notifications": "বিজ্ঞপ্তি অনুমতি",
+    "recover": "পুশ নোটিফিকেশন নিবন্ধন সম্পূর্ণ না হওয়ায় এই ডিভাইসটি নির্বাচন করা যাবে না।",
+    "settings": "সেটিংস",
+    "battery": "ব্যাটারি অপ্টিমাইজেশন নিষ্ক্রিয় করুন",
+    "history": "প্রেরণের ইতিহাস দেখুন",
+    "help": "আরও সহায়তা দরকার?",
+    "devicePath": "ডিভাইস → পরিচালনা",
+    "appsPath": "টার্গেট অ্যাপ → নির্বাচন করুন",
+    "inboxPath": "বার্তা → দেখুন",
+    "free": "বিনামূল্যে পুশ সংখ্যা",
+    "allowance": "নিবন্ধনের পর ৩ দিন বিনামূল্যে ব্যবহার · বিনামূল্যের সময়কাল শেষ হওয়ার পরেও মোট ৫০টি বিনামূল্যে পুশ বিজ্ঞপ্তি · ⚠ স্থিতিশীল পরিষেবা নিশ্চিত করার জন্য, পুশ পাঠানো প্রতিদিন 1,000 (UTC ভিত্তিতে) সীমাবদ্ধ।",
+    "viewer": [
+      "আগের ছবি",
+      "পরের ছবি",
+      "বন্ধ করুন"
+    ]
+  },
+  "ur": {
+    "native": "اردو",
+    "contact": "رابطہ",
+    "privacy": "پرائیویسی پالیسی",
+    "terms": "سروس کی شرائط",
+    "remove": "اکاؤنٹ حذف کریں",
+    "reset": "پاس ورڈ ری سیٹ کریں",
+    "download": "ڈاؤن لوڈ",
+    "device": "میری ڈیوائس مینجمنٹ",
+    "apps": "ہدف ایپ منتخب کریں",
+    "filter": "فلٹر",
+    "filterTip": "کوما (،) سے الگ کیے گئے فلٹر جملے درج کریں۔\nصرف ان جملوں پر مشتمل پش فارورڈ کیے جائیں گے۔",
+    "inbox": "موصولہ پیغامات",
+    "access": "اطلاع تک رسائی کی اجازت",
+    "notifications": "اطلاع کی اجازت",
+    "recover": "پش نوٹیفکیشن رجسٹریشن مکمل نہ ہونے کی وجہ سے یہ ڈیوائس منتخب نہیں کی جا سکتی۔",
+    "settings": "ترتیبات",
+    "battery": "بیٹری آپٹیمائزیشن غیر فعال کریں",
+    "history": "بھیجنے کی تاریخ چیک کریں",
+    "help": "مزید مدد چاہیے؟",
+    "devicePath": "ڈیوائسز → منتظم",
+    "appsPath": "ہدف ایپ → منتخب کریں",
+    "inboxPath": "پیغامات → دیکھیں",
+    "free": "مفت پش کی تعداد",
+    "allowance": "سائن اپ کے بعد 3 دن مفت استعمال · مفت مدت ختم ہونے کے بعد بھی کل 50 مفت پش اطلاعات · ⚠ مستحکم سروس کو یقینی بنانے کے لیے، پش بھیجنا فی دن 1,000 (UTC کے مطابق) تک محدود ہے۔",
+    "viewer": [
+      "پچھلی تصویر",
+      "اگلی تصویر",
+      "بند کریں"
+    ]
+  }
+}

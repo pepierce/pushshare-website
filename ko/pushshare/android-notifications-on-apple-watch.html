@@ -1,122 +1,81 @@
-<!DOCTYPE html>
-<html lang="ko">
+<!doctype html>
+<html lang="ko" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Android 업무폰이나 보조폰의 알림을 iPhone으로 전달하고 Apple Watch에서 확인하는 현실적인 방법을 설명합니다.">
-    <meta property="og:title" content="애플워치에서 안드로이드 알림을 받는 방법 | PushShare">
-    <meta property="og:description" content="Android 업무폰이나 보조폰의 알림을 iPhone으로 전달하고 Apple Watch에서 확인하는 현실적인 방법을 설명합니다.">
-    <meta property="og:type" content="article">
-    <meta property="og:url" content="https://www.dosusu.com/ko/pushshare/android-notifications-on-apple-watch.html">
-    <meta property="og:image" content="https://www.dosusu.com/pushshare-icon.png">
-    <link rel="canonical" href="https://www.dosusu.com/ko/pushshare/android-notifications-on-apple-watch.html">
-    <link rel="alternate" hreflang="ko" href="https://www.dosusu.com/ko/pushshare/android-notifications-on-apple-watch.html">
-    <link rel="alternate" hreflang="en" href="https://www.dosusu.com/en/pushshare/android-notifications-on-apple-watch.html">
-    <link rel="alternate" hreflang="ja" href="https://www.dosusu.com/ja/pushshare/android-notifications-on-apple-watch.html">
-    <link rel="alternate" hreflang="zh-CN" href="https://www.dosusu.com/zh-cn/pushshare/android-notifications-on-apple-watch.html">
-    <link rel="alternate" hreflang="zh-TW" href="https://www.dosusu.com/zh-tw/pushshare/android-notifications-on-apple-watch.html">
-    <link rel="alternate" hreflang="ru" href="https://www.dosusu.com/ru/pushshare/android-notifications-on-apple-watch.html">
-    <link rel="alternate" hreflang="tr" href="https://www.dosusu.com/tr/pushshare/android-notifications-on-apple-watch.html">
-    <link rel="alternate" hreflang="es" href="https://www.dosusu.com/es/pushshare/android-notifications-on-apple-watch.html">
-    <link rel="alternate" hreflang="x-default" href="https://www.dosusu.com/en/pushshare/android-notifications-on-apple-watch.html">
-    <title>애플워치에서 안드로이드 알림을 받는 방법 | PushShare</title>
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="icon" type="image/png" href="/favicon.png">
-    <link rel="stylesheet" href="/styles.css">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "애플워치에서 안드로이드 알림을 받는 방법", "description": "Android 업무폰이나 보조폰의 알림을 iPhone으로 전달하고 Apple Watch에서 확인하는 현실적인 방법을 설명합니다.", "mainEntityOfPage": "https://www.dosusu.com/ko/pushshare/android-notifications-on-apple-watch.html", "publisher": {"@type": "Organization", "name": "Dosusu", "url": "https://www.dosusu.com"}}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>애플워치에서 안드로이드 알림을 받는 방법 | PushShare</title>
+<meta name="robots" content="max-image-preview:large">
+<meta name="description" content="PushShare는 안드로이드 알림을 아이폰으로 보냅니다. 그 아이폰과 페어링한 Apple Watch에서 알림을 보려면 알림 미러링과 잠금 상태를 확인하세요. 아이폰 없이 안드로이드와 워치를 직접 연결하는 방식은 아닙니다.">
+<link rel="canonical" href="https://www.dosusu.com/ko/pushshare/android-notifications-on-apple-watch.html">
+<link rel="alternate" hreflang="ko" href="https://www.dosusu.com/ko/pushshare/android-notifications-on-apple-watch.html">
+<link rel="alternate" hreflang="en" href="https://www.dosusu.com/en/pushshare/android-notifications-on-apple-watch.html">
+<link rel="alternate" hreflang="ja" href="https://www.dosusu.com/ja/pushshare/android-notifications-on-apple-watch.html">
+<link rel="alternate" hreflang="zh-CN" href="https://www.dosusu.com/zh-cn/pushshare/android-notifications-on-apple-watch.html">
+<link rel="alternate" hreflang="zh-TW" href="https://www.dosusu.com/zh-tw/pushshare/android-notifications-on-apple-watch.html">
+<link rel="alternate" hreflang="es" href="https://www.dosusu.com/es/pushshare/android-notifications-on-apple-watch.html">
+<link rel="alternate" hreflang="ru" href="https://www.dosusu.com/ru/pushshare/android-notifications-on-apple-watch.html">
+<link rel="alternate" hreflang="tr" href="https://www.dosusu.com/tr/pushshare/android-notifications-on-apple-watch.html">
+<link rel="alternate" hreflang="x-default" href="https://www.dosusu.com/en/pushshare/android-notifications-on-apple-watch.html">
+<meta property="og:site_name" content="Dosusu">
+<meta property="og:title" content="애플워치에서 안드로이드 알림을 받는 방법 | PushShare">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.dosusu.com/ko/pushshare/android-notifications-on-apple-watch.html">
+<meta property="og:description" content="PushShare는 안드로이드 알림을 아이폰으로 보냅니다. 그 아이폰과 페어링한 Apple Watch에서 알림을 보려면 알림 미러링과 잠금 상태를 확인하세요. 아이폰 없이 안드로이드와 워치를 직접 연결하는 방식은 아닙니다.">
+<meta property="og:image" content="https://www.dosusu.com/media/pushshare.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/media/pushshare-icon.webp">
+<script src="/studio/language.js" data-locales="ko en ja zh-CN zh-TW es fr de pt it ru tr vi id ms pl nl th hi ar fa bn ur"></script>
+<link rel="stylesheet" href="/studio/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","url":"https://www.dosusu.com/ko/pushshare/android-notifications-on-apple-watch.html","name":"애플워치에서 안드로이드 알림을 받는 방법","description":"PushShare는 안드로이드 알림을 아이폰으로 보냅니다. 그 아이폰과 페어링한 Apple Watch에서 알림을 보려면 알림 미러링과 잠금 상태를 확인하세요. 아이폰 없이 안드로이드와 워치를 직접 연결하는 방식은 아닙니다.","inLanguage":"ko","image":"https://www.dosusu.com/media/pushshare.webp","publisher":{"@type":"Organization","@id":"https://www.dosusu.com/#studio","name":"Dosusu","url":"https://www.dosusu.com/","logo":"https://www.dosusu.com/media/studio.svg"},"isPartOf":{"@type":"WebSite","@id":"https://www.dosusu.com/#website","name":"Dosusu","url":"https://www.dosusu.com/"},"@type":"TechArticle","headline":"애플워치에서 안드로이드 알림을 받는 방법","author":{"@id":"https://www.dosusu.com/#studio"},"citation":"https://support.apple.com/en-us/108369","about":{"@type":"MobileApplication","name":"PushShare","url":"https://www.dosusu.com/ko/pushshare.html"}}</script>
+<script defer src="/studio/site.js"></script>
 </head>
-<body class="seo-page">
-    <header class="seo-header">
-        <div class="container studio-nav">
-            <a href="/" class="studio-logo">Dosusu</a>
-            <nav class="studio-links" aria-label="PushShare navigation">
-                <a href="/pushshare.html">PushShare</a>
-                <a href="#guide">가이드</a>
-                <a href="#download">다운로드</a>
-            </nav>
-        </div>
-    </header>
+<body class="pushshare guide">
+<header class="top" id="top"><div class="wrap bar">
+    <a class="logo" data-home href="/ko/" dir="ltr"><img src="/media/studio.svg" width="40" height="40" alt="">dosusu</a>
+    <nav><a data-home href="/ko/#apps">앱과 게임</a><a href="#how-it-works">사용 가이드</a><a href="#contact">문의</a></nav><details class="languages"><summary><svg class="ico globe" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="12" cy="12" r="9.6"/><ellipse cx="12" cy="12" rx="4.2" ry="9.6"/><path d="M2 12h20"/></svg><span>한국어</span><svg class="ico down" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m6 9 6 6 6-6"/></svg></summary><div><a lang="ko" dir="auto" hreflang="ko" href="/ko/pushshare/android-notifications-on-apple-watch.html" aria-current="page">한국어</a><a lang="en" dir="auto" hreflang="en" href="/en/pushshare/android-notifications-on-apple-watch.html">English</a><a lang="ja" dir="auto" hreflang="ja" href="/ja/pushshare/android-notifications-on-apple-watch.html">日本語</a><a lang="zh-CN" dir="auto" hreflang="zh-CN" href="/zh-cn/pushshare/android-notifications-on-apple-watch.html">简体中文</a><a lang="zh-TW" dir="auto" hreflang="zh-TW" href="/zh-tw/pushshare/android-notifications-on-apple-watch.html">繁體中文</a><a lang="es" dir="auto" hreflang="es" href="/es/pushshare/android-notifications-on-apple-watch.html">Español</a><a lang="ru" dir="auto" hreflang="ru" href="/ru/pushshare/android-notifications-on-apple-watch.html">Русский</a><a lang="tr" dir="auto" hreflang="tr" href="/tr/pushshare/android-notifications-on-apple-watch.html">Türkçe</a></div></details>
+    </div></header>
+<main><div class="wrap"><section class="product">
+    <div class="summary"><a class="crumb"  href="/ko/pushshare.html"><img width="38" height="38" alt="" src="/media/pushshare-icon.webp">PushShare</a>
+    <h1>애플워치에서 안드로이드 알림을 받는 방법</h1><p>PushShare는 안드로이드 알림을 아이폰으로 보냅니다. 그 아이폰과 페어링한 Apple Watch에서 알림을 보려면 알림 미러링과 잠금 상태를 확인하세요. 아이폰 없이 안드로이드와 워치를 직접 연결하는 방식은 아닙니다.</p><div class="actions" id="download"><a class="store" href="https://play.google.com/store/apps/details?id=com.dosusu.pushshare" dir="ltr"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path fill="#42d68a" d="M3 1 16 9l-4 4Z"/><path fill="#43b7ff" d="M3 1 13 12 3 23Z"/><path fill="#fc595f" d="M3 23 13 12l3 3Z"/><path fill="#ffd13a" d="m16 9 5 3-5 3-3-3Z"/></svg>Google Play</a><a class="store" href="https://apps.apple.com/app/id6748575432" dir="ltr"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M17 1c0 2.9-2.1 5.1-4.8 5.1C12.1 3.6 14.3 1.2 17 1ZM20.9 8.3a5.2 5.2 0 0 0-2.6 4.4c0 2.1 1.3 3.9 3.2 4.6-1 2.4-2.9 5.9-5.1 5.9-1.4 0-2.2-.9-4-.9s-2.7.9-4 .9C5.9 23.2 2.5 17 2.5 12.8c0-4 2.5-6.5 5.7-6.5 1.5 0 3.2 1 4.1 1 1.1 0 2.9-1.2 4.7-1.2a5.2 5.2 0 0 1 3.9 2.2Z"/></svg>App Store</a>
+    <details class="qr"><summary><svg class="ico qr" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h4v4M14 21h2M21 14h.1"/></svg> QR</summary><div><a href="https://play.google.com/store/apps/details?id=com.dosusu.pushshare"><img alt="QR" src="/media/pushshare-android.svg" width="126" height="126">Android</a><a href="https://apps.apple.com/app/id6748575432"><img alt="QR" src="/media/pushshare-ios.svg" width="126" height="126">iPhone</a></div></details></div>
+    <a class="jump" href="#how-it-works"><svg class="ico book" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M2 5q5-2 10 1 5-3 10-1v14q-5-2-10 1-5-3-10-1ZM12 6v14"/></svg>사용 가이드 <svg class="ico down" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m6 9 6 6 6-6"/></svg></a></div>
+    <div class="phones" dir="ltr" aria-hidden="true">
+      <svg viewBox="0 0 600 350" fill="none" stroke="#174e48" stroke-linecap="round">
+        <path d="M141 200C106 219 25 170 38 115C58 37 151 56 288 118C348 146 334 212 276 184C229 161 289 98 364 79" stroke-width="2.8" stroke-dasharray="4 8"/>
+        <path d="M502 95l17 -12m-20 -4 7 -17m-1 49 22 2" stroke-width="4"/>
+      </svg>
+      <span class="handset android"><img src="/media/ps-ko-home.webp" alt="" fetchpriority="high"></span>
+      <span class="handset ios"><img src="/media/ps-ko-ios.webp" alt="" fetchpriority="high"></span>
+      <svg viewBox="0 0 600 350" fill="none">
+        <g transform="translate(-8 -10) rotate(-10 383 73)" stroke="#1d2d27" stroke-width="3.2" stroke-linejoin="round">
+        <path d="M345 66 432 47 384 119 375 85Z" fill="#ff6841"/>
+        <path d="M375 85 432 47 364 76 345 66Z" fill="#fffdf1"/>
+        <path d="m375 85 9 34 -18 -27Z" fill="#cb391a"/>
+        </g>
+      </svg></div></section>
+    <div class="manual"><section class="chunk" id="how-it-works"><h2 id="guide">준비물</h2>
+    <ol class="steps"><li><h3>Android → iPhone → Apple Watch</h3><p>두 기기에 PushShare를 설치하고 같은 계정으로 로그인하세요. 알림을 보내는 쪽은 Android입니다. iPhone은 받기만 할 수 있어요.</p></li><li><h3>알림 접근 권한 / 알림 권한</h3><p>Android에서 알림 접근을 허용하고, 받을 폰에서는 PushShare 알림을 켜세요.</p></li><li><h3>대상 앱 → 선택   /   등록 장비 관리 → 관리</h3><p>보낼 앱 하나를 고른 뒤, 기기 목록에서 받을 폰도 따로 체크하세요. 처음에는 필터를 비워 두세요.</p></li><li><h3>메시지함 → 보기</h3><p>선택한 앱에서 새 알림을 받아 보세요. 도착하지 않으면 두 폰의 인터넷 연결, Android의 배터리 제한, 구독 또는 남은 무료 건수를 확인하세요.</p></li></ol></section>
+    <aside class="highlight"><h2>직접 연결이 아니라 알림 전달 방식입니다</h2>
+    <p>PushShare는 Apple Watch를 Android 폰에 직접 연결하는 앱이 아닙니다. Android 기기에서 발생한 알림을 PushShare가 iPhone으로 전달하고, iPhone에 도착한 알림이 Apple Watch 알림 규칙에 따라 손목에 표시되는 방식입니다. 그래서 “항상 시계에 뜬다”가 아니라, iPhone과 Apple Watch의 알림 설정 및 상태에 따라 확인할 수 있다고 이해하는 것이 정확합니다.</p><p>먼저 iPhone으로 전달되는지 확인하세요. iPhone을 사용 중이면 보통 알림은 iPhone에 표시됩니다. 워치를 손목에 착용해 잠금을 풀고, iPhone 화면을 잠근 다음 새 알림으로 다시 시험하세요. Watch 앱의 알림 설정도 확인하세요.</p>
+    <a href="https://support.apple.com/en-us/108369">Apple Support ↗</a></aside>
+    <div class="shots" style="--cols:4"><figure><a href="/media/ps-ko-home.webp"><img src="/media/ps-ko-home.webp" loading="lazy" alt="Android · PushShare"></a><figcaption>Android · PushShare</figcaption></figure><figure><a href="/media/ps-ko-apps.webp"><img src="/media/ps-ko-apps.webp" loading="lazy" alt="대상 앱 선택"></a><figcaption>대상 앱 선택</figcaption></figure><figure><a href="/media/ps-ko-devices.webp"><img src="/media/ps-ko-devices.webp" loading="lazy" alt="내 기기 관리"></a><figcaption>내 기기 관리</figcaption></figure><figure><a href="/media/ps-ko-ios.webp"><img src="/media/ps-ko-ios.webp" loading="lazy" alt="iPhone · PushShare"></a><figcaption>iPhone · PushShare</figcaption></figure></div>
+    <section class="chunk" id="use-cases">
 
-    <main>
-        <section class="seo-hero">
-            <div class="container seo-hero-grid">
-                <div class="seo-copy">
-                    <p class="seo-breadcrumb"><a href="/">Dosusu</a> / <a href="/pushshare.html">PushShare</a></p>
-                    <p class="eyebrow">PushShare guide</p>
-                    <h1>애플워치에서 안드로이드 알림을 받는 방법</h1>
-                    <p class="seo-lead">Apple Watch를 Android 폰에 직접 연결해서 쓰기는 어렵습니다. 하지만 이미 iPhone과 Apple Watch를 함께 쓰고 있다면, Android 알림을 iPhone으로 전달한 뒤 손목에서 확인하는 흐름은 가능합니다.</p>
-                    <div class="studio-actions">
-                        <a href="/pushshare.html" class="studio-button primary-button">PushShare 제품 페이지 보기</a>
-                        <a href="/ko/pushshare/android-notifications-on-iphone.html" class="studio-button secondary-button">안드로이드 알림을 아이폰에서 받는 방법</a>
-                    </div>
-                </div>
-                <aside class="seo-summary" aria-label="요약">
-                    <h2>요약</h2>
-                    <ul><li>Apple Watch는 Android 폰과 직접 페어링하는 구조가 아닙니다.</li><li>PushShare는 Android 알림을 iPhone으로 전달해 이 간극을 줄입니다.</li><li>iPhone이 잠겨 있거나 Apple Watch 알림 조건이 맞을 때 손목에서도 확인할 수 있습니다.</li></ul>
-                    <div class="seo-language-nav" aria-label="다른 언어로 보기">
-                        <span>다른 언어로 보기</span>
-                        <a href="/ko/pushshare/android-notifications-on-apple-watch.html" hreflang="ko" aria-current="page">한국어</a>
-                            <a href="/en/pushshare/android-notifications-on-apple-watch.html" hreflang="en">English</a>
-                            <a href="/ja/pushshare/android-notifications-on-apple-watch.html" hreflang="ja">日本語</a>
-                            <a href="/zh-cn/pushshare/android-notifications-on-apple-watch.html" hreflang="zh-CN">简体中文</a>
-                            <a href="/zh-tw/pushshare/android-notifications-on-apple-watch.html" hreflang="zh-TW">繁體中文</a>
-                            <a href="/ru/pushshare/android-notifications-on-apple-watch.html" hreflang="ru">Русский</a>
-                            <a href="/tr/pushshare/android-notifications-on-apple-watch.html" hreflang="tr">Türkçe</a>
-                            <a href="/es/pushshare/android-notifications-on-apple-watch.html" hreflang="es">Español</a>
-                    </div>
-                </aside>
-            </div>
-        </section>
-
-        <section id="guide" class="seo-section">
-            <div class="container seo-layout">
-                <div class="seo-main">
-                    <article class="seo-card">
-                        <h2>직접 연결이 아니라 알림 전달 방식입니다</h2>
-                        <p>PushShare는 Apple Watch를 Android 폰에 직접 연결하는 앱이 아닙니다. Android 기기에서 발생한 알림을 PushShare가 iPhone으로 전달하고, iPhone에 도착한 알림이 Apple Watch 알림 규칙에 따라 손목에 표시되는 방식입니다. 그래서 “항상 시계에 뜬다”가 아니라, iPhone과 Apple Watch의 알림 설정 및 상태에 따라 확인할 수 있다고 이해하는 것이 정확합니다.</p>
-                    </article>
-                    <article class="seo-card">
-                        <h2>준비물</h2>
-                        <p>알림을 보내는 Android 기기, 알림을 받을 iPhone, iPhone과 연결된 Apple Watch, 그리고 같은 PushShare 계정이 필요합니다. Android 쪽에서는 알림 접근 권한을 허용해야 하고, 받을 기기에서는 PushShare 알림이 허용되어 있어야 합니다.</p>
-                    </article>
-                    <article class="seo-card">
-                        <h2>설정 순서</h2>
-                        <ol><li>Android 기기에 PushShare를 설치하고 로그인합니다.</li><li>알림 접근 권한을 허용합니다.</li><li>iPhone에도 PushShare를 설치하고 같은 계정으로 로그인합니다.</li><li>Android에서 전달할 앱을 선택합니다.</li><li>테스트 알림을 보내 iPhone과 Apple Watch에서 표시 흐름을 확인합니다.</li></ol>
-                    </article>
-                    <article class="seo-card">
-                        <h2>잘 맞는 경우와 맞지 않는 경우</h2>
-                        <p>업무용 Android 폰을 책상에 두고 iPhone과 Apple Watch만 들고 움직이는 경우, 보조폰의 금융·택배·일정 알림을 놓치기 싫은 경우에 잘 맞습니다. 반대로 Apple Watch를 Android 폰에 직접 페어링하고 싶거나, iPhone 없이 Apple Watch만으로 Android 알림을 받고 싶다면 이 방식은 맞지 않습니다.</p>
-                    </article>
-                    <article class="seo-card">
-                        <h2>개인정보와 메시지함</h2>
-                        <p>PushShare는 사용자가 선택한 앱의 알림을 전달하고, 최근 전달 메시지를 앱 안에서 확인할 수 있도록 저장할 수 있습니다. 전달된 메시지는 기기별 최근 100개까지만 유지되도록 정리되며, 로그아웃이나 기기 삭제, 계정 삭제 시 관련 메시지도 함께 삭제됩니다.</p>
-                    </article>
-                </div>
-                <aside class="seo-aside">
-                    <h2>빠른 시작</h2>
-                    <ul><li>Android와 iPhone에 PushShare 설치</li><li>같은 계정으로 로그인</li><li>Android에서 전달할 앱 선택</li><li>iPhone과 Apple Watch 알림 설정 확인</li><li>테스트 알림으로 실제 동작 확인</li></ul>
-                    <h2 style="margin-top: 1.4rem;">관련 가이드</h2>
-                    <p><a href="/ko/pushshare/android-notifications-on-iphone.html">안드로이드 알림을 아이폰에서 받는 방법</a></p>
-                    <div id="download" class="studio-actions">
-                        <a href="https://play.google.com/store/apps/details?id=com.dosusu.pushshare" class="studio-button primary-button" target="_blank" rel="noopener noreferrer">Android 다운로드</a>
-                        <a href="https://apps.apple.com/app/id6748575432" class="studio-button secondary-button" target="_blank" rel="noopener noreferrer">iOS 다운로드</a>
-                    </div>
-                </aside>
-            </div>
-        </section>
-    </main>
-
-    <footer class="studio-footer">
-        <div class="container footer-grid">
-            <p>&copy; 2026 Dosusu. All rights reserved.</p>
-            <p>
-                <a href="/pushshare.html">PushShare</a> ·
-                <a href="/privacy-policy.html">개인정보처리방침</a> ·
-                <a href="/terms.html">이용약관</a>
-            </p>
-        </div>
-    </footer>
+    <h2 class="chunk">도움이 더 필요한가요?</h2>
+    <details class="answer"><summary>기기가 회색으로 보이나요?<svg class="ico down" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m6 9 6 6 6-6"/></svg></summary><p>푸시 등록 정보가 불완전합니다. 해당 기기에서 PushShare를 다시 실행하고, 계속 비활성 상태라면 다시 로그인해 주세요.</p></details><details class="answer"><summary>대상 앱 선택 / 필터<svg class="ico down" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m6 9 6 6 6-6"/></svg></summary><p>쉼표(,)로 구분된 필터링 문구를 입력하시면,
+해당 문구가 포함된 푸시만 전달됩니다.</p></details><details class="answer"><summary>무료로 얼마나 써볼 수 있나요?<svg class="ico down" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m6 9 6 6 6-6"/></svg></summary><p>처음 가입하면 3일 동안 무료로 사용해볼 수 있고, 무료 기간 이후에도 총 50건의 알림 전달을 무료로 이용할 수 있습니다. 광고 시청으로 추가 무료 건수를 받을 수도 있습니다. ※ 안정적인 서비스를 위해 푸시 발송은 하루(UTC 기준) 1,000회로 제한됩니다.</p></details><details class="answer"><summary>개인정보와 메시지함<svg class="ico down" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m6 9 6 6 6-6"/></svg></summary><p>PushShare는 사용자가 선택한 앱의 알림을 전달하고, 최근 전달 메시지를 앱 안에서 확인할 수 있도록 저장할 수 있습니다. 전달된 메시지는 기기별 최근 100개까지만 유지되도록 정리되며, 로그아웃이나 기기 삭제, 계정 삭제 시 관련 메시지도 함께 삭제됩니다.</p></details>
+    </section><section class="guide-links" id="guides"><h2>PushShare <span>/</span> 사용 가이드</h2><a href="/ko/pushshare.html#how-it-works"><svg class="ico book" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M2 5q5-2 10 1 5-3 10-1v14q-5-2-10 1-5-3-10-1ZM12 6v14"/></svg><span>안드로이드 알림을 다른 폰에서 받는 방법</span><svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a href="/ko/pushshare/android-notifications-on-iphone.html"><svg class="ico book" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M2 5q5-2 10 1 5-3 10-1v14q-5-2-10 1-5-3-10-1ZM12 6v14"/></svg><span lang="ko">안드로이드 알림을 아이폰에서 받는 방법</span><svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></section></div></div>
+    <dialog class="viewer" aria-labelledby="shot-name">
+      <div class="viewer-bar"><span id="shot-name" aria-live="polite"><bdi dir="ltr"></bdi> <span></span></span>
+        <button type="button" aria-label="닫기" autofocus>×</button></div>
+      <div class="viewer-body">
+        <button type="button" data-step="-1" aria-label="이전 화면"><svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+        <img alt="">
+        <button type="button" data-step="1" aria-label="다음 화면"><svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+      </div>
+    </dialog></main>
+<footer id="contact"><div class="wrap"><div class="foot"><a class="logo" data-home href="/ko/" dir="ltr"><img src="/media/studio.svg" width="40" height="40" alt="">dosusu</a>
+    <a dir="ltr" href="mailto:jj@dosusu.com">jj@dosusu.com <svg class="ico next" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m6 18 12-12M6 6h12v12"/></svg></a></div>
+    <div class="foot links"><span dir="ltr">© Dosusu</span><div><a href="/pushshare-reset-password.html?lang=ko">비밀번호 재설정</a><a href="/privacy-policy.html?lang=ko">개인정보처리방침</a><a href="/terms.html?lang=ko">이용약관</a></div></div></div></footer>
 </body>
 </html>

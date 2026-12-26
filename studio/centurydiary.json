@@ -1,0 +1,418 @@
+{
+  "de": {
+    "title": "CenturyDiary | Dein Fototagebuch im Lauf der Jahre",
+    "question": "Heute vor einem Jahr, wie ging es mir?",
+    "lead": "Eine Zeile reicht. Lies, was du an diesem Tag über die Jahre geschrieben hast. Fotos und Texte bleiben auf deinem Gerät, ganz ohne Anmeldung.",
+    "entries": [
+      "Erster Arbeitstag. Eine Station früher raus, zu Fuß weiter.",
+      "Mittagessen mit der neuen Kollegin. Wir gingen denselben Weg."
+    ],
+    "label": "Beispieleinträge",
+    "captions": [
+      "An diesem Tag",
+      "Monatskarten",
+      "Fototagebuch",
+      "Einträge"
+    ],
+    "features": "Zwei Wege, den Tag festzuhalten",
+    "sections": [
+      [
+        "Ein Monat voller Karten",
+        "Ergänze deinen kurzen Eintrag mit einem Foto und deiner Stimmung. Beim Durchblättern der Karten entdeckst du die kleinen Momente des Monats wieder."
+      ],
+      [
+        "Eine Seite mit Fotos und Worten",
+        "Wähle eines von sechs Papiermotiven. Verschiebe Fotos und Textfelder und passe ihre Größe an. Wähle deine Farben und das Design der App. In sechs Kategorien findest du je mindestens 20 illustrierte Emojis. Mit Wörtern oder Emojis findest du deine Seiten wieder."
+      ]
+    ],
+    "backup": "Dein Tagebuch über Jahre bewahren",
+    "advice": "Du kannst ohne Anmeldung offline schreiben und lesen. Deine Einträge und Fotos liegen auf deinem Gerät. Die App erstellt keine automatischen Sicherungen. Exportiere deine Daten vor einem Gerätewechsel oder dem Löschen der App in den Einstellungen als ZIP-Datei. Speichere sie außerhalb der App und importiere sie bei Bedarf über die Einstellungen.",
+    "settings": "Einstellungen",
+    "save": "Daten exportieren",
+    "restore": "Daten importieren"
+  },
+  "en": {
+    "title": "CenturyDiary | A 100-Year Diary for iPhone and Android",
+    "question": "A year ago today, how did I feel?",
+    "lead": "Like a 10-year diary, CenturyDiary groups your entries by month and day. Pick a date in On This Day to see your notes and photos, year by year.",
+    "entries": [
+      "First day at work. I got off one stop early, just to walk.",
+      "Took our new teammate to lunch. We walked that same street."
+    ],
+    "label": "Sample entries",
+    "captions": [
+      "On This Day",
+      "Monthly cards",
+      "Photo journal",
+      "Diary archive"
+    ],
+    "features": "Two ways to keep a day",
+    "sections": [
+      [
+        "A line a day, a month in cards",
+        "Start with the daily question. Add a photo and a mood if you like, then flip through the cards for the month. Tap any card to read the whole entry."
+      ],
+      [
+        "A page of photos and words",
+        "Choose from six paper designs, then move and resize your photos and text boxes. Pick your colors and app theme, or choose an illustrated emoji from six categories with at least 20 designs each. Find your canvas pages again by word or emoji."
+      ]
+    ],
+    "backup": "How to keep a lifetime diary",
+    "advice": "Write and read offline without signing in. Your entries and photos are saved on your device. The app doesn't back them up automatically. Before switching devices or deleting the app, use Export data in Settings and save the ZIP file outside the app. Use Import data to bring it back.",
+    "settings": "Settings",
+    "save": "Export data",
+    "restore": "Import data"
+  },
+  "es": {
+    "title": "CenturyDiary | Tu diario de fotos año tras año",
+    "question": "Tal día como hoy, ¿cómo me sentía?",
+    "lead": "Empieza con una frase. Lee lo que escribiste ese día en distintos años. Guarda tus fotos y textos en el dispositivo sin iniciar sesión.",
+    "entries": [
+      "Primer día de trabajo. Me bajé una parada antes para caminar.",
+      "Comida con la nueva compañera. Pasamos por esa misma calle."
+    ],
+    "label": "Ejemplos",
+    "captions": [
+      "Tal día como hoy",
+      "Tarjetas del mes",
+      "Diario de fotos",
+      "Archivo"
+    ],
+    "features": "Dos formas de guardar el día",
+    "sections": [
+      [
+        "Un mes de tarjetas",
+        "Añade tu estado de ánimo y una foto a una nota breve. Pasa las tarjetas para redescubrir los pequeños momentos del mes."
+      ],
+      [
+        "Una página con fotos y palabras",
+        "Elige uno de los seis diseños de papel. Mueve las fotos y los cuadros de texto y ajusta su tamaño y sus colores. Personaliza el tema de la aplicación y elige entre seis categorías de emojis ilustrados con al menos 20 diseños cada una. Busca tus páginas por palabras o emojis."
+      ]
+    ],
+    "backup": "Conserva tu diario durante años",
+    "advice": "Puedes leer y escribir sin conexión y sin iniciar sesión. Las entradas y las fotos se guardan en el dispositivo. La aplicación no crea copias de seguridad automáticas. Antes de cambiar de dispositivo o borrar la aplicación, exporta los datos desde Ajustes y guarda el archivo ZIP fuera de la aplicación. Desde Ajustes podrás volver a importarlo.",
+    "settings": "Ajustes",
+    "save": "Exportar datos",
+    "restore": "Importar datos"
+  },
+  "fr": {
+    "title": "CenturyDiary | Votre journal photo au fil des ans",
+    "question": "Il y a un an, comment allais-je ?",
+    "lead": "Une ligne suffit. Relisez les textes écrits à la même date au fil des ans. Photos et textes restent sur votre appareil, sans compte.",
+    "entries": [
+      "Premier jour au travail. Un arrêt plus tôt pour finir à pied.",
+      "Déjeuner avec la nouvelle collègue. On a repris cette rue."
+    ],
+    "label": "Exemples",
+    "captions": [
+      "À cette date",
+      "Cartes du mois",
+      "Journal photo",
+      "Archives"
+    ],
+    "features": "Deux façons de raconter sa journée",
+    "sections": [
+      [
+        "Un mois de cartes",
+        "Ajoutez votre humeur et une photo à une courte note. Feuilletez les cartes pour retrouver les petits moments du mois."
+      ],
+      [
+        "Une page de photos et de mots",
+        "Choisissez parmi six motifs de papier. Déplacez et redimensionnez les photos et les zones de texte, puis choisissez les couleurs et le thème de l’app. Six catégories proposent chacune au moins 20 émojis illustrés. Retrouvez vos pages à l’aide de mots ou d’émojis."
+      ]
+    ],
+    "backup": "Gardez votre journal au fil des ans",
+    "advice": "Vous pouvez lire et écrire hors ligne, sans vous connecter à un compte. Vos textes et vos photos restent sur votre appareil. L’app ne crée pas de sauvegarde automatique. Avant de changer d’appareil ou de supprimer l’app, exportez vos données dans les réglages et enregistrez le fichier ZIP en dehors de l’app. Vous pourrez le réimporter depuis les réglages.",
+    "settings": "Réglages",
+    "save": "Exporter les données",
+    "restore": "Importer les données"
+  },
+  "hi": {
+    "title": "CenturyDiary | हर साल इसी दिन की फ़ोटो डायरी",
+    "question": "एक साल पहले आज, मुझे कैसा लगा था?",
+    "lead": "एक पंक्ति से शुरू करें। हर साल इसी तारीख को लिखी बातें फिर पढ़ें। बिना लॉग इन किए तस्वीरें और शब्द अपने डिवाइस पर रखें।",
+    "entries": [
+      "नौकरी का पहला दिन। पैदल चलने के लिए एक स्टॉप पहले उतरा।",
+      "नए साथी के साथ दोपहर का खाना खाया। फिर उसी राह से गुज़रे।"
+    ],
+    "label": "उदाहरण",
+    "captions": [
+      "आज के दिन",
+      "महीने के कार्ड",
+      "फ़ोटो डायरी",
+      "डायरी संग्रह"
+    ],
+    "features": "आज को लिखने के दो तरीके",
+    "sections": [
+      [
+        "कार्ड में पूरा महीना",
+        "छोटी सी बात के साथ अपना मूड और एक तस्वीर जोड़ें। कार्ड पलटकर महीने के छोटे-छोटे पलों को फिर से देखें।"
+      ],
+      [
+        "तस्वीरों और शब्दों का पन्ना",
+        "कागज़ के छह डिज़ाइनों में से एक चुनें। तस्वीरों और टेक्स्ट बॉक्स को खिसकाएँ, उनका आकार बदलें और रंग व ऐप की थीम चुनें। चित्रों वाले इमोजी की छह श्रेणियाँ हैं, हर श्रेणी में कम से कम 20 विकल्प हैं। शब्द या इमोजी से अपने पन्ने फिर खोजें।"
+      ]
+    ],
+    "backup": "डायरी सालों तक सँभालें",
+    "advice": "बिना लॉग इन किए ऑफ़लाइन लिखें और पढ़ें। डायरी और तस्वीरें आपके डिवाइस पर सेव होती हैं। ऐप अपने आप बैकअप नहीं बनाता। डिवाइस बदलने या ऐप हटाने से पहले सेटिंग्स से डेटा एक्सपोर्ट करें और ZIP फ़ाइल को ऐप से बाहर रखें। इसे सेटिंग्स से फिर इम्पोर्ट कर सकते हैं।",
+    "settings": "सेटिंग्स",
+    "save": "डेटा निर्यात",
+    "restore": "डेटा आयात"
+  },
+  "id": {
+    "title": "CenturyDiary | Diari foto dari tahun ke tahun",
+    "question": "Setahun lalu, apa yang kurasakan?",
+    "lead": "Mulai dari satu kalimat. Baca kembali catatan pada tanggal yang sama dari tahun ke tahun. Simpan foto dan tulisan di perangkat tanpa masuk ke akun.",
+    "entries": [
+      "Hari pertama kerja. Turun satu halte lebih awal untuk jalan kaki.",
+      "Makan siang dengan rekan baru. Kami melewati jalan yang sama."
+    ],
+    "label": "Contoh catatan",
+    "captions": [
+      "Pada hari ini",
+      "Kartu bulanan",
+      "Diari foto",
+      "Arsip diari"
+    ],
+    "features": "Dua cara mencatat harimu",
+    "sections": [
+      [
+        "Sebulan dalam kartu",
+        "Tambahkan suasana hati dan foto ke catatan singkat. Buka kembali kartu bulanan untuk mengenang hal-hal kecil selama sebulan."
+      ],
+      [
+        "Halaman berisi foto dan kata",
+        "Pilih salah satu dari enam desain kertas. Geser foto dan kotak teks, atur ukurannya, lalu pilih warna dan tema aplikasi. Ada enam kategori emoji bergambar dengan sedikitnya 20 pilihan per kategori. Temukan halamanmu dengan kata atau emoji."
+      ]
+    ],
+    "backup": "Simpan diarimu bertahun-tahun",
+    "advice": "Kamu bisa membaca dan menulis tanpa internet dan tanpa masuk ke akun. Catatan dan foto tersimpan di perangkatmu. Aplikasi tidak mencadangkan data secara otomatis. Sebelum mengganti perangkat atau menghapus aplikasi, ekspor data lewat Pengaturan dan simpan berkas ZIP di luar aplikasi. Kamu bisa mengimpornya kembali lewat Pengaturan.",
+    "settings": "Pengaturan",
+    "save": "Ekspor data",
+    "restore": "Impor data"
+  },
+  "ja": {
+    "title": "CenturyDiary | 同じ日の記録を年ごとに読み返す100年日記",
+    "question": "去年の今日、 何を思ってた？",
+    "lead": "ひとことから始めてみませんか。毎年同じ日に書いた日記をまとめて読めます。ログインなしで写真と文章を端末に保存できます。",
+    "entries": [
+      "初出勤。ひと駅手前で降りて歩いた。",
+      "新しい同僚とランチの後、あの道を一緒に歩いた。"
+    ],
+    "label": "日記の例",
+    "captions": [
+      "100年の今日",
+      "月ごとのカード",
+      "写真日記",
+      "日記一覧"
+    ],
+    "features": "今日を残す二つの方法",
+    "sections": [
+      [
+        "一日のひとことを月ごとのカードに",
+        "短い日記に気分や写真を添えて。月ごとのカードをめくると、見過ごしていた小さな出来事に気づけます。"
+      ],
+      [
+        "写真と言葉で飾る一ページ",
+        "雰囲気の違う6種類の背景に、写真やテキストボックスを自由に配置。大きさや色を調整し、アプリのテーマも選べます。イラスト絵文字は6つのカテゴリーに各20種類以上。作ったページは言葉や絵文字で検索できます。"
+      ]
+    ],
+    "backup": "日記を長く残すために",
+    "advice": "ログインせずにオフラインで読み書きできます。日記と写真は端末に保存され、アプリによる自動バックアップはありません。機種変更やアプリの削除前に、設定からデータをZIPファイルに書き出し、アプリの外に保管してください。設定から読み込めます。",
+    "settings": "設定",
+    "save": "データを書き出す",
+    "restore": "データを読み込む"
+  },
+  "ko": {
+    "title": "100년 다이어리 앱 | 해마다 같은 날의 일기를 읽는 CenturyDiary",
+    "question": "작년 오늘, 나는 어땠을까?",
+    "lead": "‘100년의 오늘’에서 날짜를 골라 보세요. 10년 다이어리를 펼치듯 해마다 그날 쓴 일기와 사진을 한자리에서 볼 수 있어요. 로그인 없이 오늘 한 줄부터 시작해 보세요.",
+    "entries": [
+      "처음 출근하는 길. 괜히 한 정거장 먼저 내렸다.",
+      "새로 온 동료와 점심을 먹고 그 길을 같이 걸었다."
+    ],
+    "label": "일기 예시",
+    "captions": [
+      "100년의 오늘",
+      "이달의 일기",
+      "감성 일기",
+      "기억보관함"
+    ],
+    "features": "오늘을 남기는 두 가지 방법",
+    "sections": [
+      [
+        "짧은 일기와 월별 카드",
+        "오늘의 질문을 보고 떠오르는 장면을 한 줄로 남겨 보세요. 사진과 기분을 곁들여도 좋아요. 이달의 카드를 한 장씩 넘기다 마음에 드는 날을 누르면 일기 전체를 읽을 수 있어요."
+      ],
+      [
+        "사진과 글로 꾸미는 감성 일기",
+        "여섯 가지 분위기의 속지 중 하나를 골라 사진과 글을 놓아 보세요. 이미지 이모지는 여섯 가지 주제별로 20개 이상씩 준비했어요. 글상자의 크기와 색을 바꾸고 앱 테마까지 취향에 맞게 고를 수 있어요. 다시 보고 싶은 감성 일기는 글이나 이모지로 찾아보세요."
+      ]
+    ],
+    "backup": "평생 다이어리로 간직하려면",
+    "advice": "로그인 없이 오프라인에서 쓰고 읽을 수 있어요. 일기와 사진은 기기에 저장되며 앱에서 자동으로 백업하지 않아요. 기기를 바꾸거나 앱을 삭제하기 전에 설정에서 데이터를 ZIP 파일로 내보내 앱 밖에 따로 보관해 주세요. 설정에서 해당 파일을 다시 가져올 수 있어요.",
+    "settings": "설정",
+    "save": "데이터 내보내기",
+    "restore": "데이터 가져오기"
+  },
+  "pt": {
+    "title": "CenturyDiary | Seu diário de fotos ano após ano",
+    "question": "Há um ano, como eu me sentia?",
+    "lead": "Comece com uma frase. Releia o que escreveu na mesma data em anos diferentes. Guarde fotos e textos no dispositivo, sem fazer login.",
+    "entries": [
+      "Primeiro dia no trabalho. Desci um ponto antes para caminhar.",
+      "Almoço com a nova colega. Passamos pela mesma rua."
+    ],
+    "label": "Exemplos",
+    "captions": [
+      "Neste dia",
+      "Cartões do mês",
+      "Diário de fotos",
+      "Arquivo"
+    ],
+    "features": "Dois jeitos de registrar o dia",
+    "sections": [
+      [
+        "Um mês em cartões",
+        "Acrescente seu humor e uma foto a uma nota curta. Folheie os cartões para redescobrir os pequenos momentos do mês."
+      ],
+      [
+        "Uma página de fotos e palavras",
+        "Escolha entre seis papéis de estilos diferentes. Mova as fotos e as caixas de texto, ajuste o tamanho, combine as cores e mude o tema do app. Há seis categorias com pelo menos 20 emojis ilustrados em cada uma. Encontre suas páginas por palavras ou emojis."
+      ]
+    ],
+    "backup": "Guarde seu diário por muitos anos",
+    "advice": "Leia e escreva offline, sem fazer login. Os textos e as fotos ficam no seu dispositivo. O app não faz backup automático. Antes de trocar de aparelho ou excluir o app, exporte os dados nas configurações e salve o arquivo ZIP fora do app. Para importar o arquivo, volte às configurações.",
+    "settings": "Configurações",
+    "save": "Exportar dados",
+    "restore": "Importar dados"
+  },
+  "th": {
+    "title": "CenturyDiary | ไดอารี่ภาพในวันเดียวกันของแต่ละปี",
+    "question": "วันนี้เมื่อปีก่อน ฉันรู้สึกอย่างไร",
+    "lead": "เริ่มจากบรรทัดเดียว ย้อนอ่านสิ่งที่เขียนในวันเดียวกันของแต่ละปี เก็บภาพและข้อความไว้ในเครื่องโดยไม่ต้องเข้าสู่ระบบ",
+    "entries": [
+      "ทำงานวันแรก ลงรถก่อนหนึ่งป้ายเพื่อเดินเล่น",
+      "กินข้าวกับเพื่อนร่วมงานคนใหม่ เราเดินผ่านถนนเส้นเดิม"
+    ],
+    "label": "ตัวอย่างบันทึก",
+    "captions": [
+      "วันนี้ในแต่ละปี",
+      "การ์ดรายเดือน",
+      "ไดอารี่ภาพ",
+      "คลังบันทึก"
+    ],
+    "features": "สองวิธีบันทึกวันนี้",
+    "sections": [
+      [
+        "หนึ่งเดือนในการ์ด",
+        "เพิ่มอารมณ์และรูปภาพลงในบันทึกสั้น ๆ เปิดดูการ์ดย้อนหลังเพื่อพบช่วงเวลาเล็ก ๆ ของเดือนนั้นอีกครั้ง"
+      ],
+      [
+        "หน้าบันทึกที่มีภาพและคำ",
+        "เลือกกระดาษจาก 6 แบบ ย้ายและปรับขนาดรูปกับกล่องข้อความ เลือกสีและธีมแอปที่ชอบ มีอีโมจิภาพวาด 6 หมวด หมวดละอย่างน้อย 20 แบบ ค้นหาหน้าที่เคยตกแต่งด้วยคำหรืออีโมจิ"
+      ]
+    ],
+    "backup": "เก็บไดอารี่ไว้หลายปี",
+    "advice": "อ่านและเขียนแบบออฟไลน์ได้โดยไม่ต้องเข้าสู่ระบบ บันทึกและรูปภาพอยู่ในอุปกรณ์ แอปไม่ได้สำรองข้อมูลให้อัตโนมัติ ก่อนเปลี่ยนเครื่องหรือลบแอป ให้ไปที่การตั้งค่าเพื่อส่งออกข้อมูลและเก็บไฟล์ ZIP ไว้นอกแอป คุณนำไฟล์กลับเข้ามาได้จากการตั้งค่า",
+    "settings": "การตั้งค่า",
+    "save": "ส่งออกข้อมูล",
+    "restore": "นำเข้าข้อมูล"
+  },
+  "vi": {
+    "title": "CenturyDiary | Nhật ký ảnh cùng ngày qua từng năm",
+    "question": "Ngày này năm ngoái, mình thấy thế nào?",
+    "lead": "Bắt đầu từ một dòng. Đọc lại những gì bạn viết vào cùng ngày qua từng năm. Lưu ảnh và bài viết trên thiết bị mà không cần đăng nhập.",
+    "entries": [
+      "Ngày đầu đi làm. Xuống sớm một trạm để đi bộ.",
+      "Ăn trưa với đồng nghiệp mới rồi cùng đi trên con phố ấy."
+    ],
+    "label": "Ví dụ",
+    "captions": [
+      "Ngày này",
+      "Thẻ theo tháng",
+      "Nhật ký ảnh",
+      "Kho nhật ký"
+    ],
+    "features": "Hai cách ghi lại hôm nay",
+    "sections": [
+      [
+        "Một tháng qua những tấm thẻ",
+        "Thêm tâm trạng và ảnh vào một ghi chú ngắn. Lật các thẻ để tìm lại những khoảnh khắc nhỏ trong tháng."
+      ],
+      [
+        "Một trang đầy ảnh và lời",
+        "Chọn một trong sáu mẫu giấy. Di chuyển ảnh và hộp văn bản, điều chỉnh kích thước rồi chọn màu sắc và giao diện ứng dụng. Có sáu nhóm biểu tượng cảm xúc minh họa, mỗi nhóm ít nhất 20 mẫu. Tìm lại trang đã trang trí bằng từ khóa hoặc biểu tượng cảm xúc."
+      ]
+    ],
+    "backup": "Giữ nhật ký qua nhiều năm",
+    "advice": "Bạn có thể đọc và viết ngoại tuyến mà không cần đăng nhập. Nhật ký và ảnh được lưu trên thiết bị. Ứng dụng không tự động sao lưu. Trước khi đổi thiết bị hoặc xóa ứng dụng, hãy xuất dữ liệu trong phần Cài đặt và lưu tệp ZIP bên ngoài ứng dụng. Bạn có thể nhập lại tệp trong phần Cài đặt.",
+    "settings": "Cài đặt",
+    "save": "Xuất dữ liệu",
+    "restore": "Nhập dữ liệu"
+  },
+  "zh-CN": {
+    "title": "CenturyDiary | 在百年日记里重读每一年的今天",
+    "question": "去年的今天， 我在想什么？",
+    "lead": "从一句话开始，把每年同一天写下的日记放在一起读。不用登录，照片和文字都保存在设备上。",
+    "entries": [
+      "上班第一天。提前一站下车，想走走。",
+      "请新同事吃了午饭。我们一起走过那条路。"
+    ],
+    "label": "日记示例",
+    "captions": [
+      "100 年的今天",
+      "每月卡片",
+      "照片日记",
+      "日记集"
+    ],
+    "features": "两种方式记录今天",
+    "sections": [
+      [
+        "每天一句，按月翻看",
+        "写一句话，配上心情和照片。翻看每月的日记卡片，找回差点忘了的小事。"
+      ],
+      [
+        "用照片和文字布置一页",
+        "从 6 款风格不同的信纸中选一款，移动照片和文本框，调整大小，搭配文字颜色和底色。你还可以切换应用主题，从 6 类插画表情中挑选喜欢的图案，每类至少 20 款。用文字或表情符号就能找回这一页。"
+      ]
+    ],
+    "backup": "让日记陪你更久",
+    "advice": "无需登录，离线也能读写。日记和照片保存在设备上，应用不会自动备份。换设备或删除应用前，请在设置中手动导出 ZIP 文件，另存到应用之外。需要时可以在设置中重新导入。",
+    "settings": "设置",
+    "save": "导出数据",
+    "restore": "导入数据"
+  },
+  "zh-TW": {
+    "title": "CenturyDiary | 在百年日記裡重讀每一年的今天",
+    "question": "去年的今天， 我在想什麼？",
+    "lead": "從一句話開始，一次讀到每年同一天寫下的日記。不用登入，照片和文字都儲存在裝置上。",
+    "entries": [
+      "上班第一天。提早一站下車，想走走。",
+      "請新同事吃了午餐。我們一起走過那條路。"
+    ],
+    "label": "日記範例",
+    "captions": [
+      "100 年的今天",
+      "每月卡片",
+      "照片日記",
+      "日記收藏"
+    ],
+    "features": "兩種方式記下今天",
+    "sections": [
+      [
+        "每天一句，按月翻閱",
+        "寫一句話，配上心情和照片。翻閱每個月的日記卡片，找回差點忘了的小事。"
+      ],
+      [
+        "用照片和文字布置一頁",
+        "選一張喜歡的信紙，6 種風格任你挑選。移動照片和文字方塊、調整大小，搭配字色與底色。還能更換 App 主題，從 6 類插畫表情中挑選喜歡的圖案，每類至少 20 款。用文字或表情符號就能找回這一頁。"
+      ]
+    ],
+    "backup": "讓日記陪你更久",
+    "advice": "不用登入，離線也能讀寫。日記和照片儲存在裝置上，App 不會自動備份。換機或刪除 App 前，請在設定中手動匯出 ZIP 檔，另存到 App 以外的位置。需要時可從設定重新匯入。",
+    "settings": "設定",
+    "save": "匯出資料",
+    "restore": "匯入資料"
+  }
+}

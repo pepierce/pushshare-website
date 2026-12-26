@@ -1,0 +1,186 @@
+{
+  "ko": {
+    "title": "안드로이드 알림을 다른 폰에서 받는 방법",
+    "install": "두 기기에 PushShare를 설치하고 같은 계정으로 로그인하세요. 알림을 보내는 쪽은 Android입니다. iPhone은 받기만 할 수 있어요.",
+    "permission": "Android에서 알림 접근을 허용하고, 받을 폰에서는 PushShare 알림을 켜세요.",
+    "select": "보낼 앱 하나를 고른 뒤, 기기 목록에서 받을 폰도 따로 체크하세요. 처음에는 필터를 비워 두세요.",
+    "test": "선택한 앱에서 새 알림을 받아 보세요. 도착하지 않으면 두 폰의 인터넷 연결, Android의 배터리 제한, 구독 또는 남은 무료 건수를 확인하세요.",
+    "grey": "기기가 회색으로 보이나요?"
+  },
+  "en": {
+    "title": "How to forward Android notifications to another phone",
+    "install": "Install PushShare on both phones and sign in with the same account. Android sends alerts. An iPhone can only receive them.",
+    "permission": "Allow notification access on Android. Enable notifications for PushShare on the receiving phone.",
+    "select": "Pick one source app, then separately check the receiving phone in the device list. Leave the filter empty at first.",
+    "test": "Trigger a new notification in the selected app. If nothing arrives, check both connections, Android battery restrictions and your subscription or free sends.",
+    "grey": "Is a device greyed out?"
+  },
+  "ja": {
+    "title": "Androidの通知を別のスマホに転送するには",
+    "install": "両方の端末にPushShareを入れ、同じアカウントでログインします。送信はAndroidから。iPhoneは受信専用です。",
+    "permission": "Androidで通知へのアクセスを許可し、受信側でPushShareの通知をオンにします。",
+    "select": "転送元のアプリを1つ選び、別途、端末一覧で受信するスマホにチェックを入れます。最初はフィルターを空にしてください。",
+    "test": "選んだアプリで新しい通知を受けてみましょう。届かない場合は両端末の通信状況、Androidのバッテリー制限、契約状況または無料送信の残り回数を確認してください。",
+    "grey": "端末がグレーで選べないときは？"
+  },
+  "zh-CN": {
+    "title": "如何把安卓通知转发到另一部手机",
+    "install": "两部手机都安装 PushShare 并登录同一账号。安卓手机负责发送，iPhone 只能接收。",
+    "permission": "在安卓手机上允许读取通知，在接收端开启 PushShare 通知。",
+    "select": "先选一个要转发通知的应用，再到设备列表里勾选接收手机。第一次测试请留空过滤条件。",
+    "test": "让所选应用收到一条新通知。如果没有转发，请检查两部手机的网络、安卓省电限制、订阅或剩余免费次数。",
+    "grey": "设备显示为灰色？"
+  },
+  "zh-TW": {
+    "title": "如何將 Android 通知轉傳到另一支手機",
+    "install": "兩支手機都安裝 PushShare，並登入同一個帳號。由 Android 手機傳送，iPhone 只能接收。",
+    "permission": "在 Android 允許存取通知，並在接收端開啟 PushShare 通知。",
+    "select": "先選一個要轉傳通知的 App，再到裝置清單勾選接收的手機。第一次測試先不要設定篩選條件。",
+    "test": "讓選取的 App 收到一則新通知。若沒有轉傳，請檢查兩支手機的網路、Android 省電限制、訂閱狀態或剩餘免費次數。",
+    "grey": "裝置呈現灰色嗎？"
+  },
+  "es": {
+    "title": "Cómo reenviar notificaciones de Android a otro móvil",
+    "install": "Instala PushShare en los dos móviles e inicia sesión con la misma cuenta. Android envía los avisos. El iPhone solo los recibe.",
+    "permission": "Permite el acceso a las notificaciones en Android y activa las de PushShare en el móvil receptor.",
+    "select": "Elige una app de origen y, por separado, marca el móvil receptor en la lista de dispositivos. Deja el filtro vacío al principio.",
+    "test": "Prueba con una notificación nueva. Si no llega, revisa la conexión de ambos móviles, el ahorro de batería en Android y tu suscripción o los envíos gratis disponibles.",
+    "grey": "¿El dispositivo aparece en gris?"
+  },
+  "fr": {
+    "title": "Transférer des notifications Android vers un autre téléphone",
+    "install": "Installez PushShare sur les deux appareils avec le même compte. Android envoie les alertes. L’iPhone peut uniquement les recevoir.",
+    "permission": "Autorisez l’accès aux notifications sur Android et activez les notifications de PushShare sur le téléphone de destination.",
+    "select": "Choisissez une appli source, puis cochez aussi le téléphone de destination dans la liste des appareils. Pour commencer, laissez le filtre vide.",
+    "test": "Déclenchez une nouvelle alerte. Si elle n’arrive pas, vérifiez les deux connexions, les restrictions de batterie sur Android et votre abonnement ou votre solde d’envois gratuits.",
+    "grey": "Un appareil apparaît en grisé ?"
+  },
+  "de": {
+    "title": "Android-Benachrichtigungen an ein anderes Handy weiterleiten",
+    "install": "Installiere PushShare auf beiden Geräten und melde dich mit demselben Konto an. Android sendet die Meldungen, ein iPhone kann sie nur empfangen.",
+    "permission": "Erlaube auf Android den Benachrichtigungszugriff und aktiviere auf dem Zielgerät die Mitteilungen für PushShare.",
+    "select": "Wähle eine Quell-App und markiere anschließend in der Geräteliste das Zielgerät. Lass den Filter zunächst leer.",
+    "test": "Löse eine neue Meldung aus. Kommt sie nicht an, prüfe beide Internetverbindungen, den Android-Energiesparmodus und dein Abo oder deine verbleibenden Gratisnachrichten.",
+    "grey": "Ist ein Gerät ausgegraut?"
+  },
+  "pt": {
+    "title": "Como encaminhar notificações do Android para outro celular",
+    "install": "Instale o PushShare nos dois aparelhos e entre com a mesma conta. O Android envia as notificações. O iPhone só recebe.",
+    "permission": "Permita o acesso às notificações no Android e ative as notificações do PushShare no celular de destino.",
+    "select": "Selecione um app de origem e depois marque também o celular de destino na lista de dispositivos. Deixe o filtro em branco no primeiro teste.",
+    "test": "Gere uma nova notificação. Se ela não chegar, verifique a conexão dos dois aparelhos, a economia de bateria no Android e a assinatura ou o saldo de envios grátis.",
+    "grey": "O dispositivo aparece em cinza?"
+  },
+  "it": {
+    "title": "Come inoltrare le notifiche Android a un altro telefono",
+    "install": "Installa PushShare sui due telefoni e accedi con lo stesso account. Android invia le notifiche. L’iPhone può solo riceverle.",
+    "permission": "Consenti l’accesso alle notifiche su Android e attiva le notifiche di PushShare sul telefono di destinazione.",
+    "select": "Scegli un’app di origine, poi seleziona anche il telefono di destinazione nell’elenco dei dispositivi. Per iniziare lascia vuoto il filtro.",
+    "test": "Genera una nuova notifica. Se non arriva, controlla entrambe le connessioni, il risparmio energetico di Android e l’abbonamento o gli invii gratuiti rimasti.",
+    "grey": "Il dispositivo è in grigio?"
+  },
+  "ru": {
+    "title": "Как пересылать уведомления с Android на другой телефон",
+    "install": "Установите PushShare на оба телефона и войдите в один аккаунт. Уведомления отправляет Android. iPhone может только принимать их.",
+    "permission": "Разрешите доступ к уведомлениям на Android и включите уведомления PushShare на втором телефоне.",
+    "select": "Выберите приложение, а затем отдельно отметьте получателя в списке устройств. Для первой проверки оставьте фильтр пустым.",
+    "test": "Получите новое уведомление в выбранном приложении. Если оно не пришло на второй телефон, проверьте подключение обоих устройств, энергосбережение на Android и подписку или остаток бесплатных отправок.",
+    "grey": "Устройство выделено серым?"
+  },
+  "tr": {
+    "title": "Android bildirimleri başka bir telefona nasıl iletilir?",
+    "install": "PushShare’i iki telefona da yükleyip aynı hesapla giriş yapın. Bildirimleri Android gönderir. iPhone yalnızca alabilir.",
+    "permission": "Android’de bildirim erişimine izin verin. Alıcı telefonda PushShare bildirimlerini açın.",
+    "select": "Bir kaynak uygulama seçin, ardından cihaz listesinde alıcı telefonu da işaretleyin. İlk denemede filtreyi boş bırakın.",
+    "test": "Seçtiğiniz uygulamada yeni bir bildirim oluşturun. Ulaşmazsa iki cihazın bağlantısını, Android pil kısıtlamalarını ve aboneliğinizi veya ücretsiz gönderim hakkınızı kontrol edin.",
+    "grey": "Cihaz gri mi görünüyor?"
+  },
+  "vi": {
+    "title": "Cách chuyển thông báo Android sang điện thoại khác",
+    "install": "Cài PushShare trên cả hai máy rồi đăng nhập cùng một tài khoản. Máy Android gửi thông báo. iPhone chỉ có thể nhận.",
+    "permission": "Cho phép truy cập thông báo trên Android và bật thông báo của PushShare trên máy nhận.",
+    "select": "Chọn một ứng dụng nguồn, sau đó đánh dấu máy nhận trong danh sách thiết bị. Lần đầu hãy để trống bộ lọc.",
+    "test": "Thử nhận thông báo mới từ ứng dụng đã chọn. Nếu máy kia không nhận được, hãy kiểm tra mạng của cả hai máy, chế độ tiết kiệm pin trên Android và gói đăng ký hoặc số lượt gửi miễn phí còn lại.",
+    "grey": "Thiết bị bị mờ?"
+  },
+  "id": {
+    "title": "Cara meneruskan notifikasi Android ke ponsel lain",
+    "install": "Pasang PushShare di kedua ponsel dan masuk dengan akun yang sama. Android mengirim notifikasi. iPhone hanya bisa menerima.",
+    "permission": "Izinkan akses notifikasi di Android dan aktifkan notifikasi PushShare di ponsel penerima.",
+    "select": "Pilih satu aplikasi sumber, lalu centang juga ponsel penerima di daftar perangkat. Biarkan filter kosong saat pertama mencoba.",
+    "test": "Coba terima notifikasi baru dari aplikasi itu. Jika tidak diteruskan, cek koneksi kedua ponsel, pembatasan baterai Android, serta langganan atau sisa kiriman gratis.",
+    "grey": "Perangkat berwarna abu-abu?"
+  },
+  "ms": {
+    "title": "Cara memajukan pemberitahuan Android ke telefon lain",
+    "install": "Pasang PushShare pada kedua-dua telefon dan log masuk dengan akaun yang sama. Android menghantar pemberitahuan. iPhone hanya boleh menerimanya.",
+    "permission": "Benarkan akses pemberitahuan pada Android dan hidupkan pemberitahuan PushShare pada telefon penerima.",
+    "select": "Pilih satu aplikasi sumber, kemudian tandakan juga telefon penerima dalam senarai peranti. Biarkan penapis kosong untuk ujian pertama.",
+    "test": "Cuba terima pemberitahuan baharu. Jika tidak sampai, semak sambungan kedua-dua telefon, sekatan bateri Android dan langganan atau baki penghantaran percuma anda.",
+    "grey": "Peranti berwarna kelabu?"
+  },
+  "pl": {
+    "title": "Jak przekazywać powiadomienia z Androida na inny telefon",
+    "install": "Zainstaluj PushShare na obu telefonach i zaloguj się na to samo konto. Android wysyła powiadomienia, iPhone może je tylko odbierać.",
+    "permission": "Zezwól na dostęp do powiadomień na Androidzie i włącz powiadomienia PushShare na drugim telefonie.",
+    "select": "Wybierz jedną aplikację źródłową, a następnie zaznacz telefon odbiorcy na liście urządzeń. Na początek zostaw filtr pusty.",
+    "test": "Wywołaj nowe powiadomienie. Jeśli nie dotrze, sprawdź połączenia obu telefonów, ograniczenia baterii w Androidzie oraz subskrypcję lub liczbę darmowych wysyłek.",
+    "grey": "Urządzenie jest wyszarzone?"
+  },
+  "nl": {
+    "title": "Android-meldingen doorsturen naar een andere telefoon",
+    "install": "Installeer PushShare op beide telefoons en log in met hetzelfde account. Android verstuurt de meldingen. Een iPhone kan ze alleen ontvangen.",
+    "permission": "Geef Android toegang tot meldingen en schakel PushShare-meldingen in op de ontvangende telefoon.",
+    "select": "Kies één bronapp en vink daarna ook de ontvangende telefoon aan in de lijst met apparaten. Laat het filter eerst leeg.",
+    "test": "Laat de gekozen app een nieuwe melding geven. Komt die niet aan? Controleer beide verbindingen, de batterijbeperkingen op Android en je abonnement of resterende gratis berichten.",
+    "grey": "Is een apparaat grijs?"
+  },
+  "th": {
+    "title": "วิธีส่งต่อการแจ้งเตือนจาก Android ไปยังอีกเครื่อง",
+    "install": "ติดตั้ง PushShare ทั้งสองเครื่องแล้วลงชื่อเข้าใช้ด้วยบัญชีเดียวกัน ใช้ Android เป็นเครื่องส่ง ส่วน iPhone รับได้อย่างเดียว",
+    "permission": "อนุญาตให้เข้าถึงการแจ้งเตือนบน Android และเปิดการแจ้งเตือนของ PushShare ที่เครื่องรับ",
+    "select": "เลือกแอปต้นทางหนึ่งแอป แล้วเลือกเครื่องรับในรายการอุปกรณ์ด้วย ครั้งแรกให้เว้นตัวกรองว่างไว้",
+    "test": "ลองให้แอปนั้นได้รับการแจ้งเตือนใหม่ หากไม่ถึงอีกเครื่อง ให้ตรวจสอบอินเทอร์เน็ตทั้งสองเครื่อง ข้อจำกัดแบตเตอรี่ของ Android และสมาชิกหรือจำนวนครั้งที่ส่งฟรีได้",
+    "grey": "อุปกรณ์เป็นสีเทาหรือไม่"
+  },
+  "hi": {
+    "title": "Android की सूचनाएँ दूसरे फ़ोन पर कैसे भेजें",
+    "install": "दोनों फ़ोन पर PushShare इंस्टॉल करें और एक ही खाते से साइन इन करें। सूचनाएँ Android से भेजी जाती हैं। iPhone केवल उन्हें पा सकता है।",
+    "permission": "Android पर सूचनाओं का ऐक्सेस दें और दूसरे फ़ोन पर PushShare की सूचनाएँ चालू करें।",
+    "select": "पहले एक ऐप चुनें। फिर डिवाइस की सूची में वह फ़ोन भी चुनें जिस पर सूचनाएँ चाहिए। पहली बार फ़िल्टर खाली रखें।",
+    "test": "चुने हुए ऐप में नई सूचना पाकर देखें। अगर वह दूसरे फ़ोन पर न पहुँचे तो दोनों फ़ोन का इंटरनेट, Android की बैटरी पाबंदियाँ और सदस्यता या बची हुई मुफ़्त संख्या जाँचें।",
+    "grey": "डिवाइस धूसर दिख रहा है?"
+  },
+  "ar": {
+    "title": "كيف تحوّل إشعارات Android إلى هاتف آخر؟",
+    "install": "ثبّت PushShare على الهاتفين وسجّل الدخول بالحساب نفسه. يرسل هاتف Android الإشعارات، أما iPhone فيستقبلها فقط.",
+    "permission": "اسمح بالوصول إلى الإشعارات على Android وفعّل إشعارات PushShare على الهاتف المستقبِل.",
+    "select": "اختر تطبيقًا واحدًا للإرسال، ثم حدّد الهاتف المستقبِل أيضًا في قائمة الأجهزة. اترك حقل التصفية فارغًا في البداية.",
+    "test": "جرّب إشعارًا جديدًا من التطبيق. إذا لم يصل، فتحقّق من اتصال الهاتفين بالإنترنت وقيود البطارية على Android ومن اشتراكك أو رصيد الإرسال المجاني.",
+    "grey": "هل يظهر الجهاز باللون الرمادي؟"
+  },
+  "fa": {
+    "title": "چطور اعلان‌های اندروید را به گوشی دیگری بفرستیم؟",
+    "install": "روی هر دو گوشی PushShare را نصب کنید و با یک حساب وارد شوید. اندروید اعلان‌ها را می‌فرستد و آیفون فقط دریافت می‌کند.",
+    "permission": "در اندروید اجازهٔ دسترسی به اعلان‌ها را بدهید و در گوشی گیرنده اعلان‌های PushShare را روشن کنید.",
+    "select": "یک برنامهٔ مبدأ انتخاب کنید و سپس در فهرست دستگاه‌ها گوشی گیرنده را هم علامت بزنید. بار اول فیلتر را خالی بگذارید.",
+    "test": "یک اعلان تازه را امتحان کنید. اگر نرسید، اینترنت هر دو گوشی، محدودیت باتری اندروید و اشتراک یا تعداد ارسال‌های رایگان باقی‌مانده را بررسی کنید.",
+    "grey": "دستگاه خاکستری است؟"
+  },
+  "bn": {
+    "title": "Android-এর নোটিফিকেশন অন্য ফোনে কীভাবে পাঠাবেন",
+    "install": "দুই ফোনে PushShare ইনস্টল করে একই অ্যাকাউন্টে লগ ইন করুন। Android থেকে নোটিফিকেশন পাঠানো হয়। iPhone শুধু গ্রহণ করতে পারে।",
+    "permission": "Android-এ নোটিফিকেশন পড়ার অনুমতি দিন এবং অন্য ফোনে PushShare-এর নোটিফিকেশন চালু করুন।",
+    "select": "একটি অ্যাপ বেছে নিন। তারপর ডিভাইস তালিকায় যে ফোনে পাঠাবেন সেটিও চিহ্নিত করুন। প্রথমবার ফিল্টার ফাঁকা রাখুন।",
+    "test": "নির্বাচিত অ্যাপে নতুন নোটিফিকেশন পেয়ে দেখুন। অন্য ফোনে না এলে দুই ফোনের ইন্টারনেট, Android-এর ব্যাটারি বিধিনিষেধ এবং সাবস্ক্রিপশন বা বাকি বিনামূল্যে পাঠানোর সংখ্যা দেখুন।",
+    "grey": "ডিভাইস ধূসর দেখাচ্ছে?"
+  },
+  "ur": {
+    "title": "Android کی اطلاعات دوسرے فون پر کیسے بھیجیں؟",
+    "install": "دونوں فون پر PushShare انسٹال کریں اور ایک ہی اکاؤنٹ سے سائن ان کریں۔ اطلاعات Android سے بھیجی جاتی ہیں۔ iPhone صرف وصول کر سکتا ہے۔",
+    "permission": "Android پر اطلاعات تک رسائی کی اجازت دیں اور وصول کرنے والے فون پر PushShare کی اطلاعات آن کریں۔",
+    "select": "ایک ایپ منتخب کریں، پھر آلات کی فہرست میں وصول کرنے والے فون پر بھی نشان لگائیں۔ پہلی بار فلٹر خالی رکھیں۔",
+    "test": "منتخب ایپ میں ایک نئی اطلاع وصول کر کے دیکھیں۔ اگر دوسرے فون پر نہ پہنچے تو دونوں کا انٹرنیٹ، Android کی بیٹری کی پابندیاں اور اپنی رکنیت یا باقی مفت پیغامات کی تعداد دیکھیں۔",
+    "grey": "کیا آلہ سرمئی نظر آتا ہے؟"
+  }
+}
