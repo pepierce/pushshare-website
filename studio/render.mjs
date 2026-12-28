@@ -63,7 +63,7 @@ function gallery(images) {
     ),
   )}</div>`;
 }
-export function render({page, l, auto, data: d, apps, origin, path, url, supported}) {
+export function render({page, l, entry, data: d, apps, origin, path, url, supported}) {
   const guide = page === 'iphone' || page === 'apple-watch';
   const app = guide ? 'pushshare' : page;
   const m = d.menus[l],
@@ -100,17 +100,16 @@ export function render({page, l, auto, data: d, apps, origin, path, url, support
       ? 'VoiceLeaf EPUB Maker | Bilingual eBooks with Audio'
       : 'VoiceLeaf | ' + content.subtitle + ' • EPUB'
     : content.title;
-  const title = auto
-    ? isHome
-      ? 'Dosusu — PushShare, Alopong, Wild Wings, CenturyDiary & VoiceLeaf'
-      : localizedTitle + ' — Dosusu'
+  const original = page === 'pushshare' && d.original[l];
+  const title = page === 'pushshare' && l === 'ko'
+    ? 'PushShare - 업무폰과 보조폰의 안드로이드 알림을 아이폰으로 전달하기'
     : localizedTitle;
   const description = guide
     ? g[page].lead
     : isHome
     ? h.intro + ' PushShare: ' + h.pushshare
     : app === 'pushshare'
-    ? h.pushshare + ' ' + p.install
+    ? (original?.meta.description || h.pushshare) + ' ' + p.install
     : app === 'wildwings'
     ? h.wildwings + ' ' + content.sections[5][1]
     : content.lead;
@@ -192,7 +191,7 @@ export function render({page, l, auto, data: d, apps, origin, path, url, support
     <nav><a data-home href="${isHome ? '' : home}#apps">${h.catalogue}</a><a href="#${guideAnchor}">${
       h.guides
     }</a><a href="#contact">${m.contact}</a></nav>${languages}
-    </div></header>`;
+    </div>${entry ? '<div class="wrap suggestion" hidden><a dir="auto"></a></div>' : ''}</header>`;
   }
   function footer() {
     const lang = '?lang=' + l;
@@ -367,6 +366,7 @@ export function render({page, l, auto, data: d, apps, origin, path, url, support
     return `<section class="chunk" id="how-it-works"><h2 id="guide">${esc(
       guide ? t.sections[1][0] : p.title,
     )}</h2>
+    ${guide && (l === 'ko' || l === 'en') ? `<p class="lead">${esc(t.sections[1][1])}</p>` : ''}
     ${steps([
       [
         'Android → ' + (guide ? 'iPhone' + (watch ? ' → Apple Watch' : '') : 'iPhone / Android'),
@@ -386,9 +386,16 @@ export function render({page, l, auto, data: d, apps, origin, path, url, support
       ].map(([id, label]) => [`/media/ps-${language}-${id}.webp`, label + (g ? '' : ' (English)')]),
     )}
     <section class="chunk" id="use-cases">
-    ${!guide && m.cases ? `<div class="columns">${blocks(m.cases)}</div>` : ''}
+    ${original ? `<div class="columns duo">${blocks([...m.cases,
+      [original.useCases.family.title, original.useCases.family.body],
+    ])}</div>` : ''}
     <h2 class="chunk">${esc(m.help)}</h2>
     ${faq([
+      ...(original ? ['watch', 'select', 'inbox'].map(key => {
+        const {question, answer} = original.faq[key];
+        return [question, answer];
+      }) : []),
+      ...(guide ? [...(watch ? [] : [t.sections[0]]), t.sections[2]] : []),
       [p.grey, m.recover],
       ...(page !== 'iphone' ? [[m.apps + ' / ' + m.filter, m.filterTip]] : []),
       m.pricing || [m.free, m.allowance],
@@ -541,12 +548,12 @@ ${[...langList, 'x-default']
 <meta property="og:image" content="${origin}${art[app]}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${mark(app)}">
-<script src="/studio/language.js" data-locales="${supported.home.join(' ')}"${
-    auto ? ' data-auto="true"' : ''
+<script src="/studio/language.js?v=2" data-locales="${supported.home.join(' ')}"${
+    entry ? ' data-entry="true"' : ''
   }></script>
-<link rel="stylesheet" href="/studio/site.css">
+<link rel="stylesheet" href="/studio/site.css?v=2">
 <script type="application/ld+json">${JSON.stringify(ld).replaceAll('<', '\\u003c')}</script>
-<script defer src="/studio/site.js"></script>
+<script defer src="/studio/site.js?v=2"></script>
 </head>
 <body class="${app}${guide ? ' guide' : ''}">
 ${header()}

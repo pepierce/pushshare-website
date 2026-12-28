@@ -1,5 +1,17 @@
 const languages = document.querySelector('.languages');
-languages.addEventListener('click', e => {
+const locale = document.querySelector('script[data-locales]').dataset;
+const suggestion = document.querySelector('.suggestion');
+if (suggestion && locale.suggest) {
+  const choice = languages.querySelector(`a[lang="${locale.suggest}"]`);
+  if (choice) {
+    const link = suggestion.querySelector('a');
+    link.href = locale.suggestHref;
+    link.lang = choice.lang;
+    link.textContent = choice.textContent;
+    suggestion.hidden = false;
+  }
+}
+function rememberLanguage(e) {
   const choice = e.target.closest('a[lang]');
   if (!choice) return;
   try {
@@ -9,9 +21,11 @@ languages.addEventListener('click', e => {
     /* Links also work with storage disabled. */
   }
   languages.open = false;
-});
+}
+languages.addEventListener('click', rememberLanguage);
+suggestion?.addEventListener('click', rememberLanguage);
 // Keep the original catalogue language when a product only has an English translation.
-const source = document.querySelector('script[data-locales]').dataset.fallbackFrom;
+const source = locale.fallbackFrom;
 if (source) {
   for (const link of document.querySelectorAll('a[data-home]')) {
     link.href = '/' + source.toLowerCase() + '/' + link.hash;

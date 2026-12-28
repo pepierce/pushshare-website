@@ -1,4 +1,4 @@
-// The translated HTML already exists. Resolve only neutral entrances and legacy links.
+// Never replace a clean landing URL based on browser language or storage.
 (() => {
   const config = document.currentScript.dataset;
   const languages = config.locales.split(' ');
@@ -27,7 +27,7 @@
   const url = new URL(location.href);
   const query = url.searchParams.get('lang');
   const explicit = query ? match(query) || 'en' : null;
-  if (!explicit && !config.auto) return;
+  if (!explicit && !config.entry && !config.auto) return;
   const requested = explicit || preferred();
   const routes = new Map(
     Array.from(document.querySelectorAll('link[hreflang]'), el => [
@@ -37,10 +37,16 @@
   );
   const language = routes.has(requested) ? requested : 'en';
   if (language !== requested) config.fallbackFrom = requested;
-  // Even the entry's static fallback has a stable URL which can be shared.
-  if ((!config.auto && language === document.documentElement.lang) || !routes.has(language)) return;
+  if (language === document.documentElement.lang || !routes.has(language)) return;
   url.pathname = routes.get(language);
   // Keep the requested language on fallback pages, even after reloading the tab.
   if (language !== requested) url.searchParams.set('lang', requested);
-  location.replace(url.href);
+  if (explicit) {
+    // Old shared links explicitly request a translation. Never redirect plain URLs.
+    if (language === requested) url.searchParams.delete('lang');
+    location.replace(url.href);
+  } else {
+    config.suggest = language;
+    config.suggestHref = url.href;
+  }
 })();
