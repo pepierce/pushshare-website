@@ -157,6 +157,52 @@ const entries = new Map([
   ['/voiceleaf/', '/en/voiceleaf/'],
 ]);
 const page = url => read(url.slice(1) + (url.endsWith('/') ? 'index.html' : ''));
+const alopongStores = [
+  'https://play.google.com/store/apps/details?id=com.dosusu.alopong',
+  'https://apps.apple.com/app/id6848970460',
+];
+
+test('Each catalogue starts with its heading and shows the right pricing and store buttons', () => {
+  const home = JSON.parse(read('studio/home.json'));
+  assert.deepEqual(home.ko.pricing, {
+    pushshare: '무료체험 / 구독 요금제, 광고 이용 가능',
+    adFree: '완전무료 / 광고 없음',
+    wildwings: '게임 플레이 완전 무료 / 앱내 결제 있음',
+    voiceleaf: '이용량 산정 결제 방식',
+  });
+  for (const [lang, copy] of Object.entries(home)) {
+    const html = page(lang === 'ko' ? '/' : '/' + lang.toLowerCase() + '/');
+    assert.ok(!('headline' in copy || 'intro' in copy || html.includes('class="welcome"')));
+    assert.equal(html.match(/<h1>([^<]+)/)[1], copy.catalogue.replaceAll('&', '&amp;'));
+    const cards = [...html.matchAll(/<article class="entry (\w+)"[^>]*>(.*?)<\/article>/gs)];
+    assert.deepEqual(cards.map(m => m[1]), ['pushshare', 'alopong', 'wildwings', 'centurydiary', 'voiceleaf']);
+    for (const [, app, card] of cards) {
+      const key = ['alopong', 'centurydiary'].includes(app) ? 'adFree' : app;
+      const label = copy.pricing[key];
+      assert.ok(label.trim());
+      if (lang !== 'en') assert.notEqual(label, home.en.pricing[key]);
+      assert.ok(card.includes(`<span class="pricing">${label}</span>`), lang + '/' + app);
+      assert.ok(card.includes('<h2><a href='));
+      assert.ok(card.includes(app === 'voiceleaf' ? 'Web / EPUB' : 'Android + iOS'));
+      for (const url of alopongStores) assert.equal(card.includes(`href="${url}"`), app === 'alopong');
+    }
+    assert.equal(html.match(/id="download"/g).length, 1);
+    assert.ok(html.includes('id="download-alopong"'));
+  }
+});
+
+test('Every Alopong translation and its English alias publish both stores in HTML and metadata', () => {
+  const languages = Object.keys(JSON.parse(read('studio/alopong.json')));
+  for (const path of ['/alopong.html', ...languages.map(l => '/' + l.toLowerCase() + '/alopong.html')]) {
+    const html = page(path);
+    const data = JSON.parse(html.match(/<script type="application\/ld\+json">(.+?)<\/script>/)[1]);
+    assert.equal(data.operatingSystem, 'Android, iOS');
+    assert.deepEqual(data.downloadUrl, alopongStores);
+    assert.deepEqual(data.sameAs, alopongStores);
+    for (const url of alopongStores) assert.ok(html.includes(`<a class="store" href="${url}"`), path);
+  }
+});
+
 test('English fallback links share a canonical path without losing the return language', () => {
   const targets = new Set();
   for (const [, loc] of read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)) {

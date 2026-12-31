@@ -1,7 +1,11 @@
 {
   "ko": {
-    "headline": "두 폰을 잇는 앱과~두 딸이 키우는 게임.",
-    "intro": "혼자 앱을 만드는 도수수입니다. 알로퐁을 만들 때만큼은 기획자가 둘 더 있어요. 두 딸이죠.",
+    "pricing": {
+      "pushshare": "무료체험 / 구독 요금제, 광고 이용 가능",
+      "adFree": "완전무료 / 광고 없음",
+      "wildwings": "게임 플레이 완전 무료 / 앱내 결제 있음",
+      "voiceleaf": "이용량 산정 결제 방식"
+    },
     "catalogue": "앱과 게임",
     "all": "모두",
     "apps": "앱",
@@ -14,8 +18,12 @@
     "voiceleaf": "공부하고 싶은 문장에 번역과 음성을 곁들여, 듣고 따라 읽는 EPUB 책을 만듭니다."
   },
   "en": {
-    "headline": "Two phones, two daughters.",
-    "intro": "I make the apps here at Dosusu. When it comes to Alopong, though, my two daughters decide what I should build next.",
+    "pricing": {
+      "pushshare": "Free trial / Subscribe or watch ads",
+      "adFree": "Completely free / No ads",
+      "wildwings": "Free to play / Optional in-app purchases",
+      "voiceleaf": "Pay for what you use"
+    },
     "catalogue": "Apps & games",
     "all": "All",
     "apps": "Apps",
@@ -28,8 +36,12 @@
     "voiceleaf": "Turn your sentences into a bilingual EPUB with audio."
   },
   "ja": {
-    "headline": "スマホは2台、娘は2人。",
-    "intro": "一人でアプリを作っているDosusuです。アロポンだけは、次に何を作るか娘たちと一緒に考えています。",
+    "pricing": {
+      "pushshare": "無料体験あり / 定額プランまたは広告視聴で利用可能",
+      "adFree": "完全無料 / 広告なし",
+      "wildwings": "プレイ無料 / アプリ内課金あり",
+      "voiceleaf": "使った分だけお支払い"
+    },
     "catalogue": "アプリとゲーム",
     "all": "すべて",
     "apps": "アプリ",
@@ -42,8 +54,12 @@
     "voiceleaf": "自分の文章を翻訳と音声付きの学習用EPUBに。"
   },
   "zh-CN": {
-    "headline": "两部手机，两个女儿。",
-    "intro": "我是 Dosusu，平时一个人做应用。唯独做 Alopong 时，多了两位出点子的搭档，就是我的两个女儿。",
+    "pricing": {
+      "pushshare": "免费试用 / 可订阅或观看广告使用",
+      "adFree": "完全免费 / 无广告",
+      "wildwings": "免费畅玩 / 含应用内购买",
+      "voiceleaf": "按用量付费"
+    },
     "catalogue": "应用与游戏",
     "all": "全部",
     "apps": "应用",
@@ -56,8 +72,12 @@
     "voiceleaf": "用自己的句子制作带翻译和音频的双语 EPUB 读物。"
   },
   "zh-TW": {
-    "headline": "兩支手機，兩個女兒。",
-    "intro": "我是 Dosusu，平常一個人開發 App。唯獨做 Alopong 時，多了兩位幫忙出點子的夥伴，就是我的兩個女兒。",
+    "pricing": {
+      "pushshare": "免費試用 / 可訂閱或觀看廣告使用",
+      "adFree": "完全免費 / 無廣告",
+      "wildwings": "免費暢玩 / 提供 App 內購買",
+      "voiceleaf": "依使用量計費"
+    },
     "catalogue": "App 與遊戲",
     "all": "全部",
     "apps": "App",
@@ -70,8 +90,12 @@
     "voiceleaf": "用自己的句子製作附翻譯和語音的雙語 EPUB 讀本。"
   },
   "es": {
-    "headline": "Dos móviles y dos hijas.",
-    "intro": "En Dosusu desarrollo mis apps por mi cuenta. Salvo cuando toca decidir qué añadir a Alopong: ahí mis dos hijas tienen mucho que decir.",
+    "pricing": {
+      "pushshare": "Prueba gratis / Suscríbete o mira anuncios",
+      "adFree": "Totalmente gratis / Sin anuncios",
+      "wildwings": "Juega gratis / Compras opcionales en la app",
+      "voiceleaf": "Paga solo por lo que usas"
+    },
     "catalogue": "Apps y juegos",
     "all": "Todo",
     "apps": "Apps",
@@ -84,8 +108,12 @@
     "voiceleaf": "Convierte tus frases en un EPUB bilingüe con audio."
   },
   "fr": {
-    "headline": "Deux téléphones et deux filles.",
-    "intro": "Chez Dosusu, je développe mes applis en solo. Sauf pour Alopong, où mes deux filles ont leur mot à dire sur la suite.",
+    "pricing": {
+      "pushshare": "Essai gratuit / Abonnez-vous ou regardez des pubs",
+      "adFree": "Entièrement gratuit / Sans publicité",
+      "wildwings": "Jeu gratuit / Achats intégrés facultatifs",
+      "voiceleaf": "Facturation à l’usage"
+    },
     "catalogue": "Applis et jeux",
     "all": "Tout",
     "apps": "Applis",
@@ -98,8 +126,12 @@
     "voiceleaf": "Créez un EPUB bilingue avec traduction et audio à partir de vos phrases."
   },
   "de": {
-    "headline": "Zwei Handys, zwei Töchter.",
-    "intro": "Bei Dosusu entwickle ich meine Apps allein. Nur bei Alopong reden meine beiden Töchter kräftig mit, wenn es um die nächste Idee geht.",
+    "pricing": {
+      "pushshare": "Kostenlos testen / Abo oder Nutzung mit Werbung",
+      "adFree": "Komplett kostenlos / Ohne Werbung",
+      "wildwings": "Kostenlos spielen / Optionale In-App-Käufe",
+      "voiceleaf": "Abrechnung nach Verbrauch"
+    },
     "catalogue": "Apps und Spiele",
     "all": "Alle",
     "apps": "Apps",
@@ -112,8 +144,12 @@
     "voiceleaf": "Erstelle ein zweisprachiges EPUB mit Ton aus deinen eigenen Sätzen."
   },
   "pt": {
-    "headline": "Dois celulares, duas filhas.",
-    "intro": "Na Dosusu, desenvolvo meus aplicativos por conta própria. Mas, na hora de decidir o que vem a seguir em Alopong, minhas duas filhas têm muito a dizer.",
+    "pricing": {
+      "pushshare": "Teste grátis / Assine ou assista a anúncios",
+      "adFree": "Totalmente grátis / Sem anúncios",
+      "wildwings": "Jogue grátis / Compras opcionais no app",
+      "voiceleaf": "Pague só pelo que usar"
+    },
     "catalogue": "Apps e jogos",
     "all": "Todos",
     "apps": "Apps",
@@ -126,8 +162,12 @@
     "voiceleaf": "Transforme suas frases em um EPUB bilíngue com áudio."
   },
   "it": {
-    "headline": "Due telefoni, due figlie.",
-    "intro": "Creo le app di Dosusu per conto mio. Per Alopong, però, ho due consigliere che non sono mai a corto di idee: le mie figlie.",
+    "pricing": {
+      "pushshare": "Prova gratuita / Abbonati o guarda gli annunci",
+      "adFree": "Gratis al 100% / Senza pubblicità",
+      "wildwings": "Gioca gratis / Acquisti in-app facoltativi",
+      "voiceleaf": "Paghi solo ciò che usi"
+    },
     "catalogue": "App e giochi",
     "all": "Tutti",
     "apps": "App",
@@ -140,8 +180,12 @@
     "voiceleaf": "Trasforma le tue frasi in un EPUB bilingue con audio."
   },
   "ru": {
-    "headline": "Два телефона, две дочки.",
-    "intro": "В Dosusu я делаю приложения сам. А вот что добавить в Alopong, мы придумываем втроём, вместе с моими дочками.",
+    "pricing": {
+      "pushshare": "Бесплатный пробный период / Подписка или просмотр рекламы",
+      "adFree": "Полностью бесплатно / Без рекламы",
+      "wildwings": "Играйте бесплатно / Покупки в игре по желанию",
+      "voiceleaf": "Оплата по объёму использования"
+    },
     "catalogue": "Приложения и игры",
     "all": "Все",
     "apps": "Приложения",
@@ -154,8 +198,12 @@
     "voiceleaf": "Создайте двуязычную книгу EPUB с озвучкой из своих фраз."
   },
   "tr": {
-    "headline": "İki telefon, iki kızım.",
-    "intro": "Dosusu’daki uygulamaları tek başıma geliştiriyorum. Ama Alopong’a sırada ne ekleyeceğimize iki kızımla birlikte karar veriyoruz.",
+    "pricing": {
+      "pushshare": "Ücretsiz deneme / Abone olun veya reklam izleyin",
+      "adFree": "Tamamen ücretsiz / Reklamsız",
+      "wildwings": "Oynamak ücretsiz / İsteğe bağlı oyun içi satın alımlar",
+      "voiceleaf": "Kullandığınız kadar ödeyin"
+    },
     "catalogue": "Uygulamalar ve oyunlar",
     "all": "Tümü",
     "apps": "Uygulamalar",
@@ -168,8 +216,12 @@
     "voiceleaf": "Kendi cümlelerinden sesli ve iki dilli bir EPUB hazırla."
   },
   "vi": {
-    "headline": "Hai chiếc điện thoại, hai cô con gái.",
-    "intro": "Ở Dosusu, tôi tự tay làm các ứng dụng. Riêng với Alopong, tôi còn có hai cô con gái cùng nghĩ xem nên thêm gì vào trò chơi.",
+    "pricing": {
+      "pushshare": "Dùng thử miễn phí / Đăng ký gói hoặc xem quảng cáo",
+      "adFree": "Hoàn toàn miễn phí / Không quảng cáo",
+      "wildwings": "Chơi miễn phí / Có thể mua thêm trong trò chơi",
+      "voiceleaf": "Dùng bao nhiêu, trả bấy nhiêu"
+    },
     "catalogue": "Ứng dụng và trò chơi",
     "all": "Tất cả",
     "apps": "Ứng dụng",
@@ -182,8 +234,12 @@
     "voiceleaf": "Tạo sách EPUB song ngữ có âm thanh từ câu của bạn."
   },
   "id": {
-    "headline": "Dua ponsel, dua putri.",
-    "intro": "Saya membuat aplikasi di Dosusu seorang diri. Tapi kalau soal ide baru untuk Alopong, kedua putri saya ikut menentukan.",
+    "pricing": {
+      "pushshare": "Uji coba gratis / Berlangganan atau tonton iklan",
+      "adFree": "Sepenuhnya gratis / Tanpa iklan",
+      "wildwings": "Gratis dimainkan / Pembelian opsional dalam game",
+      "voiceleaf": "Bayar sesuai pemakaian"
+    },
     "catalogue": "Aplikasi dan game",
     "all": "Semua",
     "apps": "Aplikasi",
@@ -196,8 +252,12 @@
     "voiceleaf": "Ubah kalimatmu menjadi EPUB dwibahasa dengan audio."
   },
   "ms": {
-    "headline": "Dua telefon, dua anak perempuan.",
-    "intro": "Saya membangunkan aplikasi Dosusu sendiri. Tapi bila tiba masa untuk memilih ciri baharu Alopong, kedua-dua anak perempuan saya pun ada suara.",
+    "pricing": {
+      "pushshare": "Percubaan percuma / Langgan atau tonton iklan",
+      "adFree": "Percuma sepenuhnya / Tiada iklan",
+      "wildwings": "Percuma untuk dimainkan / Pembelian pilihan dalam permainan",
+      "voiceleaf": "Bayar mengikut penggunaan"
+    },
     "catalogue": "Aplikasi dan permainan",
     "all": "Semua",
     "apps": "Aplikasi",
@@ -210,8 +270,12 @@
     "voiceleaf": "Jadikan ayat anda buku EPUB dwibahasa dengan audio."
   },
   "pl": {
-    "headline": "Dwa telefony, dwie córki.",
-    "intro": "W Dosusu sam tworzę aplikacje. Ale o tym, co nowego pojawi się w Alopong, decydujemy we troje, razem z moimi córkami.",
+    "pricing": {
+      "pushshare": "Bezpłatny okres próbny / Subskrypcja lub oglądanie reklam",
+      "adFree": "Całkowicie za darmo / Bez reklam",
+      "wildwings": "Graj za darmo / Opcjonalne zakupy w grze",
+      "voiceleaf": "Płacisz tylko za to, co wykorzystasz"
+    },
     "catalogue": "Aplikacje i gry",
     "all": "Wszystkie",
     "apps": "Aplikacje",
@@ -224,8 +288,12 @@
     "voiceleaf": "Zamień własne zdania w dwujęzyczny EPUB z nagraniami."
   },
   "nl": {
-    "headline": "Twee telefoons, twee dochters.",
-    "intro": "Bij Dosusu maak ik mijn apps in mijn eentje. Alleen bij Alopong beslissen mijn twee dochters mee over wat er als volgende bij komt.",
+    "pricing": {
+      "pushshare": "Gratis proberen / Neem een abonnement of bekijk advertenties",
+      "adFree": "Helemaal gratis / Geen advertenties",
+      "wildwings": "Gratis spelen / Optionele aankopen in de app",
+      "voiceleaf": "Betaal naar gebruik"
+    },
     "catalogue": "Apps en games",
     "all": "Alles",
     "apps": "Apps",
@@ -238,8 +306,12 @@
     "voiceleaf": "Maak van je eigen zinnen een tweetalig EPUB-boek met audio."
   },
   "th": {
-    "headline": "มือถือสองเครื่อง ลูกสาวสองคน",
-    "intro": "ผมทำแอปของ Dosusu คนเดียว แต่เวลาคิดว่าจะเพิ่มอะไรให้ Alopong ผมมีลูกสาวสองคนคอยช่วยออกไอเดียครับ",
+    "pricing": {
+      "pushshare": "ทดลองใช้ฟรี / สมัครสมาชิกหรือดูโฆษณา",
+      "adFree": "ฟรีทั้งหมด / ไม่มีโฆษณา",
+      "wildwings": "เล่นฟรี / เลือกซื้อไอเทมในเกมได้",
+      "voiceleaf": "จ่ายตามปริมาณการใช้งาน"
+    },
     "catalogue": "แอปและเกม",
     "all": "ทั้งหมด",
     "apps": "แอป",
@@ -252,8 +324,12 @@
     "voiceleaf": "เปลี่ยนประโยคของคุณเป็นหนังสือ EPUB สองภาษาพร้อมเสียง"
   },
   "hi": {
-    "headline": "दो फ़ोन, दो बेटियाँ।",
-    "intro": "Dosusu के ऐप मैं अकेले बनाता हूँ। लेकिन Alopong में आगे क्या जोड़ना है, ये मैं अपनी दोनों बेटियों के साथ मिलकर तय करता हूँ।",
+    "pricing": {
+      "pushshare": "मुफ़्त ट्रायल / सदस्यता लें या विज्ञापन देखें",
+      "adFree": "पूरी तरह मुफ़्त / कोई विज्ञापन नहीं",
+      "wildwings": "खेलना मुफ़्त है / चाहें तो गेम में खरीदारी करें",
+      "voiceleaf": "जितना इस्तेमाल करें, उतना ही भुगतान करें"
+    },
     "catalogue": "ऐप और गेम",
     "all": "सभी",
     "apps": "ऐप",
@@ -266,8 +342,12 @@
     "voiceleaf": "अपने वाक्यों से ऑडियो वाली दो भाषाओं की EPUB किताब बनाएँ।"
   },
   "ar": {
-    "headline": "هاتفان وابنتان.",
-    "intro": "أطوّر تطبيقات Dosusu بمفردي، لكن عندما يحين وقت اختيار ما سنضيفه إلى Alopong، تشاركني ابنتاي القرار.",
+    "pricing": {
+      "pushshare": "تجربة مجانية / اشترك أو شاهد الإعلانات",
+      "adFree": "مجاني بالكامل / بلا إعلانات",
+      "wildwings": "اللعب مجاني / مشتريات اختيارية داخل اللعبة",
+      "voiceleaf": "الدفع حسب الاستخدام"
+    },
     "catalogue": "التطبيقات والألعاب",
     "all": "الكل",
     "apps": "تطبيقات",
@@ -280,8 +360,12 @@
     "voiceleaf": "حوّل جملك إلى كتاب EPUB ثنائي اللغة مع تسجيلات صوتية."
   },
   "fa": {
-    "headline": "دو گوشی، دو دختر.",
-    "intro": "برنامه‌های Dosusu را تنهایی می‌سازم. اما برای اینکه چه چیزی به Alopong اضافه کنیم، با دو دخترم تصمیم می‌گیریم.",
+    "pricing": {
+      "pushshare": "دورهٔ آزمایشی رایگان / اشتراک یا تماشای تبلیغ",
+      "adFree": "کاملاً رایگان / بدون تبلیغ",
+      "wildwings": "بازی رایگان / خرید اختیاری درون بازی",
+      "voiceleaf": "پرداخت بر اساس میزان استفاده"
+    },
     "catalogue": "برنامه‌ها و بازی‌ها",
     "all": "همه",
     "apps": "برنامه‌ها",
@@ -294,8 +378,12 @@
     "voiceleaf": "از جمله‌های خود کتاب دوزبانهٔ EPUB با صدا بسازید."
   },
   "bn": {
-    "headline": "দুটি ফোন, দুই মেয়ে।",
-    "intro": "Dosusu-র অ্যাপগুলো আমি একাই বানাই। তবে Alopong-এ এরপর কী যোগ করব, সেটা ঠিক করি আমার দুই মেয়েকে নিয়ে।",
+    "pricing": {
+      "pushshare": "বিনামূল্যে ট্রায়াল / সাবস্ক্রাইব করুন বা বিজ্ঞাপন দেখুন",
+      "adFree": "সম্পূর্ণ বিনামূল্যে / কোনো বিজ্ঞাপন নেই",
+      "wildwings": "বিনামূল্যে খেলুন / চাইলে গেমের ভেতরে কেনাকাটা করুন",
+      "voiceleaf": "যতটুকু ব্যবহার করবেন, ততটুকুর দাম দিন"
+    },
     "catalogue": "অ্যাপ ও গেম",
     "all": "সব",
     "apps": "অ্যাপ",
@@ -308,8 +396,12 @@
     "voiceleaf": "নিজের বাক্য দিয়ে অডিওসহ দ্বিভাষিক EPUB বই বানান।"
   },
   "ur": {
-    "headline": "دو فون، دو بیٹیاں۔",
-    "intro": "Dosusu کی ایپس میں اکیلا بناتا ہوں۔ البتہ Alopong میں آگے کیا شامل کرنا ہے، یہ فیصلہ میں اپنی دونوں بیٹیوں کے ساتھ مل کر کرتا ہوں۔",
+    "pricing": {
+      "pushshare": "مفت آزمائش / سبسکرائب کریں یا اشتہارات دیکھیں",
+      "adFree": "بالکل مفت / کوئی اشتہار نہیں",
+      "wildwings": "کھیلنا مفت ہے / چاہیں تو گیم میں خریداری کریں",
+      "voiceleaf": "جتنا استعمال کریں اتنا ہی ادا کریں"
+    },
     "catalogue": "ایپس اور گیمز",
     "all": "سب",
     "apps": "ایپس",

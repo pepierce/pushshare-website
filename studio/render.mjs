@@ -36,7 +36,7 @@ const art = {
 };
 const stores = {
   pushshare: ['com.dosusu.pushshare', '6748575432'],
-  alopong: ['', '6848970460'],
+  alopong: ['com.dosusu.alopong', '6848970460'],
   wildwings: ['com.dosusu.wildwings', '6810155682'],
   centurydiary: ['com.dosusu.CenturyDiary', '6764597766'],
 };
@@ -109,7 +109,7 @@ export function render({page, l, entry, data: d, apps, origin, path, url, suppor
   const description = guide
     ? g[page].lead
     : isHome
-    ? h.intro + ' PushShare: ' + h.pushshare
+    ? 'PushShare: ' + h.pushshare + ' ' + name('alopong') + ': ' + h.alopong
     : app === 'pushshare'
     ? (original?.meta.description || h.pushshare) + ' ' + p.install
     : app === 'wildwings'
@@ -236,7 +236,8 @@ export function render({page, l, entry, data: d, apps, origin, path, url, suppor
     ];
   }
   function downloads(key = app) {
-    return `<div class="actions" id="download">${join(
+    const id = isHome && key !== 'pushshare' ? 'download-' + key : 'download';
+    return `<div class="actions" id="${id}">${join(
       storeLinks(key).map(
         ([url, symbol, title]) => `<a class="store" href="${url}" dir="ltr">${symbol}${title}</a>`,
       ),
@@ -320,13 +321,16 @@ export function render({page, l, entry, data: d, apps, origin, path, url, suppor
     const platform = k => (k === 'voiceleaf' ? 'Web / EPUB' : stores[k][0] ? 'Android + iOS' : 'iOS');
     function entry(k, i) {
       const main = k === 'pushshare';
+      const price = h.pricing[k === 'alopong' || k === 'centurydiary' ? 'adFree' : k];
+      if (!price?.trim()) throw Error('Missing pricing: ' + k + ' / ' + l);
       return `<article class="entry ${k}" data-category="${game(k) ? 'games' : 'apps'}" id="${k}">
       <div class="caption">
-        <div class="index-line"><span dir="ltr">Nº 0${i + 1}</span><span dir="ltr">${platform(k)}</span>
-        ${supported[k].includes(l) ? '' : '<small lang="en">English</small>'}</div>
-        <h3><a href="${link(k)}"><img width="46" height="46" src="${mark(k)}" alt=""><bdi>${name(
+        <div class="index-line"><span class="platform"><span dir="ltr">Nº 0${i + 1}</span><span dir="ltr">${platform(k)}</span>
+        ${supported[k].includes(l) ? '' : '<small lang="en">English</small>'}</span>
+        <span class="pricing">${esc(price)}</span></div>
+        <h2><a href="${link(k)}"><img width="46" height="46" src="${mark(k)}" alt=""><bdi>${name(
         k,
-      )}</bdi>${icon('arrow')}</a></h3>
+      )}</bdi>${icon('arrow')}</a></h2>
         <p>${esc(h[k])}</p>
         ${
           main
@@ -334,17 +338,14 @@ export function render({page, l, entry, data: d, apps, origin, path, url, suppor
               `<a class="jump" href="${link(k)}#how-it-works">${icon('book')}${esc(p.title)} ${icon(
                 'arrow',
               )}</a>`
-            : ''
+            : k === 'alopong' ? downloads(k) : ''
         }
       </div>
       ${cover(k)}
       </article>`;
     }
     return `<div class="wrap">
-    <section class="welcome"><h1>${h.headline.split('~').map(esc).join('<br>')}</h1>
-    <div class="signature"><span class="pet baby" aria-hidden="true"></span><span class="pet rabbit" aria-hidden="true"></span></div>
-    <p>${esc(h.intro)}</p></section>
-    <section id="apps"><div class="section-title"><h2>${h.catalogue}</h2>
+    <section id="apps"><div class="section-title"><h1>${esc(h.catalogue)}<span class="signature" aria-hidden="true"><span class="pet baby"></span><span class="pet rabbit"></span></span></h1>
     <div class="filters" hidden>${join(
       ['all', 'apps', 'games'].map(
         t =>
@@ -553,7 +554,7 @@ ${[...langList, 'x-default']
 <script src="/studio/language.js?v=${l === 'en' && langList.length < supported.home.length ? 3 : 2}" data-locales="${supported.home.join(' ')}"${
     entry ? ' data-entry="true"' : ''
   }></script>
-<link rel="stylesheet" href="/studio/site.css?v=2">
+<link rel="stylesheet" href="/studio/site.css?v=${isHome ? 3 : 2}">
 <script type="application/ld+json">${JSON.stringify(ld).replaceAll('<', '\\u003c')}</script>
 <script defer src="/studio/site.js?v=2"></script>
 </head>

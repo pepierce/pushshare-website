@@ -93,8 +93,9 @@ const urls = [...routes.keys()].filter(url => !aliases.has(url)).concat(policies
 for (const url of policies) if (!existsSync(root + url)) throw Error(url);
 // Date of this content revision, not the clock when a developer reruns the build.
 function revision(html) {
-  // Only the catalogue/guide fallback links and VoiceLeaf guide links changed.
-  return html.includes('#from-') || html.includes('href="https://voiceleaf.dosusu.com/guide.html"')
+  // Catalogue, Alopong store buttons, fallback links and VoiceLeaf guide links.
+  return html.includes('id="catalogue"') || html.includes('id=com.dosusu.alopong') ||
+    html.includes('#from-') || html.includes('href="https://voiceleaf.dosusu.com/guide.html"')
     ? '2026-12-31'
     : '2026-12-28';
 }
