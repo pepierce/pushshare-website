@@ -42,6 +42,7 @@ const stores = {
 };
 const game = k => ['alopong', 'wildwings'].includes(k);
 const voice = 'https://voiceleaf.dosusu.com';
+const voiceGuide = voice + '/guide.html'; // English only; the maker itself supports ?lang.
 const blocks = pairs =>
   join(pairs.map(([q, a]) => `<article><h3>${esc(q)}</h3><p>${esc(a)}</p></article>`));
 const steps = pairs =>
@@ -83,7 +84,8 @@ export function render({page, l, entry, data: d, apps, origin, path, url, suppor
   const canonicalPath = (k, lang = l) => path(k, supported[k].includes(lang) ? lang : 'en');
   const link = (k, lang = l) => {
     const route = canonicalPath(k, lang);
-    return !supported[k].includes(lang) ? route + '?lang=' + lang : route;
+    // This hint only sets the return link, not the document language or content.
+    return supported[k].includes(lang) ? route : route + '#from-' + lang;
   };
   const isHome = page === 'home',
     home = link('home');
@@ -208,7 +210,7 @@ export function render({page, l, entry, data: d, apps, origin, path, url, suppor
         ],
       ],
       voiceleaf: [
-        [voice + '/guide.html?lang=' + content.locale, h.guides],
+        [voiceGuide, h.guides],
         [voice + '/privacy.html', m.privacy],
         [voice + '/terms.html', m.terms],
       ],
@@ -471,7 +473,7 @@ export function render({page, l, entry, data: d, apps, origin, path, url, suppor
       [content.rightsTitle, content.rightsOwn],
       [m.download, content.downloadWarning],
     ])}
-    <a href="${voice}/guide.html?lang=${content.locale}">${esc(content.guide)} ↗</a></section>`;
+    <a href="${voiceGuide}">${esc(content.guide)} ↗</a></section>`;
   }
   function product() {
     const lead = guide
@@ -548,7 +550,7 @@ ${[...langList, 'x-default']
 <meta property="og:image" content="${origin}${art[app]}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${mark(app)}">
-<script src="/studio/language.js?v=2" data-locales="${supported.home.join(' ')}"${
+<script src="/studio/language.js?v=${l === 'en' && langList.length < supported.home.length ? 3 : 2}" data-locales="${supported.home.join(' ')}"${
     entry ? ' data-entry="true"' : ''
   }></script>
 <link rel="stylesheet" href="/studio/site.css?v=2">

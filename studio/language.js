@@ -27,14 +27,22 @@
   const url = new URL(location.href);
   const query = url.searchParams.get('lang');
   const explicit = query ? match(query) || 'en' : null;
-  if (!explicit && !config.entry && !config.auto) return;
-  const requested = explicit || preferred();
+  const from = url.hash.startsWith('#from-') && url.hash.slice(6);
+  const returnHint = !explicit && document.documentElement.lang === 'en' && languages.includes(from);
+  if (!explicit && !returnHint && !config.entry && !config.auto) return;
   const routes = new Map(
     Array.from(document.querySelectorAll('link[hreflang]'), el => [
       el.hreflang,
       new URL(el.href).pathname,
     ]),
   );
+  // Never use a fragment to change the page, its language or its canonical URL.
+  if (returnHint && !routes.has(from)) {
+    config.fallbackFrom = from;
+    return;
+  }
+  if (!explicit && !config.entry && !config.auto) return;
+  const requested = explicit || preferred();
   const language = routes.has(requested) ? requested : 'en';
   if (language !== requested) config.fallbackFrom = requested;
   if (language === document.documentElement.lang || !routes.has(language)) return;

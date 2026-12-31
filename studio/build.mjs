@@ -92,14 +92,19 @@ const policies = [
 const urls = [...routes.keys()].filter(url => !aliases.has(url)).concat(policies);
 for (const url of policies) if (!existsSync(root + url)) throw Error(url);
 // Date of this content revision, not the clock when a developer reruns the build.
-const revision = '2026-12-28';
+function revision(html) {
+  // Only the catalogue/guide fallback links and VoiceLeaf guide links changed.
+  return html.includes('#from-') || html.includes('href="https://voiceleaf.dosusu.com/guide.html"')
+    ? '2026-12-31'
+    : '2026-12-28';
+}
 const sitemap =
   '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   urls
     .map(
       url =>
         `  <url><loc>${origin}${url}</loc>${
-          routes.has(url) ? `<lastmod>${revision}</lastmod>` : ''
+          routes.has(url) ? `<lastmod>${revision(routes.get(url))}</lastmod>` : ''
         }</url>`,
     )
     .join('\n') +
@@ -126,7 +131,12 @@ for (const [url, html] of routes) {
     if (aliases.has(dest.pathname) && dest.pathname !== url) throw Error('Noncanonical link: ' + ref);
     const other = routes.get(dest.pathname);
     if (!other && !existsSync(root + files(dest.pathname))) throw Error(url + ' missing ' + ref);
-    if (other && dest.hash && !other.includes('id="' + dest.hash.slice(1) + '"'))
+    if (other && dest.hash.startsWith('#from-')) {
+      const from = dest.hash.slice(6);
+      if (!languages.includes(from) || !html.includes(`<html lang="${from}"`) ||
+          !other.includes('<html lang="en"') || other.includes(`hreflang="${from}"`))
+        throw Error(url + ' invalid return language ' + ref);
+    } else if (other && dest.hash && !other.includes('id="' + dest.hash.slice(1) + '"'))
       throw Error(url + ' anchor ' + ref);
   }
   const lang = html.match(/<html lang="([^"]+)"/)[1];

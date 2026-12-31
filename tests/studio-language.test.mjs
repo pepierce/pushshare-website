@@ -157,6 +157,48 @@ const entries = new Map([
   ['/voiceleaf/', '/en/voiceleaf/'],
 ]);
 const page = url => read(url.slice(1) + (url.endsWith('/') ? 'index.html' : ''));
+test('English fallback links share a canonical path without losing the return language', () => {
+  const targets = new Set();
+  for (const [, loc] of read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)) {
+    const html = page(new URL(loc).pathname);
+    if (!html.includes('data-locales=')) continue;
+    const lang = html.match(/<html lang="([^"]+)"/)[1];
+    for (const [, href] of html.matchAll(/<a [^>]*?href="([^"]+)"/g)) {
+      const url = new URL(href, loc);
+      if (url.origin !== origin) continue;
+      if (url.searchParams.has('lang')) {
+        assert.match(url.pathname, /^\/(?:pushshare-reset-password|terms|(?:alopong-)?privacy-policy)\.html$/);
+      }
+      if (!url.hash.startsWith('#from-')) continue;
+      assert.equal(url.hash, '#from-' + lang);
+      assert.equal(url.search, '');
+      assert.ok(page(url.pathname).includes(`rel="canonical" href="${origin}${url.pathname}"`));
+      const result = visit(href, {languages: ['ko'], blocked: true});
+      assert.equal(result.lang, 'en');
+      assert.equal(result.path, href);
+      assert.equal(result.source, lang);
+      assert.equal(result.suggested, undefined);
+      assert.equal(visit(url.pathname + '?lang=' + lang).source, lang);
+      targets.add(url.pathname);
+    }
+  }
+  assert.equal(targets.size, 6);
+  assert.equal(visit('/alopong.html#from-invalid').source, undefined);
+  assert.equal(visit('/alopong.html#from-ja').source, undefined);
+  assert.equal(visit('/alopong.html?lang=ko#from-fr').lang, 'ko');
+  assert.equal(visit('/fr/#from-de').source, undefined);
+});
+
+test('VoiceLeaf links the single English guide and preserves localized maker and sample links', () => {
+  for (const [lang, content] of Object.entries(JSON.parse(read('studio/voiceleaf.json')))) {
+    const html = page(lang === 'en' ? '/voiceleaf/' : '/' + lang.toLowerCase() + '/voiceleaf/');
+    const service = 'https://voiceleaf.dosusu.com';
+    assert.equal(html.split(`href="${service}/guide.html"`).length - 1, 2);
+    assert.ok(html.includes(`href="${service}/?lang=${content.locale}"`));
+    assert.ok(html.includes(`href="${service}${content.file}"`));
+  }
+});
+
 test('Root entries have one canonical per language, even with a saved locale', () => {
   const sitemap = read('sitemap.xml');
   for (const [root, alias] of entries) {

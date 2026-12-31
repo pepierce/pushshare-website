@@ -16,6 +16,7 @@ python3 -m http.server 8791 --bind 127.0.0.1
 
 - home.json, menus.json: 홈, 앱별 소개, 실제 PushShare 메뉴와 사진 확대 버튼. 언어는 PushShare의 src/locale/i18n.ts 기준. 제목의 ~는 의도한 줄바꿈입니다.
 - language.js: 기존 /, /pushshare.html, /wildwings.html, /centurydiary.html(한국어), /alopong.html, /voiceleaf/(영어)는 해당 언어의 대표 주소이자 x-default입니다. 저장한 언어, 브라우저 언어, 영어 순으로 다른 번역을 제안하지만 자동 이동하지 않습니다. 명시적인 ?lang 공유 링크만 해당 번역으로 이동합니다. 같은 내용인 /ko/, /ko/pushshare.html, /ko/wildwings.html, /centurydiary-web/ko.html, /en/alopong.html, /en/voiceleaf/도 계속 열리며 사이트맵과 내부 링크에는 대표 주소만 사용합니다. 앱에 해당 번역이 없으면 영어를 제안하고 홈 링크는 원래 언어로 돌려놓습니다. 자바스크립트 없이도 각 주소의 본문과 언어 메뉴는 정적 HTML로 동작합니다.
+- 미번역 문서 링크: 영문 표준 주소 뒤의 `#from-fr` 같은 표시는 원래 언어의 홈으로 돌아가는 용도입니다. 본문, 표준 주소, 언어별 URL을 바꾸지 않습니다. 기존 `?lang=` 공유 주소와 실제 언어를 사용하는 약관, 계정, VoiceLeaf 제작기 링크는 보존합니다. 영문 전용 VoiceLeaf 가이드는 매개변수 없이 연결합니다.
 - site.js: 선택한 언어는 기존 dosusu-language, website-language 키에만 저장합니다. 스크린샷은 원본 링크를 유지하면서 dialog를 지원하는 기기에서는 같은 페이지에서 확대합니다.
 - media/alo-baby.png, media/alo-rabbit.png는 Alopong의 assets/sprites/baby/color.png와 assets/journey/adult_rabbit_color.png 원본입니다. 48px 프레임을 CSS에서 직접 표시합니다.
 - pushshare.json, guides.json, tips.json: 두 폰 설정 및 기존 iPhone, Apple Watch 가이드. 기존 8개 언어의 소개, 가족 사용 예시와 FAQ는 locales/에서 가져옵니다. 설치 QR은 스토어 공개 URL만 인코딩한 SVG입니다. URL을 바꾸면 media/pushshare-{ios,android}.svg도 다시 만드세요.
